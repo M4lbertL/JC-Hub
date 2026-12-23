@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.ToolPanelsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:45:57.743Z" hostname="e734221c7c82" time="0.099">
+  <properties/>
+  <testcase name="legacyBridgePreservesRowsAndIsReadOnlyUntilMigrationAcknowledged" classname="com.jc.hub.ToolPanelsTest" time="0.038"/>
+  <testcase name="migrationCopiesOnceAndRetainsOriginalBackup" classname="com.jc.hub.ToolPanelsTest" time="0.038"/>
+  <testcase name="installCatalogContainsOnlyAvailableToolsAndPlayableGame" classname="com.jc.hub.ToolPanelsTest" time="0.023"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.WidgetActionSizesUiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:07.240Z" hostname="85ccf63eca56" time="10.796">
+  <properties/>
+  <testcase name="allSizesKeepActionsReadableAndChosenCardAt320dp" classname="com.jc.hub.WidgetActionSizesUiTest" time="10.796"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

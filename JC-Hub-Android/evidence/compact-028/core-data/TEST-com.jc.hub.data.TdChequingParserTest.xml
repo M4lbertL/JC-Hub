@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.TdChequingParserTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:38:25.602Z" hostname="bdfb59371a37" time="0.202">
+  <properties/>
+  <testcase name="balancePreviewFollowsOpeningDateAndLeavesSnapshotUntouched" classname="com.jc.hub.data.TdChequingParserTest" time="0.026"/>
+  <testcase name="allETransferSpellingsAndFriendsDefaultToTransfers" classname="com.jc.hub.data.TdChequingParserTest" time="0.05"/>
+  <testcase name="eTransferNoteIsNotUsedToGuessOrCreateAnAccountLink" classname="com.jc.hub.data.TdChequingParserTest" time="0.026"/>
+  <testcase name="savedAccountRuleClarifiesInvestmentWithoutChangingOtherAccounts" classname="com.jc.hub.data.TdChequingParserTest" time="0.033"/>
+  <testcase name="missingMainAmountDoesNotPromoteTheSmallerRunningBalance" classname="com.jc.hub.data.TdChequingParserTest" time="0.032"/>
+  <testcase name="transactionBlocksKeepSubtitlesButNeverImportRunningBalances" classname="com.jc.hub.data.TdChequingParserTest" time="0.033"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.FinancingTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-14T00:54:02.509Z" hostname="de687bb7d2fd" time="0.276">
+  <properties/>
+  <testcase name="matchingAnExpenseRemovesItsForecastWithoutAddingSpending" classname="com.jc.hub.data.FinancingTest" time="0.045"/>
+  <testcase name="financingRoundTripsAndSelectiveBackupsPreserveData" classname="com.jc.hub.data.FinancingTest" time="0.036"/>
+  <testcase name="cashCardAndUnassignedCommitmentsStayDistinct" classname="com.jc.hub.data.FinancingTest" time="0.026"/>
+  <testcase name="partialPaymentsOverdueAndBillsAreReservedOnce" classname="com.jc.hub.data.FinancingTest" time="0.027"/>
+  <testcase name="manualPaymentCountsOnceAndRelinkingReplacesIt" classname="com.jc.hub.data.FinancingTest" time="0.041"/>
+  <testcase name="actualAndExpectedIncomeRemainSeparateAndCurrencyIsolated" classname="com.jc.hub.data.FinancingTest" time="0.024"/>
+  <testcase name="oneBankTransactionCannotPayTwoFinancingInstallments" classname="com.jc.hub.data.FinancingTest" time="0.021"/>
+  <testcase name="deletingOrUnpostingLinkedExpenseReopensInstallment" classname="com.jc.hub.data.FinancingTest" time="0.03"/>
+  <testcase name="agreementTotalsAndCalendarAnchorsAreExplicit" classname="com.jc.hub.data.FinancingTest" time="0.024"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

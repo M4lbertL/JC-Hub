@@ -1,0 +1,1 @@
+8b8fd418c89b4fe6ecb06df99d21592dbff30e40283fd282701655b6cd740f87  doc-deliverables/JCDocuments-0.2.0-Plugin.apk

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.ChequingReviewTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:48:59.387Z" hostname="4b4daf2c5af7" time="0.872">
+  <properties/>
+  <testcase name="rememberedCorrectionResolvesMatchingPreviewRowsAndPersistsPerAccount" classname="com.jc.budget.ChequingReviewTest" time="0.083"/>
+  <testcase name="optionalETransferOriginNoteIsSavedWithoutChangingClassification" classname="com.jc.budget.ChequingReviewTest" time="0.283"/>
+  <testcase name="popupCanRememberTheSelectedTypeForThisAccount" classname="com.jc.budget.ChequingReviewTest" time="0.393"/>
+  <testcase name="linkedTransferAlreadyRecordedOnOtherSideIsSkipped" classname="com.jc.budget.ChequingReviewTest" time="0.113"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

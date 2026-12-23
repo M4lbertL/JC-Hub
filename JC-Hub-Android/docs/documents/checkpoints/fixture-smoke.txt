@@ -1,0 +1,1 @@
+PASS: actual test-pack EPUB, CBZ, XML, SVG and ZIP opened by the recompiled JC codecs.

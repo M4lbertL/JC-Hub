@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.BudgetDraftTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:24.687Z" hostname="de687bb7d2fd" time="0.24">
+  <properties/>
+  <testcase name="rawInvalidEntryAndSplitTextRoundTripWithoutTouchingLedger" classname="com.jc.budget.BudgetDraftTest" time="0.064"/>
+  <testcase name="partialImportsKeepUnselectedRowsAndSourceImagesAsADraft" classname="com.jc.budget.BudgetDraftTest" time="0.042"/>
+  <testcase name="draftsAndScreenshotsSurviveStoreRecreationUntilExplicitDiscard" classname="com.jc.budget.BudgetDraftTest" time="0.056"/>
+  <testcase name="draftImagePathsCannotEscapePrivateDirectory" classname="com.jc.budget.BudgetDraftTest" time="0.027"/>
+  <testcase name="resumedReviewsRecheckNewDuplicatesAndChangedPendingMatches" classname="com.jc.budget.BudgetDraftTest" time="0.051"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

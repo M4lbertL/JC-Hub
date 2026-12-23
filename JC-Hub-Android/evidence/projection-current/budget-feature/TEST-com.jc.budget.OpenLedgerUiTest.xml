@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.OpenLedgerUiTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:49:13.023Z" hostname="4b4daf2c5af7" time="1.935">
+  <properties/>
+  <testcase name="captureAllMainTabsAndMonthlyIncomePlan" classname="com.jc.budget.OpenLedgerUiTest" time="0.972"/>
+  <testcase name="addPopupContainsAllThreeRequestedRoutes" classname="com.jc.budget.OpenLedgerUiTest" time="0.197"/>
+  <testcase name="financingReminderUsesNextUnpaidInstallment" classname="com.jc.budget.OpenLedgerUiTest" time="0.05"/>
+  <testcase name="createAssignedFinancingAndMatchImportedPaymentWithoutDuplicateExpense" classname="com.jc.budget.OpenLedgerUiTest" time="0.716"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.HubUiTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:49:55.820Z" hostname="4b4daf2c5af7" time="4.65">
+  <properties/>
+  <testcase name="startupSkipAppearsAfterReveal" classname="com.jc.hub.HubUiTest" time="0.485"/>
+  <testcase name="scrollInputsUpdateImmediatelyAndPersist" classname="com.jc.hub.HubUiTest" time="1.206"/>
+  <testcase name="prototypeGamesAreListedAndPlayable" classname="com.jc.hub.HubUiTest" time="0.369"/>
+  <testcase name="notesCanBeCreatedAndFound" classname="com.jc.hub.HubUiTest" time="0.375"/>
+  <testcase name="autoScrollStartsDisconnectedAndHasSetupFallback" classname="com.jc.hub.HubUiTest" time="0.578"/>
+  <testcase name="toolsAreOptionalRatherThanBundledNavigation" classname="com.jc.hub.HubUiTest" time="0.356"/>
+  <testcase name="renderHomeForVisualInspection" classname="com.jc.hub.HubUiTest" time="0.233"/>
+  <testcase name="sizeSliderShowsActualPausedHelperAndResizesIt" classname="com.jc.hub.HubUiTest" time="0.51"/>
+  <testcase name="emptyDashboardKeepsBottomNavigationAccessible" classname="com.jc.hub.HubUiTest" time="0.167"/>
+  <testcase name="customLayoutCanBeSavedAndOldLayoutRestored" classname="com.jc.hub.HubUiTest" time="0.371"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable1750642455614647593/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.pocketpipes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable1750642455614647593/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.rooftoprush.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable1750642455614647593/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.shadowvault.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable1750642455614647593/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.flipdistrict.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation11030995518612717042/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation11030995518612717042/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.tasks.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation11030995518612717042/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation11030995518612717042/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.autoscroll.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/7d6006ff6cc3/project/JC-Hub/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation11030995518612717042/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.passwords.apk' Error -2147483643
+]]></system-err>
+</testsuite>

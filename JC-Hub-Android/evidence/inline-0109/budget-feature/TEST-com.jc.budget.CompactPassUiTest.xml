@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.CompactPassUiTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:02:36.200Z" hostname="85ccf63eca56" time="1.8">
+  <properties/>
+  <testcase name="viewSwitchChartDisclosureAndForecastKeepLedgerUnchanged" classname="com.jc.budget.CompactPassUiTest" time="0.391"/>
+  <testcase name="overviewAndCompactBankRowsAtPhoneWidth" classname="com.jc.budget.CompactPassUiTest" time="0.417"/>
+  <testcase name="largerTextKeepsAmountsAndFiltersAccessible" classname="com.jc.budget.CompactPassUiTest" time="0.361"/>
+  <testcase name="oneFilterRowCollapsedDetailsAndHeaderAddStayClearAt320" classname="com.jc.budget.CompactPassUiTest" time="0.63"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

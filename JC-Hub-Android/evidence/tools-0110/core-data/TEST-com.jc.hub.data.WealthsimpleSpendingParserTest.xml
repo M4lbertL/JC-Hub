@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.WealthsimpleSpendingParserTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:38:04.235Z" hostname="e734221c7c82" time="0.275">
+  <properties/>
+  <testcase name="spendingAndCreditHeadersRejectTheWrongAccount" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.02"/>
+  <testcase name="croppedTopAndBottomStayForReview" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.026"/>
+  <testcase name="screenshotHasSevenTransactionsAndNoRunningBalances" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.022"/>
+  <testcase name="yesterdayRequiresCaptureDateAndNeverUsesUploadDate" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.026"/>
+  <testcase name="spendingProfileRoundTripsAndCannotBeAssignedToCredit" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.019"/>
+  <testcase name="detachedPrimaryAmountIsAcceptedButLaterBalanceIsIgnored" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.02"/>
+  <testcase name="purchaseAndInterestHaveCorrectBudgetEffects" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.02"/>
+  <testcase name="detachedSmallBalanceNeverBecomesTheMissingPrimaryAmount" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.032"/>
+  <testcase name="croppedCardRepaymentMerchantIsNotMistakenForACreditAccountHeader" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.041"/>
+  <testcase name="subtitleWithBalanceButMissingMainAmountIsNotAnIncome" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.026"/>
+  <testcase name="combinedMerchantAndAmountAndDetachedCurrencyDoNotCreateExtraRows" classname="com.jc.hub.data.WealthsimpleSpendingParserTest" time="0.023"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

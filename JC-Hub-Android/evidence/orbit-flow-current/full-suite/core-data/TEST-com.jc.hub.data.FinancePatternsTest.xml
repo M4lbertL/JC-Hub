@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.FinancePatternsTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-14T00:54:00.699Z" hostname="de687bb7d2fd" time="0.912">
+  <properties/>
+  <testcase name="monthEndLeapAnchorsAndShortFinalPeriodKeepExplicitFinalDate" classname="com.jc.hub.data.FinancePatternsTest" time="0.031"/>
+  <testcase name="invalidRangesAndOverpaidScheduledRemaindersAreRejectedClearly" classname="com.jc.hub.data.FinancePatternsTest" time="0.028"/>
+  <testcase name="legacyJsonPreservesShorterMaximumTermWithoutMigratingHistory" classname="com.jc.hub.data.FinancePatternsTest" time="0.034"/>
+  <testcase name="tinyAmountsAndLongTermsNeverCreateZeroPaymentsOrExceedLimit" classname="com.jc.hub.data.FinancePatternsTest" time="0.023"/>
+  <testcase name="patternsUseExactDatesAndAmountsWithWeeklyRankedBeforeUnalignedMonthly" classname="com.jc.hub.data.FinancePatternsTest" time="0.023"/>
+  <testcase name="largerFinalRemainderIsAllowedInsteadOfBlockingSave" classname="com.jc.hub.data.FinancePatternsTest" time="0.029"/>
+  <testcase name="fifteenHistoricalPaymentsLeaveOnlyExactFinalAndDoNotCreateExpenses" classname="com.jc.hub.data.FinancePatternsTest" time="0.033"/>
+  <testcase name="explicitDateAndExactTermRoundTripThroughEncryptedBackup" classname="com.jc.hub.data.FinancePatternsTest" time="0.674"/>
+  <testcase name="screenshotRemainderKeepsSixteenPaymentsAndExactLenderTotal" classname="com.jc.hub.data.FinancePatternsTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

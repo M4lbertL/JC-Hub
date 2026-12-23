@@ -1,0 +1,8 @@
+JC Documents uses libarchive-android 1.1.7 (Apache-2.0).
+Copyright 2023 Google LLC; Android bindings maintained by Hai Zhang.
+Upstream: https://github.com/zhanghai/libarchive-android
+Artifact: https://central.sonatype.com/artifact/me.zhanghai.android.libarchive/library/1.1.7
+Native binaries are taken unchanged from the published Android AAR.
+libarchive: https://github.com/libarchive/libarchive (see COPYING).
+The upstream AAR builds with zlib, bzip2, liblzma, LZ4, Zstandard and Mbed TLS;
+upstream repository and its dependency revisions identify their corresponding licenses.

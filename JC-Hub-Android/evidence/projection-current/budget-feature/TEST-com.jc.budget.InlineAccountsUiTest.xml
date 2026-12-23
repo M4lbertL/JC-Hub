@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.InlineAccountsUiTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:49:07.487Z" hostname="4b4daf2c5af7" time="2.778">
+  <properties/>
+  <testcase name="editingAndPaidHistoryReturnToSameIndividualPlanThenAccounts" classname="com.jc.budget.InlineAccountsUiTest" time="0.546"/>
+  <testcase name="providerHeaderExpandsInlineAndOnlyPlanOpensDetails" classname="com.jc.budget.InlineAccountsUiTest" time="0.605"/>
+  <testcase name="providersSectionsAndSubscriptionsRememberIndependentStateAfterRecreation" classname="com.jc.budget.InlineAccountsUiTest" time="0.469"/>
+  <testcase name="subscriptionsExpandInAccountsAndOnlyIndividualEntryOpensEditor" classname="com.jc.budget.InlineAccountsUiTest" time="0.364"/>
+  <testcase name="createProviderAndPlanFromAccountsNeverRequiresProviderPage" classname="com.jc.budget.InlineAccountsUiTest" time="0.522"/>
+  <testcase name="unassignedPlansAndMixedCurrenciesRemainInlineInSlateControl" classname="com.jc.budget.InlineAccountsUiTest" time="0.271"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

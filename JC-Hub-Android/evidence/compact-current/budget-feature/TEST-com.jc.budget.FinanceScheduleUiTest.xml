@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.FinanceScheduleUiTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-14T07:17:39.619Z" hostname="092dbeef18fb" time="1.232">
+  <properties/>
+  <testcase name="existingScheduleCheckboxMarksAndUndoesHistoryAndAdvancesReminder" classname="com.jc.budget.FinanceScheduleUiTest" time="0.253"/>
+  <testcase name="addOngoingBiweeklyPlanWithTwoPriorPaymentsWithoutAffectingCashOrExpenses" classname="com.jc.budget.FinanceScheduleUiTest" time="0.576"/>
+  <testcase name="historicalPaymentCanBeMatchedToImportedExpenseWithoutAddingAnotherExpense" classname="com.jc.budget.FinanceScheduleUiTest" time="0.186"/>
+  <testcase name="changingPaidPlanFrequencyRequiresConfirmationAndKeepsPaymentDates" classname="com.jc.budget.FinanceScheduleUiTest" time="0.217"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

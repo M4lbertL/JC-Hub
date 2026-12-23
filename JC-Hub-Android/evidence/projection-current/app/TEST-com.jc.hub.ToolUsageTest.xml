@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.ToolUsageTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:50:05.221Z" hostname="4b4daf2c5af7" time="0.066">
+  <properties/>
+  <testcase name="mostUsedBeatsMostRecentAndPersists" classname="com.jc.hub.ToolUsageTest" time="0.039"/>
+  <testcase name="unsupportedPagesDoNotBecomeToolsAndDefaultsAreStable" classname="com.jc.hub.ToolUsageTest" time="0.026"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

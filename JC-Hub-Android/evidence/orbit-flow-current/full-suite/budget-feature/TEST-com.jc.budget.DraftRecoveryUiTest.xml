@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.DraftRecoveryUiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:28.523Z" hostname="de687bb7d2fd" time="3.18">
+  <properties/>
+  <testcase name="manualDraftSurvivesOutsideTapCloseAndActivityRecreationAndSavesOnce" classname="com.jc.budget.DraftRecoveryUiTest" time="1.393"/>
+  <testcase name="screenshotReviewAndUnappliedEditSurviveReopenThenImportClearsOnlyCompletedDraft" classname="com.jc.budget.DraftRecoveryUiTest" time="1.396"/>
+  <testcase name="discardRequiresConfirmationAndDoesNotDeleteSavedTransactions" classname="com.jc.budget.DraftRecoveryUiTest" time="0.389"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

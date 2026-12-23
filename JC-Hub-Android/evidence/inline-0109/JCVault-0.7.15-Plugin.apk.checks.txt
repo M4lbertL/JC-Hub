@@ -1,0 +1,224 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0
+Signer #1 certificate SHA-1 digest: 79d2a14427800c293df89b6d3274ae3d071fb3d4
+Signer #1 certificate MD5 digest: 2538fe58fb29754720357579b7513de0
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 8cee54cc68dce972a924b40ac7495fd946ddfc5a0ced67d0a6f499f889b7979a
+Signer #1 public key SHA-1 digest: 6b07999cda112ee4836c1ddbddd60c2ad114ee65
+Signer #1 public key MD5 digest: 706a2a3b5d5adee49ed1d16973e7463e
+
+package: name='com.jc.tools.passwords' versionCode='5' versionName='0.7.15-plugin' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'28'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.USE_BIOMETRIC'
+uses-permission: name='com.jc.hub.preview.permission.PANELS'
+uses-permission: name='com.jc.hub.preview.permission.OPEN_PLUGIN'
+uses-permission: name='com.jc.tools.passwords.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'JC Hub · Passwords'
+application-label-af:'JC Hub · Passwords'
+application-label-am:'JC Hub · Passwords'
+application-label-ar:'JC Hub · Passwords'
+application-label-as:'JC Hub · Passwords'
+application-label-az:'JC Hub · Passwords'
+application-label-be:'JC Hub · Passwords'
+application-label-bg:'JC Hub · Passwords'
+application-label-bn:'JC Hub · Passwords'
+application-label-bs:'JC Hub · Passwords'
+application-label-ca:'JC Hub · Passwords'
+application-label-cs:'JC Hub · Passwords'
+application-label-da:'JC Hub · Passwords'
+application-label-de:'JC Hub · Passwords'
+application-label-el:'JC Hub · Passwords'
+application-label-en-AU:'JC Hub · Passwords'
+application-label-en-CA:'JC Hub · Passwords'
+application-label-en-GB:'JC Hub · Passwords'
+application-label-en-IN:'JC Hub · Passwords'
+application-label-en-XC:'JC Hub · Passwords'
+application-label-es:'JC Hub · Passwords'
+application-label-es-US:'JC Hub · Passwords'
+application-label-et:'JC Hub · Passwords'
+application-label-eu:'JC Hub · Passwords'
+application-label-fa:'JC Hub · Passwords'
+application-label-fi:'JC Hub · Passwords'
+application-label-fr:'JC Hub · Passwords'
+application-label-fr-CA:'JC Hub · Passwords'
+application-label-gl:'JC Hub · Passwords'
+application-label-gu:'JC Hub · Passwords'
+application-label-hi:'JC Hub · Passwords'
+application-label-hr:'JC Hub · Passwords'
+application-label-hu:'JC Hub · Passwords'
+application-label-hy:'JC Hub · Passwords'
+application-label-in:'JC Hub · Passwords'
+application-label-is:'JC Hub · Passwords'
+application-label-it:'JC Hub · Passwords'
+application-label-iw:'JC Hub · Passwords'
+application-label-ja:'JC Hub · Passwords'
+application-label-ka:'JC Hub · Passwords'
+application-label-kk:'JC Hub · Passwords'
+application-label-km:'JC Hub · Passwords'
+application-label-kn:'JC Hub · Passwords'
+application-label-ko:'JC Hub · Passwords'
+application-label-ky:'JC Hub · Passwords'
+application-label-lo:'JC Hub · Passwords'
+application-label-lt:'JC Hub · Passwords'
+application-label-lv:'JC Hub · Passwords'
+application-label-mk:'JC Hub · Passwords'
+application-label-ml:'JC Hub · Passwords'
+application-label-mn:'JC Hub · Passwords'
+application-label-mr:'JC Hub · Passwords'
+application-label-ms:'JC Hub · Passwords'
+application-label-my:'JC Hub · Passwords'
+application-label-nb:'JC Hub · Passwords'
+application-label-ne:'JC Hub · Passwords'
+application-label-nl:'JC Hub · Passwords'
+application-label-or:'JC Hub · Passwords'
+application-label-pa:'JC Hub · Passwords'
+application-label-pl:'JC Hub · Passwords'
+application-label-pt:'JC Hub · Passwords'
+application-label-pt-BR:'JC Hub · Passwords'
+application-label-pt-PT:'JC Hub · Passwords'
+application-label-ro:'JC Hub · Passwords'
+application-label-ru:'JC Hub · Passwords'
+application-label-si:'JC Hub · Passwords'
+application-label-sk:'JC Hub · Passwords'
+application-label-sl:'JC Hub · Passwords'
+application-label-sq:'JC Hub · Passwords'
+application-label-sr:'JC Hub · Passwords'
+application-label-sr-Latn:'JC Hub · Passwords'
+application-label-sv:'JC Hub · Passwords'
+application-label-sw:'JC Hub · Passwords'
+application-label-ta:'JC Hub · Passwords'
+application-label-te:'JC Hub · Passwords'
+application-label-th:'JC Hub · Passwords'
+application-label-tl:'JC Hub · Passwords'
+application-label-tr:'JC Hub · Passwords'
+application-label-uk:'JC Hub · Passwords'
+application-label-ur:'JC Hub · Passwords'
+application-label-uz:'JC Hub · Passwords'
+application-label-vi:'JC Hub · Passwords'
+application-label-zh-CN:'JC Hub · Passwords'
+application-label-zh-HK:'JC Hub · Passwords'
+application-label-zh-TW:'JC Hub · Passwords'
+application-label-zu:'JC Hub · Passwords'
+application-icon-160:'res/drawable/app_passwords.xml'
+application-icon-240:'res/drawable/app_passwords.xml'
+application-icon-320:'res/drawable/app_passwords.xml'
+application-icon-65535:'res/drawable/app_passwords.xml'
+application: label='JC Hub · Passwords' icon='res/drawable/app_passwords.xml'
+application-debuggable
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+other-activities
+other-receivers
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '160' '240' '320' '65535'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+
+
+N: android=http://schemas.android.com/apk/res/android
+  E: manifest (line=2)
+    A: android:versionCode(0x0101021b)=(type 0x10)0x5
+    A: android:versionName(0x0101021c)="0.7.15-plugin" (Raw: "0.7.15-plugin")
+    A: android:compileSdkVersion(0x01010572)=(type 0x10)0x24
+    A: android:compileSdkVersionCodename(0x01010573)="16" (Raw: "16")
+    A: package="com.jc.tools.passwords" (Raw: "com.jc.tools.passwords")
+    A: platformBuildVersionCode=(type 0x10)0x24
+    A: platformBuildVersionName=(type 0x10)0x10
+    E: uses-sdk (line=7)
+      A: android:minSdkVersion(0x0101020c)=(type 0x10)0x1c
+      A: android:targetSdkVersion(0x01010270)=(type 0x10)0x24
+    E: uses-permission (line=11)
+      A: android:name(0x01010003)="android.permission.USE_BIOMETRIC" (Raw: "android.permission.USE_BIOMETRIC")
+    E: uses-permission (line=12)
+      A: android:name(0x01010003)="com.jc.hub.preview.permission.PANELS" (Raw: "com.jc.hub.preview.permission.PANELS")
+    E: uses-permission (line=13)
+      A: android:name(0x01010003)="com.jc.hub.preview.permission.OPEN_PLUGIN" (Raw: "com.jc.hub.preview.permission.OPEN_PLUGIN")
+    E: queries (line=15)
+      E: package (line=16)
+        A: android:name(0x01010003)="com.jc.hub.preview" (Raw: "com.jc.hub.preview")
+      E: package (line=17)
+        A: android:name(0x01010003)="com.google.android.googlequicksearchbox" (Raw: "com.google.android.googlequicksearchbox")
+      E: package (line=18)
+        A: android:name(0x01010003)="com.github.android" (Raw: "com.github.android")
+      E: package (line=19)
+        A: android:name(0x01010003)="com.microsoft.office.outlook" (Raw: "com.microsoft.office.outlook")
+      E: package (line=20)
+        A: android:name(0x01010003)="com.amazon.mShop.android.shopping" (Raw: "com.amazon.mShop.android.shopping")
+      E: package (line=21)
+        A: android:name(0x01010003)="com.valvesoftware.android.steam.community" (Raw: "com.valvesoftware.android.steam.community")
+      E: package (line=22)
+        A: android:name(0x01010003)="com.spotify.music" (Raw: "com.spotify.music")
+      E: package (line=23)
+        A: android:name(0x01010003)="com.netflix.mediaclient" (Raw: "com.netflix.mediaclient")
+      E: package (line=24)
+        A: android:name(0x01010003)="com.paypal.android.p2pmobile" (Raw: "com.paypal.android.p2pmobile")
+    E: permission (line=27)
+      A: android:name(0x01010003)="com.jc.tools.passwords.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.jc.tools.passwords.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+      A: android:protectionLevel(0x01010009)=(type 0x11)0x2
+    E: uses-permission (line=31)
+      A: android:name(0x01010003)="com.jc.tools.passwords.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.jc.tools.passwords.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+    E: application (line=33)
+      A: android:theme(0x01010000)=@0x0103022e
+      A: android:label(0x01010001)="JC Hub · Passwords" (Raw: "JC Hub · Passwords")
+      A: android:icon(0x01010002)=@0x7f040004
+      A: android:debuggable(0x0101000f)=(type 0x12)0xffffffff
+      A: android:allowBackup(0x01010280)=(type 0x12)0x0
+      A: android:extractNativeLibs(0x010104ea)=(type 0x12)0x0
+      A: android:fullBackupContent(0x010104eb)=(type 0x12)0x0
+      A: android:usesCleartextTraffic(0x010104ec)=(type 0x12)0x0
+      A: android:appComponentFactory(0x0101057a)="androidx.core.app.CoreComponentFactory" (Raw: "androidx.core.app.CoreComponentFactory")
+      A: android:dataExtractionRules(0x0101063e)=@0x7f0b0000
+      E: provider (line=44)
+        A: android:name(0x01010003)="com.jc.passwords.VaultShortcutProvider" (Raw: "com.jc.passwords.VaultShortcutProvider")
+        A: android:permission(0x01010006)="com.jc.hub.preview.permission.PANELS" (Raw: "com.jc.hub.preview.permission.PANELS")
+        A: android:exported(0x01010010)=(type 0x12)0xffffffff
+        A: android:authorities(0x01010018)="com.jc.tools.passwords.shortcuts" (Raw: "com.jc.tools.passwords.shortcuts")
+      E: activity (line=50)
+        A: android:name(0x01010003)="com.jc.passwords.PasswordsActivity" (Raw: "com.jc.passwords.PasswordsActivity")
+        A: android:permission(0x01010006)="com.jc.hub.preview.permission.OPEN_PLUGIN" (Raw: "com.jc.hub.preview.permission.OPEN_PLUGIN")
+        A: android:exported(0x01010010)=(type 0x12)0xffffffff
+        A: android:taskAffinity(0x01010012)="" (Raw: "")
+        A: android:excludeFromRecents(0x01010017)=(type 0x12)0xffffffff
+      E: provider (line=57)
+        A: android:name(0x01010003)="androidx.startup.InitializationProvider" (Raw: "androidx.startup.InitializationProvider")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        A: android:authorities(0x01010018)="com.jc.tools.passwords.androidx-startup" (Raw: "com.jc.tools.passwords.androidx-startup")
+        E: meta-data (line=61)
+          A: android:name(0x01010003)="androidx.emoji2.text.EmojiCompatInitializer" (Raw: "androidx.emoji2.text.EmojiCompatInitializer")
+          A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+        E: meta-data (line=64)
+          A: android:name(0x01010003)="androidx.lifecycle.ProcessLifecycleInitializer" (Raw: "androidx.lifecycle.ProcessLifecycleInitializer")
+          A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+        E: meta-data (line=67)
+          A: android:name(0x01010003)="androidx.profileinstaller.ProfileInstallerInitializer" (Raw: "androidx.profileinstaller.ProfileInstallerInitializer")
+          A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+      E: receiver (line=72)
+        A: android:name(0x01010003)="androidx.profileinstaller.ProfileInstallReceiver" (Raw: "androidx.profileinstaller.ProfileInstallReceiver")
+        A: android:permission(0x01010006)="android.permission.DUMP" (Raw: "android.permission.DUMP")
+        A: android:enabled(0x0101000e)=(type 0x12)0xffffffff
+        A: android:exported(0x01010010)=(type 0x12)0xffffffff
+        A: android:directBootAware(0x01010505)=(type 0x12)0x0
+        E: intent-filter (line=78)
+          E: action (line=79)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.INSTALL_PROFILE" (Raw: "androidx.profileinstaller.action.INSTALL_PROFILE")
+        E: intent-filter (line=81)
+          E: action (line=82)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.SKIP_FILE" (Raw: "androidx.profileinstaller.action.SKIP_FILE")
+        E: intent-filter (line=84)
+          E: action (line=85)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.SAVE_PROFILE" (Raw: "androidx.profileinstaller.action.SAVE_PROFILE")
+        E: intent-filter (line=87)
+          E: action (line=88)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.BENCHMARK_OPERATION" (Raw: "androidx.profileinstaller.action.BENCHMARK_OPERATION")

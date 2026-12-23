@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.HubWidgetAmountsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T07:09:47.602Z" hostname="092dbeef18fb" time="0.01">
+  <properties/>
+  <testcase name="quickAccessPresetDoesNotReplaceSavedLayouts" classname="com.jc.hub.HubWidgetAmountsTest" time="0.002"/>
+  <testcase name="spendingSeparatesRefundsPendingFutureTransfersAndCurrencies" classname="com.jc.hub.HubWidgetAmountsTest" time="0.003"/>
+  <testcase name="upcomingUsesUnpaidRemainderAndExcludesPausedSubscriptionsAndOtherCurrencies" classname="com.jc.hub.HubWidgetAmountsTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

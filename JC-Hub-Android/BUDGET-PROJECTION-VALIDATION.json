@@ -1,0 +1,93 @@
+{
+  "release": "JCBudget 0.7.27",
+  "baseline": "JC-Hub-0.10.8-Budget-0.7.26-Compact-Source.zip",
+  "baseline_sha256": "260afa5c5103370b2f810adf90f95ab6606959e024a67bfbaeb6e32f47f1ea66",
+  "hub_changed": false,
+  "vault_changed": false,
+  "physical_device_tested": false,
+  "apk_runtime_tested": false,
+  "tests": {
+    "core-data": {
+      "tests": 136,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "budget-feature": {
+      "tests": 94,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 61,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passwords-feature": {
+      "tests": 33,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "unchanged_baseline_files": 489,
+  "changed_baseline_files": [
+    "JC-Hub/README.md",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/BudgetDrafts.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/BudgetForms.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/BudgetScreen.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/OrbitFlow.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/OverviewManagers.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/PaymentCalendarPanels.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/SpendingOutlookPanel.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/ArcticNightUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/BudgetUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/CompactLayoutUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/ManagersUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/OrbitTabsUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/PaymentOutlookUiTest.kt",
+    "JC-Hub/core-data/src/main/java/com/jc/hub/data/BudgetModel.kt",
+    "JC-Hub/core-data/src/main/java/com/jc/hub/data/BudgetStore.kt",
+    "JC-Hub/core-data/src/main/java/com/jc/hub/data/PaymentCalendar.kt",
+    "JC-Hub/evidence/screenshots/arctic-night-overview.png",
+    "JC-Hub/evidence/screenshots/budget-open-ledger-overview.png",
+    "JC-Hub/evidence/screenshots/budget-overview.png",
+    "JC-Hub/evidence/screenshots/compact-budget-overview-360.png",
+    "JC-Hub/evidence/screenshots/manager-018-overview-commitments.png",
+    "JC-Hub/evidence/screenshots/manager-018-overview-daily.png",
+    "JC-Hub/evidence/screenshots/orbit-016-overview-insights.png",
+    "JC-Hub/evidence/screenshots/orbit-016-overview.png",
+    "JC-Hub/evidence/screenshots/overview-024-coming.png",
+    "JC-Hub/evidence/screenshots/overview-024-spending.png",
+    "JC-Hub/evidence/screenshots/slate-budget-violet.png",
+    "JC-Hub/evidence/screenshots/slate-control-overview.png",
+    "JC-Hub/evidence/screenshots/usability-021-compact.png",
+    "JC-Hub/tools/budget/build.gradle.kts",
+    "JC-Hub/tools/budget-standalone/build.gradle.kts"
+  ],
+  "parsers_original_keys_finance_and_subscription_schedules_hub_vault_preserved": true,
+  "transaction_metadata": "Optional forecast match retained in JSON/encrypted backups, drafts and pending replacements; blank default for old files.",
+  "apks": [
+    {
+      "file": "JCBudget-0.7.27-Plugin.apk",
+      "bytes": 90731321,
+      "sha256": "7858f7ab75adbd6383196fa92ef0fd7df5b40a8e988a52375d216fae45a46f60",
+      "certificate_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "package_version": "package: name='com.jc.tools.budget' versionCode='28' versionName='0.7.27-plugin' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "zipalign_16kb": true,
+      "zip_crc": true
+    },
+    {
+      "file": "JCBudget-0.7.27-Standalone.apk",
+      "bytes": 90731337,
+      "sha256": "4257ed35af0c07b8ce3d19cab8ab524a1962eaf0d21dcb198f6f20695ff0d7cb",
+      "certificate_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "package_version": "package: name='com.jc.tools.budget' versionCode='28' versionName='0.7.27' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "zipalign_16kb": true,
+      "zip_crc": true
+    }
+  ],
+  "total_tests": 324
+}

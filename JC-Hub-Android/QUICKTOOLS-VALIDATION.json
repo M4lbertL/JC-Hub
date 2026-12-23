@@ -1,0 +1,71 @@
+{
+  "release": "JC Hub 0.10.7 Orbit Flow; Budget 0.7.25; Vault 0.7.14",
+  "hub_baseline": "Recovered 0.10.5 source; missing 0.11/0.12.3 Hub changes are not reconstructed",
+  "approved_design": "Concept 2 Orbit Dock, named Orbit Flow",
+  "tests": {
+    "core-data": 111,
+    "app": 30,
+    "passwords-feature": 33,
+    "budget-feature": 84
+  },
+  "total_unique_tests": 258,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "physical_device_tested": false,
+  "live_biometric_hardware_tested": false,
+  "ui_validation": "Native Robolectric rendering at 360dp; synthetic small/wide and compact layouts inspected",
+  "original_signing_key_preserved": true,
+  "vault_encryption_and_biometric_storage_code_unchanged": true,
+  "game_source_files_unchanged_in_workspace": 663,
+  "game_plugins_built": false,
+  "plugin_apks_bundled_in_hub": false,
+  "packaged_project_scope": [
+    "Hub",
+    "Budget plugin/standalone",
+    "Vault plugin",
+    "shared modules"
+  ],
+  "apks": [
+    {
+      "file": "JC-Hub-0.10.7-Orbit-Flow.apk",
+      "package": "com.jc.hub.preview",
+      "version_code": 46,
+      "manifest": "package: name='com.jc.hub.preview' versionCode='46' versionName='0.10.7-orbit-flow' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "bytes": 20758493,
+      "sha256": "5485cbd100f9587dc3313d1142cad36e13070b2978a57c9bbf5c01718989bac2",
+      "original_certificate": true,
+      "zipalign_16kb": true
+    },
+    {
+      "file": "JCBudget-0.7.25-Plugin.apk",
+      "package": "com.jc.tools.budget",
+      "version_code": 26,
+      "manifest": "package: name='com.jc.tools.budget' versionCode='26' versionName='0.7.25-plugin' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "bytes": 67296420,
+      "sha256": "5c4586021815a63e6d3a286c70e4cd55e118a45f07bfc8acd7290646ee15b913",
+      "original_certificate": true,
+      "zipalign_16kb": true
+    },
+    {
+      "file": "JCBudget-0.7.25-Standalone.apk",
+      "package": "com.jc.tools.budget",
+      "version_code": 26,
+      "manifest": "package: name='com.jc.tools.budget' versionCode='26' versionName='0.7.25' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "bytes": 67296420,
+      "sha256": "8f7db57ec9c11cf55b8e8f841b1e648650606a96ea87c72a0f76d7d3ab70a159",
+      "original_certificate": true,
+      "zipalign_16kb": true
+    },
+    {
+      "file": "JCPasswords-0.7.14-Plugin.apk",
+      "package": "com.jc.tools.passwords",
+      "version_code": 4,
+      "manifest": "package: name='com.jc.tools.passwords' versionCode='4' versionName='0.7.14-plugin' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "bytes": 20291115,
+      "sha256": "68b10c8cea9e07c6a41beb75c0016d823dd659cf875ac805faf300f789e4da3b",
+      "original_certificate": true,
+      "zipalign_16kb": true
+    }
+  ]
+}

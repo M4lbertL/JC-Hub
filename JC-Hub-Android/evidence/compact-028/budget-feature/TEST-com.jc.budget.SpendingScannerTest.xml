@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.SpendingScannerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:46:08.383Z" hostname="bdfb59371a37" time="0.308">
+  <properties/>
+  <testcase name="repaymentOnlyLinksCardWhenExplicitRuleWasSaved" classname="com.jc.budget.SpendingScannerTest" time="0.083"/>
+  <testcase name="selectedSpendingAccountShowsDedicatedParserAndCreditKeepsItsOwn" classname="com.jc.budget.SpendingScannerTest" time="0.091"/>
+  <testcase name="reviewImportsOnlyPrimaryAmountsAndDetectsRepeatImport" classname="com.jc.budget.SpendingScannerTest" time="0.132"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

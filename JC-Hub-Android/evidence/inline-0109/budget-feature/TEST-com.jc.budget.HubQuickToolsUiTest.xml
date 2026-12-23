@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.HubQuickToolsUiTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:02:44.471Z" hostname="85ccf63eca56" time="0.527">
+  <properties/>
+  <testcase name="incomeShortcutCreatesIncomeRatherThanExpense" classname="com.jc.budget.HubQuickToolsUiTest" time="0.269"/>
+  <testcase name="calendarShortcutOpensTheExistingPaymentCalendar" classname="com.jc.budget.HubQuickToolsUiTest" time="0.258"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

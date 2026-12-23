@@ -1,0 +1,1 @@
+746aec21821ac613b0df2993bb585c314629d4e983ae6eae34410c1260ff5d6b  output/JCDocuments-0.3.0-Plugin.apk

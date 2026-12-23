@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.ArcticNightUiTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:40:40.518Z" hostname="e734221c7c82" time="15.808">
+  <properties/>
+  <testcase name="orbitOpensLiveCardAndLayoutSwitchPersistsWithoutChangingLedger" classname="com.jc.budget.ArcticNightUiTest" time="14.434"/>
+  <testcase name="createCustomSubscriptionCategoryFromTransactionAndKeepEntry" classname="com.jc.budget.ArcticNightUiTest" time="1.374"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

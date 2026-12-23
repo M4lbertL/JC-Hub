@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.SlateThemeUiTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:49:21.653Z" hostname="4b4daf2c5af7" time="0.324">
+  <properties/>
+  <testcase name="allOfferedAccentsRoundTripAcrossLightAndDarkThemes" classname="com.jc.budget.SlateThemeUiTest" time="0.057"/>
+  <testcase name="changingAccentPersistsAndKeepsExistingBudgetData" classname="com.jc.budget.SlateThemeUiTest" time="0.267"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

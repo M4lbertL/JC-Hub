@@ -1,0 +1,9 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/auto_scroll_disclosure"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRequestAccessibilityButton"
+    android:notificationTimeout="0"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="false"
+    android:isAccessibilityTool="false"/>

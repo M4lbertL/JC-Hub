@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.OrbitTabsUiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:44.284Z" hostname="de687bb7d2fd" time="2.742">
+  <properties/>
+  <testcase name="allTabsAndRedesignedRoutesKeepLedgerAndCustomIcons" classname="com.jc.budget.OrbitTabsUiTest" time="2.228"/>
+  <testcase name="emptyScreensStayUsefulAtNarrowWidth" classname="com.jc.budget.OrbitTabsUiTest" time="0.328"/>
+  <testcase name="decimalsFormatOnBlurAndDoneWithoutInterruptingEntryOrChangingIntegers" classname="com.jc.budget.OrbitTabsUiTest" time="0.186"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

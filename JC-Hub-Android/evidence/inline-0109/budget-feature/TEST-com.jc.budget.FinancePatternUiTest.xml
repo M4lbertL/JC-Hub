@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.FinancePatternUiTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:02:40.788Z" hostname="85ccf63eca56" time="2.204">
+  <properties/>
+  <testcase name="invalidFinalDateBlocksSaveAndExplainsDateError" classname="com.jc.budget.FinancePatternUiTest" time="0.406"/>
+  <testcase name="totalAndTwoDatesSuggestPatternAndSaveWithoutTypingAmountOrCount" classname="com.jc.budget.FinancePatternUiTest" time="0.631"/>
+  <testcase name="existingActualPaymentIsKeptWhenFinalRemainderChanges" classname="com.jc.budget.FinancePatternUiTest" time="0.209"/>
+  <testcase name="editableFinalAmountUpdatesAgreementTotalExplicitly" classname="com.jc.budget.FinancePatternUiTest" time="0.38"/>
+  <testcase name="choosingMonthlyAlternativeRetainsFinalDueDateAndExactTotal" classname="com.jc.budget.FinancePatternUiTest" time="0.314"/>
+  <testcase name="blankAgreementTotalUsesPurchaseAndKeepsManuallyEnteredCount" classname="com.jc.budget.FinancePatternUiTest" time="0.262"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

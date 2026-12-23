@@ -1,0 +1,57 @@
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:47:27: warning: 'class ProgressDialog : AlertDialog' is deprecated. Deprecated in Java.
+ private var exportDialog:ProgressDialog?=null
+                          ^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:99:76: warning: 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+  root.setOnApplyWindowInsetsListener{v,insets->v.setPadding(dp(10),insets.systemWindowInsetTop+dp(8),dp(10),insets.systemWindowInsetBottom+dp(8));insets};root.requestApplyInsets()
+                                                                           ^^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:99:117: warning: 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+  root.setOnApplyWindowInsetsListener{v,insets->v.setPadding(dp(10),insets.systemWindowInsetTop+dp(8),dp(10),insets.systemWindowInsetBottom+dp(8));insets};root.requestApplyInsets()
+                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:185:16: warning: 'constructor(p0: Context!): ProgressDialog' is deprecated. Deprecated in Java.
+  val progress=ProgressDialog(this).apply{setMessage("Exporting PDF locally…");setCancelable(false);show()};exportDialog=progress
+               ^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:185:43: warning: 'fun setMessage(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+  val progress=ProgressDialog(this).apply{setMessage("Exporting PDF locally…");setCancelable(false);show()};exportDialog=progress
+                                          ^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:197:16: warning: 'constructor(p0: Context!): ProgressDialog' is deprecated. Deprecated in Java.
+  val progress=ProgressDialog(this).apply{setMessage("Recognizing page locally…");setCancelable(false);show()}
+               ^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:197:43: warning: 'fun setMessage(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+  val progress=ProgressDialog(this).apply{setMessage("Recognizing page locally…");setCancelable(false);show()}
+                                          ^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:256:75: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "text"->{cs.beginText();cs.setFont(PDType1Font.HELVETICA,textSize);cs.setNonStrokingColor(Color.red(inkColor),Color.green(inkColor),Color.blue(inkColor));cs.newLineAtOffset(x(path.first().first),y(path.first().second));cs.showText(pendingText);cs.endText()}
+                                                                          ^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:257:219: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "highlight"->{val first=path.first();val last=path.last();val state=com.tom_roush.pdfbox.pdmodel.graphics.state.PDExtendedGraphicsState();state.nonStrokingAlphaConstant=0.3f;cs.setGraphicsStateParameters(state);cs.setNonStrokingColor(255,230,0);cs.addRect(minOf(x(first.first),x(last.first)),minOf(y(first.second),y(last.second)),kotlin.math.abs(x(first.first)-x(last.first)),kotlin.math.abs(y(first.second)-y(last.second)));cs.fill()}
+                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:258:16: warning: 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "ink"->{cs.setStrokingColor(Color.red(inkColor),Color.green(inkColor),Color.blue(inkColor));cs.setLineWidth(inkWidth);cs.moveTo(x(path.first().first),y(path.first().second));path.drop(1).forEach{cs.lineTo(x(it.first),y(it.second))};cs.stroke()}
+               ^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:259:78: warning: 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "underline","line","rectangle"->{val a=path.first();val b=path.last();cs.setStrokingColor(Color.red(inkColor),Color.green(inkColor),Color.blue(inkColor));cs.setLineWidth(inkWidth);if(mode=="rectangle"){cs.addRect(minOf(x(a.first),x(b.first)),minOf(y(a.second),y(b.second)),kotlin.math.abs(x(a.first)-x(b.first)),kotlin.math.abs(y(a.second)-y(b.second)))}else{cs.moveTo(x(a.first),y(a.second));cs.lineTo(x(b.first),if(mode=="underline")y(a.second)else y(b.second))};cs.stroke()}
+                                                                             ^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:323:15: warning: this declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+ override fun onBackPressed(){if(!exporting)confirmDiscard{super.onBackPressed()}}
+              ^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:323:66: warning: 'fun onBackPressed(): Unit' is deprecated. Deprecated in Java.
+ override fun onBackPressed(){if(!exporting)confirmDiscard{super.onBackPressed()}}
+                                                                 ^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfAdvanced.kt:98:8: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    cs.setNonStrokingColor(70,80,90);cs.beginText();cs.setFont(font,size);cs.newLineAtOffset(x,y);cs.showText(text);cs.endText()
+       ^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:71:87: warning: 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+  setContentView(root);root.setOnApplyWindowInsetsListener{v,i->v.setPadding(dp(10),i.systemWindowInsetTop+dp(4),dp(10),i.systemWindowInsetBottom+dp(4));i};root.requestApplyInsets()
+                                                                                      ^^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:71:123: warning: 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+  setContentView(root);root.setOnApplyWindowInsetsListener{v,i->v.setPadding(dp(10),i.systemWindowInsetTop+dp(4),dp(10),i.systemWindowInsetBottom+dp(4));i};root.requestApplyInsets()
+                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:238:15: warning: this declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+ override fun onBackPressed(){guard{if(editor!=null||editing||selected!=null||workBack!=null){workBack?.invoke()?:dashboard()}else exitDocument()}}
+              ^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/OcrWorkspace.kt:18:24: warning: 'constructor(p0: Context!): ProgressDialog' is deprecated. Deprecated in Java.
+  val busy=android.app.ProgressDialog(a).apply{setMessage("Recognizing text…");setCancelable(false);show()}
+                       ^^^^^^^^^^^^^^
+work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/OcrWorkspace.kt:18:48: warning: 'fun setMessage(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+  val busy=android.app.ProgressDialog(a).apply{setMessage("Recognizing text…");setCancelable(false);show()}
+                                               ^^^^^^^^^^

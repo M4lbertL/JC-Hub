@@ -1,0 +1,2 @@
+803c877ddd0a7bdebbb2e441a9ba7d95dce55248e3db04a7f293f5b250d2516f  deliverables/JCAuthenticator-0.1.1-Plugin.apk
+f6dbcebef58522571fe0821acaa56e55afda035eb1f56420b9625165bbfd4cfa  deliverables/JCPDF-0.1.1-Plugin.apk

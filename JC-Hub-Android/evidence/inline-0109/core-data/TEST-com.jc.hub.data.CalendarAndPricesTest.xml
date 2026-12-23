@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.CalendarAndPricesTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-16T05:50:16.207Z" hostname="85ccf63eca56" time="0.688">
+  <properties/>
+  <testcase name="simultaneousSubscriptionAnnualAndRegularChargesRemainDistinctForecasts" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.02"/>
+  <testcase name="calendarCombinesAllSourcesAndAnnualTrialEntriesWithoutChangingLedger" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.021"/>
+  <testcase name="trialNeedsAValidDateAndRegularChargesCannotPrecedeTrialEnd" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.019"/>
+  <testcase name="priceChangesAreDatedAndNotesOrStatusChangesDoNotInventChanges" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.013"/>
+  <testcase name="calendarCurrencyRangeAndPaidBillMatchingUseActualPostedPayments" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.014"/>
+  <testcase name="newStateRoundTripsThroughEncryptedAndSelectiveBackup" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.559"/>
+  <testcase name="legacyPriceFirstChangeKeepsUnknownStartDateAndRecordsCurrencyAndCycle" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.023"/>
+  <testcase name="oldJsonGetsSafeDefaultsWithoutInventingPricesOrTrials" classname="com.jc.hub.data.CalendarAndPricesTest" time="0.017"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

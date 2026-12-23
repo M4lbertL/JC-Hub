@@ -1,0 +1,81 @@
+{
+  "release": "JC Hub 0.10.8 compact / JCBudget 0.7.26",
+  "hub_baseline": "Uploaded JC Hub 0.10.7 source, code 46. Missing 0.11 changes have not been reconstructed.",
+  "baseline_sha256": "39ab5cc33f2c318dd3d59e0407e24264fbd4527f9538d40b3a9d2cd3617b623a",
+  "physical_device_tested": false,
+  "apk_runtime_tested": false,
+  "tests": {
+    "core-data": {
+      "tests": 111,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 61,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "budget-feature": {
+      "tests": 87,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passwords-feature": {
+      "tests": 33,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "changed_baseline_files": [
+    "JC-Hub/README.md",
+    "JC-Hub/app/build.gradle.kts",
+    "JC-Hub/app/src/main/java/com/jc/hub/DashboardHome.kt",
+    "JC-Hub/app/src/main/java/com/jc/hub/OrbitWidgets.kt",
+    "JC-Hub/app/src/test/java/com/jc/hub/DashboardIntegrationUiTest.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/FinancePaymentsPanel.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/OrbitFlow.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/PaymentCalendarPanels.kt",
+    "JC-Hub/budget-feature/src/main/java/com/jc/budget/SpendingOutlookPanel.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/BudgetMaintenanceUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/PaymentOutlookUiTest.kt",
+    "JC-Hub/budget-feature/src/test/java/com/jc/budget/TransactionDeletionTest.kt",
+    "JC-Hub/tools/budget/build.gradle.kts",
+    "JC-Hub/tools/budget-standalone/build.gradle.kts"
+  ],
+  "unchanged_baseline_files": 344,
+  "financial_data_parsers_keys_saved_layouts_vault_and_unrelated_plugins_preserved": true,
+  "apks": [
+    {
+      "filename": "JC-Hub-0.10.8-Compact.apk",
+      "bytes": 38247062,
+      "sha256": "d8d4312e8014a813e64164aa3b7e6b204bbbd941edef2cafc2828712ec2fe299",
+      "certificate_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "manifest": "package: name='com.jc.hub.preview' versionCode='47' versionName='0.10.8-compact' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "zipalign_16kb": true,
+      "zip_crc": true
+    },
+    {
+      "filename": "JCBudget-0.7.26-Plugin.apk",
+      "bytes": 90661793,
+      "sha256": "bfe5c00727e20d0f1ff70bf26729e563b62b9ca0679fe086bf7acc99f98b1508",
+      "certificate_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "manifest": "package: name='com.jc.tools.budget' versionCode='27' versionName='0.7.26-plugin' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "zipalign_16kb": true,
+      "zip_crc": true
+    },
+    {
+      "filename": "JCBudget-0.7.26-Standalone.apk",
+      "bytes": 90661809,
+      "sha256": "0f51c8df4d1a0fb766b7f9b49e61c6c1ec24911daf02a896f509887217c86df6",
+      "certificate_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "manifest": "package: name='com.jc.tools.budget' versionCode='27' versionName='0.7.26' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "zipalign_16kb": true,
+      "zip_crc": true
+    }
+  ],
+  "total_tests": 292
+}

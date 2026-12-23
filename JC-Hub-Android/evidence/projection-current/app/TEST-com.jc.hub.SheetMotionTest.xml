@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.SheetMotionTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:50:03.904Z" hostname="4b4daf2c5af7" time="0.71">
+  <properties/>
+  <testcase name="closeWaitsForAnimationAndBusySheetCannotBeDismissed" classname="com.jc.hub.SheetMotionTest" time="0.31"/>
+  <testcase name="closeButtonKeepsTheSheetUntilTheExitAnimationFinishes" classname="com.jc.hub.SheetMotionTest" time="0.213"/>
+  <testcase name="sheetFollowsTheFingerThenSnapsBackOrDismissesAfterRelease" classname="com.jc.hub.SheetMotionTest" time="0.185"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

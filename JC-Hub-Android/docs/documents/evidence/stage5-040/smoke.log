@@ -1,0 +1,1 @@
+PASS: independent PDFBox JVM reopened two fresh image-only pages; extraction empty; no forms, metadata, names, annotations; mask pixels black and unmasked control pixels preserved.

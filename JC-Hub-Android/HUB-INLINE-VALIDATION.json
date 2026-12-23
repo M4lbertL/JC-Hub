@@ -1,0 +1,87 @@
+{
+  "release": "JC Hub 0.10.9 inline add-only",
+  "baseline": "Approved Budget 0.7.28, confirmed Hub 0.10.8, Vault 0.7.14",
+  "tests": {
+    "core-data": {
+      "tests": 136,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 70,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "budget-feature": {
+      "tests": 106,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passwords-feature": {
+      "tests": 39,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "total_tests": 351,
+  "artifacts": [
+    {
+      "filename": "JC-Hub-0.10.9-Inline.apk",
+      "package": "com.jc.hub.preview",
+      "version_code": 48,
+      "sha256": "61f474d2f00238f37cb8cead0fcd59bd2d192597041dfd6eb9f434a452fc8a67",
+      "bytes": 92292719,
+      "signer_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "zip_crc_verified": true,
+      "nested_apks": 0
+    },
+    {
+      "filename": "JCBudget-0.7.29-Standalone.apk",
+      "package": "com.jc.tools.budget",
+      "version_code": 30,
+      "sha256": "903cdbdce28b6b67bdc2f7b3093e6457bdcdadc4b3cb7916d17ec32c14646a2d",
+      "bytes": 90830465,
+      "signer_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "zip_crc_verified": true,
+      "nested_apks": 0
+    },
+    {
+      "filename": "JCBudget-0.7.29-Plugin.apk",
+      "package": "com.jc.tools.budget",
+      "version_code": 30,
+      "sha256": "1ae6dae233b76882445b4d1565a49a8ce97d689c3f35502b04ae92177f398d1b",
+      "bytes": 90830449,
+      "signer_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "zip_crc_verified": true,
+      "nested_apks": 0
+    },
+    {
+      "filename": "JCVault-0.7.15-Plugin.apk",
+      "package": "com.jc.tools.passwords",
+      "version_code": 5,
+      "sha256": "909cb87b75633c12b3b5ea598c964b95d4d818d8b873f911f60342ddae0ce0a6",
+      "bytes": 37079944,
+      "signer_sha256": "c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "zip_crc_verified": true,
+      "nested_apks": 0
+    }
+  ],
+  "automated_ui": "Robolectric SDK35 native rendering, synthetic fixtures, narrow widgets at 320dp",
+  "physical_phone_tested": false,
+  "hardware_biometrics_tested": false,
+  "live_gallery_ocr_tested": false,
+  "unrelated_apks_built_or_bundled": false,
+  "shared_financial_models_calculations_and_schemas_unchanged": true
+}

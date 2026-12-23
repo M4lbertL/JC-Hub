@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.HubStoreTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-16T05:50:18.469Z" hostname="85ccf63eca56" time="0.093">
+  <properties/>
+  <testcase name="notesSurviveCloseAndUpdate" classname="com.jc.hub.data.HubStoreTest" time="0.025"/>
+  <testcase name="budgetUsesSignedMinorUnitsAndSeparateKinds" classname="com.jc.hub.data.HubStoreTest" time="0.022"/>
+  <testcase name="secretsAndEmptyTitlesAreRejected" classname="com.jc.hub.data.HubStoreTest" time="0.023"/>
+  <testcase name="taskCompletionAndDeletionPersist" classname="com.jc.hub.data.HubStoreTest" time="0.022"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

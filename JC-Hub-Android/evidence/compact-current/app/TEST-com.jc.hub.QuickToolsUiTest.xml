@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.QuickToolsUiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T07:09:49.599Z" hostname="092dbeef18fb" time="0.958">
+  <properties/>
+  <testcase name="compactWidgetsKeepTitlesAndActionsUsable" classname="com.jc.hub.QuickToolsUiTest" time="0.314"/>
+  <testcase name="dashboardWidgetsShowForecastAndRouteVaultTitlesWithoutSecrets" classname="com.jc.hub.QuickToolsUiTest" time="0.36"/>
+  <testcase name="quickToolsIsReachableWithoutInstallingOrReplacingAnyPlugin" classname="com.jc.hub.QuickToolsUiTest" time="0.284"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

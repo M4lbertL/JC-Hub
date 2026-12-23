@@ -1,0 +1,5 @@
+<resources>
+    <string name="auto_scroll_header">JC Auto Scroll • drag here</string>
+    <string name="auto_scroll_drag_description">Move controls. Activate to pause scrolling.</string>
+    <string name="auto_scroll_disclosure">JC Hub Auto Scroll performs short swipe gestures across apps after you tap Play. Switching apps does not pause scrolling. Foreground package names keep JC Hub excluded. It cannot retrieve screen text or view content and sends no data. The floating panel and accessibility shortcut can pause or hide controls. Screen off, lock, interruption or the configured session timer stops scrolling. Enable only if you want this optional control.</string>
+</resources>

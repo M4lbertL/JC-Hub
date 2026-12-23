@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.BankGroupsUiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:40:56.332Z" hostname="e734221c7c82" time="0.622">
+  <properties/>
+  <testcase name="accountsShareCollapsibleBankCardsAndSavedCollapseState" classname="com.jc.budget.BankGroupsUiTest" time="0.622"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

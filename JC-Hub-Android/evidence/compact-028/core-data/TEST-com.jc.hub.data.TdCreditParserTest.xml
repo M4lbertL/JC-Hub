@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.TdCreditParserTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:38:25.832Z" hostname="bdfb59371a37" time="0.152">
+  <properties/>
+  <testcase name="profileRulesAreIsolatedAndPersistedWithLegacyDefaults" classname="com.jc.hub.data.TdCreditParserTest" time="0.037"/>
+  <testcase name="uncertainNegativeMerchantCreditStaysInReview" classname="com.jc.hub.data.TdCreditParserTest" time="0.026"/>
+  <testcase name="tdCardUsesPaymentAndPurchaseRulesAndDateGroups" classname="com.jc.hub.data.TdCreditParserTest" time="0.034"/>
+  <testcase name="cardOnlyPaymentRoundTripsInCsvWithoutInventingFundingAccount" classname="com.jc.hub.data.TdCreditParserTest" time="0.028"/>
+  <testcase name="pendingSectionAndFooterAreNotPostedTransactionsOrBalances" classname="com.jc.hub.data.TdCreditParserTest" time="0.027"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

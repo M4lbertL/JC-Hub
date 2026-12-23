@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.PaymentOutlookTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-16T05:50:19.282Z" hostname="85ccf63eca56" time="0.017">
+  <properties/>
+  <testcase name="nextMonthCrossesYearAndLeapFebruaryIsComplete" classname="com.jc.hub.data.PaymentOutlookTest" time="0.002"/>
+  <testcase name="subscriptionRegularAndAnnualFeesAreScheduledWithoutTreatingPastForecastsAsUnpaid" classname="com.jc.hub.data.PaymentOutlookTest" time="0.005"/>
+  <testcase name="weeksAreMondayThroughSundayAndNextWeekStartsMonday" classname="com.jc.hub.data.PaymentOutlookTest" time="0.0"/>
+  <testcase name="splitCategoriesAndRefundAllocationsMatchNetPostedExpenses" classname="com.jc.hub.data.PaymentOutlookTest" time="0.002"/>
+  <testcase name="overdueWindowIncludesOnlyPastDatesWhileStatusRemovesPaid" classname="com.jc.hub.data.PaymentOutlookTest" time="0.004"/>
+  <testcase name="manualScreenshotCsvAndRefundsCountOnceWhilePendingFutureTransfersAndPaymentsStaySeparate" classname="com.jc.hub.data.PaymentOutlookTest" time="0.001"/>
+  <testcase name="linkedLoanExpenseReducesFinancingDueWithoutBeingAddedAgainToRecordedSpending" classname="com.jc.hub.data.PaymentOutlookTest" time="0.0"/>
+  <testcase name="rollingRangesIncludeExactlySevenThirtyOrNinetyDatesAndCustomValidates" classname="com.jc.hub.data.PaymentOutlookTest" time="0.001"/>
+  <testcase name="historyOnlyAcknowledgmentChangesDueButNeverPostedExpenseOrCategories" classname="com.jc.hub.data.PaymentOutlookTest" time="0.001"/>
+  <testcase name="financingFiltersDateProviderCurrencyAndPartialPaidStatus" classname="com.jc.hub.data.PaymentOutlookTest" time="0.001"/>
+  <testcase name="nextWeekAndNextMonthExcludeRecordedPurchasesOutsideTheirDateRanges" classname="com.jc.hub.data.PaymentOutlookTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

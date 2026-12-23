@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.ManagersTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-16T05:50:18.578Z" hostname="85ccf63eca56" time="0.7">
+  <properties/>
+  <testcase name="dailyWeeklyMonthlyCashFlowUsesPostedEntriesOnlyAndExcludesTransfers" classname="com.jc.hub.data.ManagersTest" time="0.019"/>
+  <testcase name="encryptedBackupAndSelectiveRestoreKeepProviderLinksAndSubscriptions" classname="com.jc.hub.data.ManagersTest" time="0.56"/>
+  <testcase name="multiplePlansShareProviderButRemainSeparateFromBankFunding" classname="com.jc.hub.data.ManagersTest" time="0.022"/>
+  <testcase name="membershipHasMonthlyChargeAndOneSeparateAnnualCharge" classname="com.jc.hub.data.ManagersTest" time="0.016"/>
+  <testcase name="leapDayAnnualFeeAndMonthEndBillingDoNotDrift" classname="com.jc.hub.data.ManagersTest" time="0.013"/>
+  <testcase name="pausedCancelledAndAdditionalBillingFrequenciesAreHandled" classname="com.jc.hub.data.ManagersTest" time="0.017"/>
+  <testcase name="deletingFundingAccountUnassignsSchedulesWithoutDeletingProviderOrSubscription" classname="com.jc.hub.data.ManagersTest" time="0.025"/>
+  <testcase name="deletingPopulatedProviderIsBlockedAndMovingPlansPreservesHistory" classname="com.jc.hub.data.ManagersTest" time="0.014"/>
+  <testcase name="oldJsonLoadsWithoutNewGroupsAndKeepsExistingPlans" classname="com.jc.hub.data.ManagersTest" time="0.013"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

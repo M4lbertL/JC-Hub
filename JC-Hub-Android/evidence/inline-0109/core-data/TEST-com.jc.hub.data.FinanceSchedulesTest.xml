@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.FinanceSchedulesTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-16T05:50:17.606Z" hostname="85ccf63eca56" time="0.706">
+  <properties/>
+  <testcase name="legacyJsonDefaultsToMonthlyAndExistingTrackerPaymentsRetainTheirBehavior" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.019"/>
+  <testcase name="markingPriorInstallmentsIsIdempotentUndoableAndLeavesBankCashAndSpendingAlone" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.016"/>
+  <testcase name="calendarCyclesRetainMonthEndAndLeapDayAnchors" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.014"/>
+  <testcase name="futureInstallmentAcknowledgmentUsesTodayAndCanBeRelinkedToImportedExpenseWithoutDoubleCount" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.016"/>
+  <testcase name="newFrequencyAndPriorPaymentsRoundTripThroughJsonAndEncryptedSelectiveBackups" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.575"/>
+  <testcase name="weeklyBiweeklyAndFourWeeklyUseDayIntervalsAcrossYearBoundaries" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.02"/>
+  <testcase name="agreementTotalMakesSmallerFinalInstallmentRegardlessOfFrequency" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.019"/>
+  <testcase name="checkboxOnlyFillsRemainingAndUndoPreservesManualAndMatchedPaymentHistory" classname="com.jc.hub.data.FinanceSchedulesTest" time="0.025"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

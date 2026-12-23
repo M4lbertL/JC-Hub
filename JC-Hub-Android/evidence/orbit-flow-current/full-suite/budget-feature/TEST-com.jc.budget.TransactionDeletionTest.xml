@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.TransactionDeletionTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:50.750Z" hostname="de687bb7d2fd" time="1.064">
+  <properties/>
+  <testcase name="singleDeleteReturnsToAccountAtItsPreviousPosition" classname="com.jc.budget.TransactionDeletionTest" time="0.266"/>
+  <testcase name="longPressCheckboxesAndBulkDeleteStayScopedToSelectedAccount" classname="com.jc.budget.TransactionDeletionTest" time="0.425"/>
+  <testcase name="selectedLinkedTransferDeletionUpdatesBothAccountsOnce" classname="com.jc.budget.TransactionDeletionTest" time="0.195"/>
+  <testcase name="filteredSelectAllDeletesOnlyMatchingTransactionsAndKeepsTheFilter" classname="com.jc.budget.TransactionDeletionTest" time="0.178"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

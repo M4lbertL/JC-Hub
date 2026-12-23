@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.PrototypeArcadeUiTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:38.315Z" hostname="85ccf63eca56" time="1.331">
+  <properties/>
+  <testcase name="flipStartsAndPauses" classname="com.jc.hub.PrototypeArcadeUiTest" time="0.287"/>
+  <testcase name="rooftopHasWorkingJumpAndRestart" classname="com.jc.hub.PrototypeArcadeUiTest" time="0.328"/>
+  <testcase name="shadowHasJumpAndSlide" classname="com.jc.hub.PrototypeArcadeUiTest" time="0.209"/>
+  <testcase name="garageCanBeSolvedThroughControls" classname="com.jc.hub.PrototypeArcadeUiTest" time="0.318"/>
+  <testcase name="echoWatchesThenAcceptsRouteAndAdvances" classname="com.jc.hub.PrototypeArcadeUiTest" time="0.189"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

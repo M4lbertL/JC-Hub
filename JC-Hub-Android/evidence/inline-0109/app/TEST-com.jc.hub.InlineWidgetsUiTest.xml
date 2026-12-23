@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.InlineWidgetsUiTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:29.108Z" hostname="85ccf63eca56" time="8.593">
+  <properties/>
+  <testcase name="passwordFormSavesEncryptedInVaultWithoutOpeningIt" classname="com.jc.hub.InlineWidgetsUiTest" time="3.307"/>
+  <testcase name="unboundActionAsksAccountAndCustomizationKeepsChoice" classname="com.jc.hub.InlineWidgetsUiTest" time="1.132"/>
+  <testcase name="accountDropdownSavesTheChosenAccountWithoutChangingToolData" classname="com.jc.hub.InlineWidgetsUiTest" time="1.266"/>
+  <testcase name="addsInHubToChosenCardWithoutLaunchingTool" classname="com.jc.hub.InlineWidgetsUiTest" time="1.687"/>
+  <testcase name="screenshotChooserStaysInsideHubAndUsesChosenCard" classname="com.jc.hub.InlineWidgetsUiTest" time="1.201"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,2 @@
+# Resume JC Documents 0.6.0
+Read docs/documents/JC-DOCUMENTS-0.6.0.md and ARCHIVE-PHONE-TESTS-0.6.0.md first, then STAGES.md and prior release notes. Archive browser rewrite uses disk-backed archive sources, native libarchive 1.1.7 and SAF folder extraction. Source and signing verified; phone acceptance pending. Only work in tools/pdf, preserve all other modules and the original signing key. Restore the private signing key locally for Gradle; do not publish it. SDK recovery recipe under docs/documents/recovery-060. Source preserves the 0.5.0 project and tests.

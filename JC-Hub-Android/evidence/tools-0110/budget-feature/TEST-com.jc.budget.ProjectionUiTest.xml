@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.ProjectionUiTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:41:21.262Z" hostname="e734221c7c82" time="1.004">
+  <properties/>
+  <testcase name="matchedDraftResumesAndChangingToIncomeClearsExpenseOnlyMatch" classname="com.jc.budget.ProjectionUiTest" time="0.124"/>
+  <testcase name="oneSubscriptionChargeCanCoverRegularAndAnnualFeeTogether" classname="com.jc.budget.ProjectionUiTest" time="0.164"/>
+  <testcase name="explicitSubscriptionMatchUpdatesProjectedTotalWithoutAddingAnExpense" classname="com.jc.budget.ProjectionUiTest" time="0.14"/>
+  <testcase name="futureJanuaryShowsProjectedAmountsThenActualZeroInSameSingleChart" classname="com.jc.budget.ProjectionUiTest" time="0.176"/>
+  <testcase name="manualExpenseCanMatchSubscriptionAndLaterRemoveMatchWithoutChangingAmount" classname="com.jc.budget.ProjectionUiTest" time="0.151"/>
+  <testcase name="actualAppOverviewHasOnlyOneIncomeExpensesCardInOrbit" classname="com.jc.budget.ProjectionUiTest" time="0.078"/>
+  <testcase name="slateUsesSameMergedCardAndSelectedMonthCanMoveForward" classname="com.jc.budget.ProjectionUiTest" time="0.168"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

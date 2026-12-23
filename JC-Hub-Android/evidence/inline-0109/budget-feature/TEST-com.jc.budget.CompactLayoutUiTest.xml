@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.CompactLayoutUiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:02:35.109Z" hostname="85ccf63eca56" time="1.07">
+  <properties/>
+  <testcase name="compactPeriodControlStillAcceptsNextMonthAndCustomDates" classname="com.jc.budget.CompactLayoutUiTest" time="0.433"/>
+  <testcase name="financingFiltersAreOptionalAndRowsRemainEasyToOpen" classname="com.jc.budget.CompactLayoutUiTest" time="0.331"/>
+  <testcase name="overviewHasOnePeriodSelectorAndDisclosesCategoriesWithoutChangingAmounts" classname="com.jc.budget.CompactLayoutUiTest" time="0.306"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[System.logW: A resource failed to call close. 
+]]></system-err>
+</testsuite>

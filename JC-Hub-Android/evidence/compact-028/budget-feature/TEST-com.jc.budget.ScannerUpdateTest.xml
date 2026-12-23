@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.ScannerUpdateTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:46:07.485Z" hostname="bdfb59371a37" time="0.497">
+  <properties/>
+  <testcase name="repeatedPendingIsSkippedAndSettledRowIsOfferedForReplacement" classname="com.jc.budget.ScannerUpdateTest" time="0.055"/>
+  <testcase name="scannerShowsQualifiedAccountAndItsActualParser" classname="com.jc.budget.ScannerUpdateTest" time="0.229"/>
+  <testcase name="screenshotDateCanBeEnteredOrExplicitlySetToToday" classname="com.jc.budget.ScannerUpdateTest" time="0.094"/>
+  <testcase name="importedFeesAppearInCategoriesAndReduceAvailableCredit" classname="com.jc.budget.ScannerUpdateTest" time="0.064"/>
+  <testcase name="editingTransferNotePreservesCaptureAndBankMetadata" classname="com.jc.budget.ScannerUpdateTest" time="0.055"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

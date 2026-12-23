@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.authenticator.AuthenticatorUiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:46:53.934Z" hostname="e734221c7c82" time="4.576">
+  <properties/>
+  <testcase name="narrowCreateAddLockAndUnlock" classname="com.jc.authenticator.AuthenticatorUiTest" time="4.576"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>

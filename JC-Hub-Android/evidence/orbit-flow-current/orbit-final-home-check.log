@@ -1,0 +1,167 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :core-model:compileJava UP-TO-DATE
+> Task :core-model:processResources NO-SOURCE
+> Task :core-model:classes UP-TO-DATE
+> Task :core-model:jar UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-data:writeDebugAarMetadata UP-TO-DATE
+> Task :core-ui:preBuild UP-TO-DATE
+> Task :core-ui:preDebugBuild UP-TO-DATE
+> Task :core-ui:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :core-data:processDebugNavigationResources UP-TO-DATE
+> Task :core-ui:processDebugNavigationResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResources UP-TO-DATE
+> Task :core-data:packageDebugResources UP-TO-DATE
+> Task :core-ui:generateDebugResValues UP-TO-DATE
+> Task :core-ui:generateDebugResources UP-TO-DATE
+> Task :core-ui:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:processDebugManifest UP-TO-DATE
+> Task :core-ui:extractDeepLinksDebug UP-TO-DATE
+> Task :core-ui:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :core-data:compileDebugLibraryResources UP-TO-DATE
+> Task :core-data:parseDebugLocalResources UP-TO-DATE
+> Task :core-data:generateDebugRFile UP-TO-DATE
+> Task :core-ui:compileDebugLibraryResources UP-TO-DATE
+> Task :core-ui:parseDebugLocalResources UP-TO-DATE
+> Task :core-ui:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:compileDebugKotlin UP-TO-DATE
+> Task :core-data:javaPreCompileDebug UP-TO-DATE
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-ui:compileDebugKotlin UP-TO-DATE
+> Task :core-ui:javaPreCompileDebug UP-TO-DATE
+> Task :core-ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-ui:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugShaders UP-TO-DATE
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAssets UP-TO-DATE
+> Task :core-ui:mergeDebugShaders UP-TO-DATE
+> Task :core-ui:compileDebugShaders NO-SOURCE
+> Task :core-ui:generateDebugAssets UP-TO-DATE
+> Task :core-ui:mergeDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :core-ui:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :core-data:processDebugJavaRes UP-TO-DATE
+> Task :core-ui:processDebugJavaRes UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :core-ui:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-data:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core-ui:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core-ui:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :prepareRobolectricSdks UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:processDebugUnitTestManifest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:mergeProjectDexDebug
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebug
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/BudgetUpdateGateTest.kt:20:75 'field versionCode: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/DashboardIntegrationUiTest.kt:39:137 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/DashboardIntegrationUiTest.kt:39:152 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginAccessTest.kt:40:195 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginAccessTest.kt:52:180 Wrapping the left-hand side of assignments in parentheses, labels or annotations is not allowed. This will become an error in language version 2.3.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginAccessTest.kt:52:180 Annotations on block-level expressions are parsed differently depending on the presence of a new line. Add a new line after the annotations to annotate the entire expression.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginInstallStateTest.kt:18:70 'field versionCode: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/ScrollHelperTest.kt:54:60 'static fun obtain(p0: Int): AccessibilityEvent!' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+BudgetWidgetBridgeTest > providerAddsOnlyBudgetWidgetTypes STARTED
+
+BudgetWidgetBridgeTest > providerAddsOnlyBudgetWidgetTypes PASSED
+
+BudgetWidgetBridgeTest > orbitDockPlacementAndSizesPersistWithoutDeletingTheOldLayout STARTED
+
+BudgetWidgetBridgeTest > orbitDockPlacementAndSizesPersistWithoutDeletingTheOldLayout PASSED
+
+BudgetWidgetBridgeTest > budgetWidgetCanBeAddedAndItsAccountPrivacyAndNamedLayoutPersist STARTED
+
+BudgetWidgetBridgeTest > budgetWidgetCanBeAddedAndItsAccountPrivacyAndNamedLayoutPersist PASSED
+
+HubWidgetAmountsTest > quickAccessPresetDoesNotReplaceSavedLayouts STARTED
+
+HubWidgetAmountsTest > quickAccessPresetDoesNotReplaceSavedLayouts PASSED
+
+HubWidgetAmountsTest > spendingSeparatesRefundsPendingFutureTransfersAndCurrencies STARTED
+
+HubWidgetAmountsTest > spendingSeparatesRefundsPendingFutureTransfersAndCurrencies PASSED
+
+HubWidgetAmountsTest > upcomingUsesUnpaidRemainderAndExcludesPausedSubscriptionsAndOtherCurrencies STARTED
+
+HubWidgetAmountsTest > upcomingUsesUnpaidRemainderAndExcludesPausedSubscriptionsAndOtherCurrencies PASSED
+
+QuickToolsUiTest > compactWidgetsKeepTitlesAndActionsUsable STARTED
+
+QuickToolsUiTest > compactWidgetsKeepTitlesAndActionsUsable PASSED
+
+QuickToolsUiTest > dashboardWidgetsShowForecastAndRouteVaultTitlesWithoutSecrets STARTED
+
+QuickToolsUiTest > dashboardWidgetsShowForecastAndRouteVaultTitlesWithoutSecrets PASSED
+
+QuickToolsUiTest > quickToolsIsReachableWithoutInstallingOrReplacingAnyPlugin STARTED
+
+QuickToolsUiTest > quickToolsIsReachableWithoutInstallingOrReplacingAnyPlugin PASSED
+
+BUILD SUCCESSFUL in 1m 27s
+89 actionable tasks: 8 executed, 81 up-to-date

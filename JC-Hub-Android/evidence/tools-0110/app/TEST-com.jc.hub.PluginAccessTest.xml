@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.PluginAccessTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:45:53.302Z" hostname="e734221c7c82" time="0.232">
+  <properties/>
+  <testcase name="oldStandaloneTasksReturnThroughHubButHubChildrenStayOpen" classname="com.jc.hub.PluginAccessTest" time="0.085"/>
+  <testcase name="remindersAndHelperRoutesOpenHubBeforePlugins" classname="com.jc.hub.PluginAccessTest" time="0.032"/>
+  <testcase name="pluginsUseExplicitScreensInTheHubTask" classname="com.jc.hub.PluginAccessTest" time="0.023"/>
+  <testcase name="aDifferentSignerCannotActAsHub" classname="com.jc.hub.PluginAccessTest" time="0.046"/>
+  <testcase name="aPluginCannotOpenWithoutTheSignedHub" classname="com.jc.hub.PluginAccessTest" time="0.046"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

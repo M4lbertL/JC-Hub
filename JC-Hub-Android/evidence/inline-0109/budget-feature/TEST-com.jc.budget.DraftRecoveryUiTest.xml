@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.DraftRecoveryUiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:02:38.025Z" hostname="85ccf63eca56" time="2.743">
+  <properties/>
+  <testcase name="manualDraftSurvivesOutsideTapCloseAndActivityRecreationAndSavesOnce" classname="com.jc.budget.DraftRecoveryUiTest" time="0.93"/>
+  <testcase name="screenshotReviewAndUnappliedEditSurviveReopenThenImportClearsOnlyCompletedDraft" classname="com.jc.budget.DraftRecoveryUiTest" time="1.374"/>
+  <testcase name="discardRequiresConfirmationAndDoesNotDeleteSavedTransactions" classname="com.jc.budget.DraftRecoveryUiTest" time="0.439"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[System.logW: A resource failed to call SQLiteConnection.close. 
+System.logW: A resource failed to call SQLiteConnectionPool.close. 
+]]></system-err>
+</testsuite>

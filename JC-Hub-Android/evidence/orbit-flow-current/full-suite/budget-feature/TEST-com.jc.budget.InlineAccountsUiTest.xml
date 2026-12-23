@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.InlineAccountsUiTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:36.124Z" hostname="de687bb7d2fd" time="2.685">
+  <properties/>
+  <testcase name="editingAndPaidHistoryReturnToSameIndividualPlanThenAccounts" classname="com.jc.budget.InlineAccountsUiTest" time="0.581"/>
+  <testcase name="providerHeaderExpandsInlineAndOnlyPlanOpensDetails" classname="com.jc.budget.InlineAccountsUiTest" time="0.587"/>
+  <testcase name="providersSectionsAndSubscriptionsRememberIndependentStateAfterRecreation" classname="com.jc.budget.InlineAccountsUiTest" time="0.343"/>
+  <testcase name="subscriptionsExpandInAccountsAndOnlyIndividualEntryOpensEditor" classname="com.jc.budget.InlineAccountsUiTest" time="0.34"/>
+  <testcase name="createProviderAndPlanFromAccountsNeverRequiresProviderPage" classname="com.jc.budget.InlineAccountsUiTest" time="0.475"/>
+  <testcase name="unassignedPlansAndMixedCurrenciesRemainInlineInSlateControl" classname="com.jc.budget.InlineAccountsUiTest" time="0.359"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[System.logW: A resource failed to call close. 
+]]></system-err>
+</testsuite>

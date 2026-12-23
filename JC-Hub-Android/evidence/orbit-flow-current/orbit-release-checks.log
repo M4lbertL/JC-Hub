@@ -1,0 +1,992 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/build.gradle.kts:22:21: 'jvmTarget: String' is deprecated. Please migrate to the compilerOptions DSL. More details are here: https://kotl.in/u1r8ln
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :core-model:compileJava UP-TO-DATE
+> Task :core-model:processResources NO-SOURCE
+> Task :core-model:classes UP-TO-DATE
+> Task :core-model:jar UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-data:writeDebugAarMetadata UP-TO-DATE
+> Task :core-ui:preBuild UP-TO-DATE
+> Task :core-ui:preDebugBuild UP-TO-DATE
+> Task :core-ui:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :core-data:processDebugNavigationResources UP-TO-DATE
+> Task :core-ui:processDebugNavigationResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResValues UP-TO-DATE
+> Task :core-data:generateDebugResources UP-TO-DATE
+> Task :core-data:packageDebugResources UP-TO-DATE
+> Task :core-ui:generateDebugResValues UP-TO-DATE
+> Task :core-ui:generateDebugResources UP-TO-DATE
+> Task :core-ui:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:extractDeepLinksDebug UP-TO-DATE
+> Task :core-data:processDebugManifest UP-TO-DATE
+> Task :core-ui:extractDeepLinksDebug UP-TO-DATE
+> Task :core-ui:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :core-data:compileDebugLibraryResources UP-TO-DATE
+> Task :core-data:parseDebugLocalResources UP-TO-DATE
+> Task :core-data:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugManifestForPackage
+> Task :core-ui:compileDebugLibraryResources UP-TO-DATE
+> Task :core-ui:parseDebugLocalResources UP-TO-DATE
+> Task :core-ui:generateDebugRFile UP-TO-DATE
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:compileDebugKotlin UP-TO-DATE
+> Task :core-data:javaPreCompileDebug UP-TO-DATE
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core-ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-ui:compileDebugKotlin UP-TO-DATE
+> Task :core-ui:javaPreCompileDebug UP-TO-DATE
+> Task :core-ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-ui:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugShaders UP-TO-DATE
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAssets UP-TO-DATE
+> Task :core-ui:mergeDebugShaders UP-TO-DATE
+> Task :core-ui:compileDebugShaders NO-SOURCE
+> Task :core-ui:generateDebugAssets UP-TO-DATE
+> Task :core-ui:mergeDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :core-ui:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :core-data:processDebugJavaRes UP-TO-DATE
+> Task :core-ui:processDebugJavaRes UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :core-ui:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core-data:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-data:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core-ui:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core-ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core-ui:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :tools:budget:preBuild UP-TO-DATE
+> Task :tools:budget:preDebugBuild UP-TO-DATE
+> Task :tools:budget:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :budget-feature:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :budget-feature:preBuild UP-TO-DATE
+> Task :budget-feature:preDebugBuild UP-TO-DATE
+> Task :budget-feature:generateDebugResValues UP-TO-DATE
+> Task :budget-feature:generateDebugResources UP-TO-DATE
+> Task :budget-feature:packageDebugResources UP-TO-DATE
+> Task :budget-feature:processDebugNavigationResources UP-TO-DATE
+> Task :budget-feature:parseDebugLocalResources UP-TO-DATE
+> Task :budget-feature:generateDebugRFile UP-TO-DATE
+> Task :budget-feature:compileDebugKotlin UP-TO-DATE
+> Task :budget-feature:javaPreCompileDebug UP-TO-DATE
+> Task :budget-feature:compileDebugJavaWithJavac NO-SOURCE
+> Task :budget-feature:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :tools:budget:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :budget-feature:compileDebugLibraryResources UP-TO-DATE
+> Task :budget-feature:writeDebugAarMetadata UP-TO-DATE
+> Task :tools:budget:checkDebugAarMetadata UP-TO-DATE
+> Task :tools:budget:processDebugNavigationResources UP-TO-DATE
+> Task :tools:budget:compileDebugNavigationResources UP-TO-DATE
+> Task :tools:budget:generateDebugResValues UP-TO-DATE
+> Task :tools:budget:mapDebugSourceSetPaths UP-TO-DATE
+> Task :tools:budget:generateDebugResources UP-TO-DATE
+> Task :tools:budget:mergeDebugResources UP-TO-DATE
+> Task :tools:budget:packageDebugResources UP-TO-DATE
+> Task :tools:budget:parseDebugLocalResources UP-TO-DATE
+> Task :tools:budget:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :budget-feature:extractDeepLinksDebug UP-TO-DATE
+> Task :budget-feature:processDebugManifest UP-TO-DATE
+> Task :tools:budget:extractDeepLinksDebug UP-TO-DATE
+> Task :tools:budget:processDebugMainManifest UP-TO-DATE
+> Task :tools:budget:processDebugManifest UP-TO-DATE
+> Task :tools:budget:processDebugManifestForPackage UP-TO-DATE
+> Task :tools:budget:processDebugResources UP-TO-DATE
+> Task :tools:budget:compileDebugKotlin NO-SOURCE
+> Task :tools:budget:javaPreCompileDebug UP-TO-DATE
+> Task :tools:budget:compileDebugJavaWithJavac NO-SOURCE
+> Task :budget-feature:mergeDebugShaders UP-TO-DATE
+> Task :budget-feature:compileDebugShaders NO-SOURCE
+> Task :budget-feature:generateDebugAssets UP-TO-DATE
+> Task :budget-feature:mergeDebugAssets UP-TO-DATE
+> Task :tools:budget:mergeDebugShaders UP-TO-DATE
+> Task :tools:budget:compileDebugShaders NO-SOURCE
+> Task :tools:budget:generateDebugAssets UP-TO-DATE
+> Task :tools:budget:mergeDebugAssets UP-TO-DATE
+> Task :tools:budget:compressDebugAssets UP-TO-DATE
+> Task :budget-feature:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :tools:budget:desugarDebugFileDependencies UP-TO-DATE
+> Task :tools:budget:dexBuilderDebug UP-TO-DATE
+> Task :tools:budget:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :budget-feature:processDebugJavaRes UP-TO-DATE
+> Task :tools:budget:processDebugJavaRes NO-SOURCE
+> Task :tools:budget:mergeDebugJavaResource UP-TO-DATE
+> Task :tools:budget:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeProjectDexDebug
+> Task :tools:budget:mergeExtDexDebug UP-TO-DATE
+> Task :budget-feature:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :tools:budget:mergeLibDexDebug UP-TO-DATE
+> Task :tools:budget:mergeProjectDexDebug UP-TO-DATE
+> Task :budget-feature:mergeDebugJniLibFolders UP-TO-DATE
+> Task :budget-feature:mergeDebugNativeLibs NO-SOURCE
+> Task :budget-feature:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :tools:budget:mergeDebugJniLibFolders UP-TO-DATE
+> Task :tools:budget:mergeDebugNativeLibs UP-TO-DATE
+> Task :tools:budget:stripDebugDebugSymbols UP-TO-DATE
+> Task :tools:budget:validateSigningDebug UP-TO-DATE
+> Task :tools:budget:writeDebugAppMetadata UP-TO-DATE
+> Task :tools:budget:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :tools:budget:packageDebug UP-TO-DATE
+> Task :tools:budget:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :tools:budget:assembleDebug UP-TO-DATE
+> Task :tools:passwords:preBuild UP-TO-DATE
+> Task :tools:passwords:preDebugBuild UP-TO-DATE
+> Task :tools:passwords:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :passwords-feature:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :passwords-feature:preBuild UP-TO-DATE
+> Task :passwords-feature:preDebugBuild UP-TO-DATE
+> Task :passwords-feature:generateDebugResValues UP-TO-DATE
+> Task :passwords-feature:generateDebugResources UP-TO-DATE
+> Task :passwords-feature:packageDebugResources UP-TO-DATE
+> Task :passwords-feature:processDebugNavigationResources UP-TO-DATE
+> Task :passwords-feature:parseDebugLocalResources UP-TO-DATE
+> Task :passwords-feature:generateDebugRFile UP-TO-DATE
+> Task :passwords-feature:compileDebugKotlin UP-TO-DATE
+> Task :passwords-feature:javaPreCompileDebug UP-TO-DATE
+> Task :passwords-feature:compileDebugJavaWithJavac NO-SOURCE
+> Task :passwords-feature:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :tools:passwords:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :passwords-feature:compileDebugLibraryResources UP-TO-DATE
+> Task :passwords-feature:writeDebugAarMetadata UP-TO-DATE
+> Task :tools:passwords:checkDebugAarMetadata UP-TO-DATE
+> Task :tools:passwords:processDebugNavigationResources UP-TO-DATE
+> Task :tools:passwords:compileDebugNavigationResources UP-TO-DATE
+> Task :tools:passwords:generateDebugResValues UP-TO-DATE
+> Task :tools:passwords:mapDebugSourceSetPaths UP-TO-DATE
+> Task :tools:passwords:generateDebugResources UP-TO-DATE
+> Task :tools:passwords:mergeDebugResources UP-TO-DATE
+> Task :tools:passwords:packageDebugResources UP-TO-DATE
+> Task :tools:passwords:parseDebugLocalResources UP-TO-DATE
+> Task :tools:passwords:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :passwords-feature:extractDeepLinksDebug UP-TO-DATE
+> Task :passwords-feature:processDebugManifest UP-TO-DATE
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :tools:passwords:extractDeepLinksDebug UP-TO-DATE
+> Task :tools:passwords:processDebugMainManifest UP-TO-DATE
+> Task :tools:passwords:processDebugManifest UP-TO-DATE
+> Task :tools:passwords:processDebugManifestForPackage UP-TO-DATE
+> Task :tools:passwords:processDebugResources UP-TO-DATE
+> Task :tools:passwords:compileDebugKotlin NO-SOURCE
+> Task :tools:passwords:javaPreCompileDebug UP-TO-DATE
+> Task :tools:passwords:compileDebugJavaWithJavac NO-SOURCE
+> Task :passwords-feature:mergeDebugShaders UP-TO-DATE
+> Task :passwords-feature:compileDebugShaders NO-SOURCE
+> Task :passwords-feature:generateDebugAssets UP-TO-DATE
+> Task :passwords-feature:mergeDebugAssets UP-TO-DATE
+> Task :tools:passwords:mergeDebugShaders UP-TO-DATE
+> Task :tools:passwords:compileDebugShaders NO-SOURCE
+> Task :tools:passwords:generateDebugAssets UP-TO-DATE
+> Task :tools:passwords:mergeDebugAssets UP-TO-DATE
+> Task :tools:passwords:compressDebugAssets UP-TO-DATE
+> Task :passwords-feature:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :tools:passwords:desugarDebugFileDependencies UP-TO-DATE
+> Task :tools:passwords:dexBuilderDebug UP-TO-DATE
+> Task :passwords-feature:processDebugJavaRes UP-TO-DATE
+> Task :tools:passwords:processDebugJavaRes NO-SOURCE
+> Task :tools:passwords:mergeDebugJavaResource UP-TO-DATE
+> Task :tools:passwords:checkDebugDuplicateClasses UP-TO-DATE
+> Task :tools:passwords:mergeExtDexDebug UP-TO-DATE
+> Task :passwords-feature:bundleLibRuntimeToDirDebug
+> Task :tools:passwords:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :tools:passwords:mergeProjectDexDebug UP-TO-DATE
+> Task :passwords-feature:mergeDebugJniLibFolders UP-TO-DATE
+> Task :passwords-feature:mergeDebugNativeLibs NO-SOURCE
+> Task :passwords-feature:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :tools:passwords:mergeDebugJniLibFolders UP-TO-DATE
+> Task :tools:passwords:mergeDebugNativeLibs UP-TO-DATE
+> Task :tools:passwords:stripDebugDebugSymbols UP-TO-DATE
+> Task :tools:passwords:validateSigningDebug UP-TO-DATE
+> Task :tools:passwords:writeDebugAppMetadata UP-TO-DATE
+> Task :tools:passwords:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :tools:budget-standalone:preBuild UP-TO-DATE
+> Task :tools:budget-standalone:preDebugBuild UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :tools:budget-standalone:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :tools:budget-standalone:checkDebugAarMetadata UP-TO-DATE
+> Task :tools:budget-standalone:processDebugNavigationResources UP-TO-DATE
+> Task :tools:budget-standalone:compileDebugNavigationResources UP-TO-DATE
+> Task :tools:budget-standalone:generateDebugResValues UP-TO-DATE
+> Task :tools:budget-standalone:mapDebugSourceSetPaths UP-TO-DATE
+> Task :tools:budget-standalone:generateDebugResources UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugResources UP-TO-DATE
+> Task :tools:budget-standalone:packageDebugResources UP-TO-DATE
+> Task :tools:budget-standalone:parseDebugLocalResources UP-TO-DATE
+> Task :tools:budget-standalone:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :tools:budget-standalone:extractDeepLinksDebug UP-TO-DATE
+> Task :tools:budget-standalone:processDebugMainManifest UP-TO-DATE
+> Task :tools:budget-standalone:processDebugManifest UP-TO-DATE
+> Task :tools:budget-standalone:processDebugManifestForPackage UP-TO-DATE
+> Task :tools:budget-standalone:processDebugResources UP-TO-DATE
+> Task :tools:budget-standalone:compileDebugKotlin NO-SOURCE
+> Task :tools:budget-standalone:javaPreCompileDebug UP-TO-DATE
+> Task :tools:budget-standalone:compileDebugJavaWithJavac NO-SOURCE
+> Task :tools:budget-standalone:mergeDebugShaders UP-TO-DATE
+> Task :tools:budget-standalone:compileDebugShaders NO-SOURCE
+> Task :tools:budget-standalone:generateDebugAssets UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugAssets UP-TO-DATE
+> Task :tools:budget-standalone:compressDebugAssets UP-TO-DATE
+> Task :tools:budget-standalone:desugarDebugFileDependencies UP-TO-DATE
+> Task :tools:budget-standalone:dexBuilderDebug UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :tools:budget-standalone:processDebugJavaRes NO-SOURCE
+> Task :tools:budget-standalone:mergeDebugJavaResource UP-TO-DATE
+> Task :tools:budget-standalone:checkDebugDuplicateClasses UP-TO-DATE
+> Task :tools:budget-standalone:mergeExtDexDebug UP-TO-DATE
+> Task :tools:budget-standalone:mergeLibDexDebug UP-TO-DATE
+> Task :tools:budget-standalone:mergeProjectDexDebug UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugJniLibFolders UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugNativeLibs UP-TO-DATE
+> Task :tools:budget-standalone:stripDebugDebugSymbols UP-TO-DATE
+> Task :tools:budget-standalone:validateSigningDebug UP-TO-DATE
+> Task :tools:budget-standalone:writeDebugAppMetadata UP-TO-DATE
+> Task :tools:budget-standalone:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :tools:budget-standalone:packageDebug UP-TO-DATE
+> Task :tools:budget-standalone:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :tools:budget-standalone:assembleDebug UP-TO-DATE
+> Task :prepareRobolectricSdks UP-TO-DATE
+> Task :core-data:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-data:checkDebugUnitTestAarMetadata UP-TO-DATE
+> Task :core-data:generateDebugUnitTestResValues UP-TO-DATE
+> Task :core-data:mapDebugUnitTestSourceSetPaths UP-TO-DATE
+> Task :core-data:generateDebugUnitTestResources UP-TO-DATE
+> Task :core-data:mergeDebugUnitTestResources UP-TO-DATE
+> Task :core-data:processDebugUnitTestManifest UP-TO-DATE
+> Task :core-data:processDebugUnitTestResources UP-TO-DATE
+> Task :core-data:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :core-data:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :core-data:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-data:generateDebugUnitTestAssets UP-TO-DATE
+> Task :core-data:mergeDebugUnitTestAssets UP-TO-DATE
+> Task :core-data:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :core-data:generateDebugUnitTestConfig UP-TO-DATE
+> Task :core-data:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :core-data:testDebugUnitTest UP-TO-DATE
+> Task :tools:passwords:mergeLibDexDebug
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :tools:passwords:packageDebug
+> Task :tools:passwords:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :tools:passwords:assembleDebug
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:processDebugUnitTestManifest
+> Task :app:generateDebugUnitTestConfig
+> Task :passwords-feature:preDebugUnitTestBuild UP-TO-DATE
+> Task :passwords-feature:checkDebugUnitTestAarMetadata UP-TO-DATE
+> Task :passwords-feature:generateDebugUnitTestResValues UP-TO-DATE
+> Task :passwords-feature:mapDebugUnitTestSourceSetPaths UP-TO-DATE
+> Task :passwords-feature:generateDebugUnitTestResources UP-TO-DATE
+> Task :passwords-feature:mergeDebugUnitTestResources UP-TO-DATE
+> Task :passwords-feature:processDebugUnitTestManifest UP-TO-DATE
+> Task :passwords-feature:processDebugUnitTestResources UP-TO-DATE
+> Task :passwords-feature:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :passwords-feature:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :passwords-feature:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :passwords-feature:generateDebugUnitTestAssets UP-TO-DATE
+> Task :passwords-feature:mergeDebugUnitTestAssets UP-TO-DATE
+> Task :passwords-feature:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :passwords-feature:generateDebugUnitTestConfig UP-TO-DATE
+> Task :passwords-feature:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :passwords-feature:testDebugUnitTest
+
+BiometricVaultTest > siteArtworkMatchesRealDomainBoundariesWithoutNetworkLookups STARTED
+
+BiometricVaultTest > siteArtworkMatchesRealDomainBoundariesWithoutNetworkLookups PASSED
+
+BiometricVaultTest > wrappedKeyNeverAppearsInTheRecordAndIsBoundToTheVaultSalt STARTED
+
+BiometricVaultTest > wrappedKeyNeverAppearsInTheRecordAndIsBoundToTheVaultSalt PASSED
+
+BiometricVaultTest > securityPreferencesRoundTripWithExistingLoginData STARTED
+
+BiometricVaultTest > securityPreferencesRoundTripWithExistingLoginData PASSED
+
+BiometricVaultTest > authenticatedKeyMustActuallyDecryptTheVaultAndMatchCurrentMaster STARTED
+
+BiometricVaultTest > authenticatedKeyMustActuallyDecryptTheVaultAndMatchCurrentMaster PASSED
+
+BiometricVaultTest > keyPolicyRequiresAFreshStrongBiometricAndInvalidatesNewEnrollment STARTED
+
+BiometricVaultTest > keyPolicyRequiresAFreshStrongBiometricAndInvalidatesNewEnrollment PASSED
+
+BiometricVaultTest > eightCharacterMasterCreatesAndChangesWithoutLosingOldBackup STARTED
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/BudgetUpdateGateTest.kt:20:75 'field versionCode: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/DashboardIntegrationUiTest.kt:39:137 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/DashboardIntegrationUiTest.kt:39:152 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginAccessTest.kt:40:195 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginAccessTest.kt:52:180 Wrapping the left-hand side of assignments in parentheses, labels or annotations is not allowed. This will become an error in language version 2.3.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginAccessTest.kt:52:180 Annotations on block-level expressions are parsed differently depending on the presence of a new line. Add a new line after the annotations to annotate the entire expression.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/PluginInstallStateTest.kt:18:70 'field versionCode: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/5927141692dc/work/JC-Hub/app/src/test/java/com/jc/hub/ScrollHelperTest.kt:54:60 'static fun obtain(p0: Int): AccessibilityEvent!' is deprecated. Deprecated in Java.
+
+> Task :passwords-feature:testDebugUnitTest
+
+BiometricVaultTest > eightCharacterMasterCreatesAndChangesWithoutLosingOldBackup PASSED
+
+JceeImportTest > nestedAndCustomFieldMappingKeepMissingPasswordsOutOfImport STARTED
+
+JceeImportTest > nestedAndCustomFieldMappingKeepMissingPasswordsOutOfImport PASSED
+
+JceeImportTest > wrongPasswordTamperingAndExcessiveKdfAreRejected STARTED
+
+JceeImportTest > wrongPasswordTamperingAndExcessiveKdfAreRejected PASSED
+
+JceeImportTest > duplicatesAreSkippedAndExplicitKeepBothNeverOverwritesExisting STARTED
+
+JceeImportTest > duplicatesAreSkippedAndExplicitKeepBothNeverOverwritesExisting PASSED
+
+JceeImportTest > suppliedEnvelopeStyleDecryptsAndMapsLoginFieldsWithoutLosingExtras STARTED
+
+JceeImportTest > suppliedEnvelopeStyleDecryptsAndMapsLoginFieldsWithoutLosingExtras PASSED
+
+JceeImportTest > utf8SaltVariantIsAcceptedOnlyWhenTheAuthenticationTagIsValid STARTED
+
+JceeImportTest > utf8SaltVariantIsAcceptedOnlyWhenTheAuthenticationTagIsValid PASSED
+
+JceeImportTest > all77SyntheticRecordsCanBePreviewedAndImportedWithoutTruncation STARTED
+
+JceeImportTest > all77SyntheticRecordsCanBePreviewedAndImportedWithoutTruncation PASSED
+
+VaultShortcutProviderTest > projectionContainsOnlyIdsAndTitlesAndWritesAreRejected STARTED
+
+VaultShortcutProviderTest > projectionContainsOnlyIdsAndTitlesAndWritesAreRejected PASSED
+
+VaultShortcutProviderTest > aDifferentCallingUidCannotReadTheTitleCache STARTED
+
+VaultShortcutProviderTest > aDifferentCallingUidCannotReadTheTitleCache PASSED
+
+VaultShortcutsTest > disablingClearsTitlesAndDeletedEntriesDisappear STARTED
+
+VaultShortcutsTest > disablingClearsTitlesAndDeletedEntriesDisappear PASSED
+
+VaultShortcutsTest > usageRanksTitlesAndNeverCachesCredentials STARTED
+
+VaultShortcutsTest > usageRanksTitlesAndNeverCachesCredentials PASSED
+
+VaultShortcutsTest > oldEncryptedVaultFormatRoundTripsWithoutAnyShortcutMetadata STARTED
+
+VaultShortcutsTest > oldEncryptedVaultFormatRoundTripsWithoutAnyShortcutMetadata PASSED
+
+VaultTest > creatingAnExistingVaultOrWeakMasterCannotOverwriteData STARTED
+
+VaultTest > creatingAnExistingVaultOrWeakMasterCannotOverwriteData PASSED
+
+VaultTest > everyWriteUsesAFreshNonceAndKeepsGeneratorPreferences STARTED
+
+VaultTest > everyWriteUsesAFreshNonceAndKeepsGeneratorPreferences PASSED
+
+VaultTest > restoreWorksOnANewDeviceAndMergeNeverOverwritesExistingEntries STARTED
+
+VaultTest > restoreWorksOnANewDeviceAndMergeNeverOverwritesExistingEntries PASSED
+
+VaultTest > masterChangeReencryptsAndOldBackupKeepsOldPassword STARTED
+
+VaultTest > masterChangeReencryptsAndOldBackupKeepsOldPassword PASSED
+
+VaultTest > plaintextNeverAppearsOnDiskAndLockRejectsAccess STARTED
+
+VaultTest > plaintextNeverAppearsOnDiskAndLockRejectsAccess PASSED
+
+VaultTest > generatorValidatesBoundsEmptyGroupsAndCustomSymbols STARTED
+
+VaultTest > generatorValidatesBoundsEmptyGroupsAndCustomSymbols PASSED
+
+VaultTest > allGeneratorFiltersProduceOnlyAllowedCharactersAndEverySelectedGroup STARTED
+
+VaultTest > allGeneratorFiltersProduceOnlyAllowedCharactersAndEverySelectedGroup PASSED
+
+VaultTest > wrongPasswordAndTamperedCiphertextCannotUnlock STARTED
+
+VaultTest > wrongPasswordAndTamperedCiphertextCannotUnlock PASSED
+
+VaultTest > editingAndDeletingPersistAndInvalidEntriesDoNotOverwriteTheVault STARTED
+
+VaultTest > editingAndDeletingPersistAndInvalidEntriesDoNotOverwriteTheVault PASSED
+
+VaultUiTest > revealNeedsMasterAgainAndBackgroundingLocksAndClearsTheScreen STARTED
+
+VaultUiTest > revealNeedsMasterAgainAndBackgroundingLocksAndClearsTheScreen PASSED
+
+VaultUiTest > idleTimeoutLocksWithoutWritingPlaintext STARTED
+
+VaultUiTest > idleTimeoutLocksWithoutWritingPlaintext PASSED
+
+VaultUiTest > openingAnEnrolledVaultAutomaticallyAttemptsBiometricsAndExposesMasterFallbackOnError STARTED
+
+VaultUiTest > openingAnEnrolledVaultAutomaticallyAttemptsBiometricsAndExposesMasterFallbackOnError PASSED
+
+VaultUiTest > generatorFiltersAreClickableAndAvoidAmbiguousCharacters STARTED
+
+VaultUiTest > generatorFiltersAreClickableAndAvoidAmbiguousCharacters PASSED
+
+VaultUiTest > hubAddShortcutOpensEditorAfterUnlock STARTED
+
+VaultUiTest > hubAddShortcutOpensEditorAfterUnlock PASSED
+
+VaultUiTest > createGenerateSaveSearchAndCopyUseARealEncryptedVault STARTED
+
+VaultUiTest > createGenerateSaveSearchAndCopyUseARealEncryptedVault PASSED
+
+VaultUiTest > hubEntryShortcutWaitsForUnlockAndNeverRevealsPassword STARTED
+
+VaultUiTest > hubEntryShortcutWaitsForUnlockAndNeverRevealsPassword PASSED
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+BudgetUpdateGateTest > oldStandaloneAndOldPluginBudgetRequestUpdateInsteadOfOpening STARTED
+
+BudgetUpdateGateTest > oldStandaloneAndOldPluginBudgetRequestUpdateInsteadOfOpening PASSED
+
+BudgetUpdateGateTest > untrustedBudgetIsNeitherOpenedNorUpdatedAsATrustedPlugin STARTED
+
+BudgetUpdateGateTest > untrustedBudgetIsNeitherOpenedNorUpdatedAsATrustedPlugin PASSED
+
+BudgetUpdateGateTest > currentBudgetOpensWithTheRequestedWidgetOrScannerRoute STARTED
+
+BudgetUpdateGateTest > currentBudgetOpensWithTheRequestedWidgetOrScannerRoute PASSED
+
+BudgetWidgetBridgeTest > providerAddsOnlyBudgetWidgetTypes STARTED
+
+BudgetWidgetBridgeTest > providerAddsOnlyBudgetWidgetTypes PASSED
+
+BudgetWidgetBridgeTest > orbitDockPlacementAndSizesPersistWithoutDeletingTheOldLayout STARTED
+
+BudgetWidgetBridgeTest > orbitDockPlacementAndSizesPersistWithoutDeletingTheOldLayout PASSED
+
+BudgetWidgetBridgeTest > budgetWidgetCanBeAddedAndItsAccountPrivacyAndNamedLayoutPersist STARTED
+
+BudgetWidgetBridgeTest > budgetWidgetCanBeAddedAndItsAccountPrivacyAndNamedLayoutPersist PASSED
+
+HomeLayoutsTest > duplicateNamesAndBlankNamesLeaveSavedLayoutUntouched STARTED
+
+HomeLayoutsTest > duplicateNamesAndBlankNamesLeaveSavedLayoutUntouched PASSED
+
+HomeLayoutsTest > namedLayoutsKeepIndependentWidgetsAndThemesAcrossRestart STARTED
+
+HomeLayoutsTest > namedLayoutsKeepIndependentWidgetsAndThemesAcrossRestart PASSED
+
+HomeLayoutsTest > widgetInstancesAndMissingAppsStayInSavedArrangement STARTED
+
+HomeLayoutsTest > widgetInstancesAndMissingAppsStayInSavedArrangement PASSED
+
+HomeLayoutsTest > duplicateRenameAndDeleteDoNotTouchOriginalOrAppData STARTED
+
+HomeLayoutsTest > duplicateRenameAndDeleteDoNotTouchOriginalOrAppData PASSED
+
+HubWidgetAmountsTest > quickAccessPresetDoesNotReplaceSavedLayouts STARTED
+
+HubWidgetAmountsTest > quickAccessPresetDoesNotReplaceSavedLayouts PASSED
+
+HubWidgetAmountsTest > spendingSeparatesRefundsPendingFutureTransfersAndCurrencies STARTED
+
+HubWidgetAmountsTest > spendingSeparatesRefundsPendingFutureTransfersAndCurrencies PASSED
+
+HubWidgetAmountsTest > upcomingUsesUnpaidRemainderAndExcludesPausedSubscriptionsAndOtherCurrencies STARTED
+
+HubWidgetAmountsTest > upcomingUsesUnpaidRemainderAndExcludesPausedSubscriptionsAndOtherCurrencies PASSED
+
+PluginAccessTest > oldStandaloneTasksReturnThroughHubButHubChildrenStayOpen STARTED
+
+PluginAccessTest > oldStandaloneTasksReturnThroughHubButHubChildrenStayOpen PASSED
+
+PluginAccessTest > remindersAndHelperRoutesOpenHubBeforePlugins STARTED
+
+PluginAccessTest > remindersAndHelperRoutesOpenHubBeforePlugins PASSED
+
+PluginAccessTest > pluginsUseExplicitScreensInTheHubTask STARTED
+
+PluginAccessTest > pluginsUseExplicitScreensInTheHubTask PASSED
+
+PluginAccessTest > aDifferentSignerCannotActAsHub STARTED
+
+PluginAccessTest > aDifferentSignerCannotActAsHub PASSED
+
+PluginAccessTest > aPluginCannotOpenWithoutTheSignedHub STARTED
+
+PluginAccessTest > aPluginCannotOpenWithoutTheSignedHub PASSED
+
+PluginInstallStateTest > newerInstalledPluginDoesNotDowngradeOrReconvert STARTED
+
+PluginInstallStateTest > newerInstalledPluginDoesNotDowngradeOrReconvert STANDARD_ERROR
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_newerInstalledPluginDoesNotDowngradeOrReconvert13010989408375462500/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+
+PluginInstallStateTest > newerInstalledPluginDoesNotDowngradeOrReconvert PASSED
+
+PluginInstallStateTest > allCurrentPluginsRemainPluginsAcrossHubUpdates STARTED
+
+PluginInstallStateTest > allCurrentPluginsRemainPluginsAcrossHubUpdates STANDARD_ERROR
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.tasks.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.autoscroll.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.passwords.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.pocketpipes.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.rooftoprush.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.shadowvault.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.flipdistrict.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.swipegarage.apk' Error -2147483643
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates4931080424863572012/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.echosteps.apk' Error -2147483643
+
+PluginInstallStateTest > allCurrentPluginsRemainPluginsAcrossHubUpdates PASSED
+
+PluginInstallStateTest > actualStandaloneStillOffersConversionRegardlessOfVersion STARTED
+
+PluginInstallStateTest > actualStandaloneStillOffersConversionRegardlessOfVersion STANDARD_ERROR
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_actualStandaloneStillOffersConversionRegardlessOfVersion9471195144351315076/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+
+PluginInstallStateTest > actualStandaloneStillOffersConversionRegardlessOfVersion PASSED
+
+PluginInstallStateTest > outdatedPluginNeedsUpdateWithoutConversionLabel STARTED
+
+PluginInstallStateTest > outdatedPluginNeedsUpdateWithoutConversionLabel STANDARD_ERROR
+    Failed to open APK '/workspace/scratch/5927141692dc/work/JC-Hub/.local/ui-test-tmp/robolectric-PluginInstallStateTest_outdatedPluginNeedsUpdateWithoutConversionLabel15555825296225452510/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+
+PluginInstallStateTest > outdatedPluginNeedsUpdateWithoutConversionLabel PASSED
+
+PluginInstallStateTest > everyBundledPluginFitsTheActualInstallerSizeLimit STARTED
+
+PluginInstallStateTest > everyBundledPluginFitsTheActualInstallerSizeLimit PASSED
+
+PluginSigningNoteTest > deletedReferenceStaysDeleted STARTED
+
+PluginSigningNoteTest > deletedReferenceStaysDeleted PASSED
+
+PluginSigningNoteTest > addsReferenceWithoutChangingExistingNotesAndKeepsEdits STARTED
+
+PluginSigningNoteTest > addsReferenceWithoutChangingExistingNotesAndKeepsEdits PASSED
+
+QuickToolsUiTest > dashboardWidgetsShowForecastAndRouteVaultTitlesWithoutSecrets STARTED
+
+QuickToolsUiTest > dashboardWidgetsShowForecastAndRouteVaultTitlesWithoutSecrets PASSED
+
+QuickToolsUiTest > quickToolsIsReachableWithoutInstallingOrReplacingAnyPlugin STARTED
+
+QuickToolsUiTest > quickToolsIsReachableWithoutInstallingOrReplacingAnyPlugin PASSED
+
+ReturnToHubTest > sharedReturnRouteRequestsHubHomeAndFinishesPluginScreen STARTED
+
+ReturnToHubTest > sharedReturnRouteRequestsHubHomeAndFinishesPluginScreen PASSED
+
+> Task :budget-feature:preDebugUnitTestBuild UP-TO-DATE
+> Task :budget-feature:checkDebugUnitTestAarMetadata UP-TO-DATE
+> Task :budget-feature:generateDebugUnitTestResValues UP-TO-DATE
+> Task :budget-feature:mapDebugUnitTestSourceSetPaths UP-TO-DATE
+> Task :budget-feature:generateDebugUnitTestResources UP-TO-DATE
+> Task :budget-feature:mergeDebugUnitTestResources UP-TO-DATE
+> Task :budget-feature:processDebugUnitTestManifest UP-TO-DATE
+> Task :budget-feature:processDebugUnitTestResources UP-TO-DATE
+> Task :budget-feature:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :budget-feature:generateDebugUnitTestAssets UP-TO-DATE
+> Task :budget-feature:mergeDebugUnitTestAssets UP-TO-DATE
+> Task :budget-feature:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :budget-feature:generateDebugUnitTestConfig UP-TO-DATE
+> Task :budget-feature:compileDebugUnitTestKotlin
+> Task :budget-feature:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :budget-feature:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :budget-feature:testDebugUnitTest
+
+ArcticNightUiTest > orbitOpensLiveCardAndLayoutSwitchPersistsWithoutChangingLedger STARTED
+
+ArcticNightUiTest > orbitOpensLiveCardAndLayoutSwitchPersistsWithoutChangingLedger PASSED
+
+ArcticNightUiTest > createCustomSubscriptionCategoryFromTransactionAndKeepEntry STARTED
+
+ArcticNightUiTest > createCustomSubscriptionCategoryFromTransactionAndKeepEntry PASSED
+
+BankGroupsUiTest > accountsShareCollapsibleBankCardsAndSavedCollapseState STARTED
+
+BankGroupsUiTest > accountsShareCollapsibleBankCardsAndSavedCollapseState PASSED
+
+BudgetDraftTest > rawInvalidEntryAndSplitTextRoundTripWithoutTouchingLedger STARTED
+
+BudgetDraftTest > rawInvalidEntryAndSplitTextRoundTripWithoutTouchingLedger PASSED
+
+BudgetDraftTest > partialImportsKeepUnselectedRowsAndSourceImagesAsADraft STARTED
+
+BudgetDraftTest > partialImportsKeepUnselectedRowsAndSourceImagesAsADraft PASSED
+
+BudgetDraftTest > draftsAndScreenshotsSurviveStoreRecreationUntilExplicitDiscard STARTED
+
+BudgetDraftTest > draftsAndScreenshotsSurviveStoreRecreationUntilExplicitDiscard PASSED
+
+BudgetDraftTest > draftImagePathsCannotEscapePrivateDirectory STARTED
+
+BudgetDraftTest > draftImagePathsCannotEscapePrivateDirectory PASSED
+
+BudgetDraftTest > resumedReviewsRecheckNewDuplicatesAndChangedPendingMatches STARTED
+
+BudgetDraftTest > resumedReviewsRecheckNewDuplicatesAndChangedPendingMatches PASSED
+
+BudgetMaintenanceUiTest > resetFromAccountRequiresConfirmationAndKeepsOtherAccounts STARTED
+
+BudgetMaintenanceUiTest > resetFromAccountRequiresConfirmationAndKeepsOtherAccounts PASSED
+
+BudgetUiTest > accountCardsManualEntryAndScannerProfileWork STARTED
+
+BudgetUiTest > accountCardsManualEntryAndScannerProfileWork PASSED
+
+ChequingReviewTest > rememberedCorrectionResolvesMatchingPreviewRowsAndPersistsPerAccount STARTED
+
+ChequingReviewTest > rememberedCorrectionResolvesMatchingPreviewRowsAndPersistsPerAccount PASSED
+
+ChequingReviewTest > optionalETransferOriginNoteIsSavedWithoutChangingClassification STARTED
+
+ChequingReviewTest > optionalETransferOriginNoteIsSavedWithoutChangingClassification PASSED
+
+ChequingReviewTest > popupCanRememberTheSelectedTypeForThisAccount STARTED
+
+ChequingReviewTest > popupCanRememberTheSelectedTypeForThisAccount PASSED
+
+ChequingReviewTest > linkedTransferAlreadyRecordedOnOtherSideIsSkipped STARTED
+
+ChequingReviewTest > linkedTransferAlreadyRecordedOnOtherSideIsSkipped PASSED
+
+DraftRecoveryUiTest > manualDraftSurvivesOutsideTapCloseAndActivityRecreationAndSavesOnce STARTED
+
+DraftRecoveryUiTest > manualDraftSurvivesOutsideTapCloseAndActivityRecreationAndSavesOnce PASSED
+
+DraftRecoveryUiTest > screenshotReviewAndUnappliedEditSurviveReopenThenImportClearsOnlyCompletedDraft STARTED
+
+DraftRecoveryUiTest > screenshotReviewAndUnappliedEditSurviveReopenThenImportClearsOnlyCompletedDraft PASSED
+
+DraftRecoveryUiTest > discardRequiresConfirmationAndDoesNotDeleteSavedTransactions STARTED
+
+DraftRecoveryUiTest > discardRequiresConfirmationAndDoesNotDeleteSavedTransactions PASSED
+
+FinancePatternUiTest > invalidFinalDateBlocksSaveAndExplainsDateError STARTED
+
+FinancePatternUiTest > invalidFinalDateBlocksSaveAndExplainsDateError PASSED
+
+FinancePatternUiTest > totalAndTwoDatesSuggestPatternAndSaveWithoutTypingAmountOrCount STARTED
+
+FinancePatternUiTest > totalAndTwoDatesSuggestPatternAndSaveWithoutTypingAmountOrCount PASSED
+
+FinancePatternUiTest > existingActualPaymentIsKeptWhenFinalRemainderChanges STARTED
+
+FinancePatternUiTest > existingActualPaymentIsKeptWhenFinalRemainderChanges PASSED
+
+FinancePatternUiTest > editableFinalAmountUpdatesAgreementTotalExplicitly STARTED
+
+FinancePatternUiTest > editableFinalAmountUpdatesAgreementTotalExplicitly PASSED
+
+FinancePatternUiTest > choosingMonthlyAlternativeRetainsFinalDueDateAndExactTotal STARTED
+
+FinancePatternUiTest > choosingMonthlyAlternativeRetainsFinalDueDateAndExactTotal PASSED
+
+FinancePatternUiTest > blankAgreementTotalUsesPurchaseAndKeepsManuallyEnteredCount STARTED
+
+FinancePatternUiTest > blankAgreementTotalUsesPurchaseAndKeepsManuallyEnteredCount PASSED
+
+FinanceScheduleUiTest > existingScheduleCheckboxMarksAndUndoesHistoryAndAdvancesReminder STARTED
+
+FinanceScheduleUiTest > existingScheduleCheckboxMarksAndUndoesHistoryAndAdvancesReminder PASSED
+
+FinanceScheduleUiTest > addOngoingBiweeklyPlanWithTwoPriorPaymentsWithoutAffectingCashOrExpenses STARTED
+
+FinanceScheduleUiTest > addOngoingBiweeklyPlanWithTwoPriorPaymentsWithoutAffectingCashOrExpenses PASSED
+
+FinanceScheduleUiTest > historicalPaymentCanBeMatchedToImportedExpenseWithoutAddingAnotherExpense STARTED
+
+FinanceScheduleUiTest > historicalPaymentCanBeMatchedToImportedExpenseWithoutAddingAnotherExpense PASSED
+
+FinanceScheduleUiTest > changingPaidPlanFrequencyRequiresConfirmationAndKeepsPaymentDates STARTED
+
+FinanceScheduleUiTest > changingPaidPlanFrequencyRequiresConfirmationAndKeepsPaymentDates PASSED
+
+HubQuickToolsUiTest > incomeShortcutCreatesIncomeRatherThanExpense STARTED
+
+HubQuickToolsUiTest > incomeShortcutCreatesIncomeRatherThanExpense PASSED
+
+HubQuickToolsUiTest > calendarShortcutOpensTheExistingPaymentCalendar STARTED
+
+HubQuickToolsUiTest > calendarShortcutOpensTheExistingPaymentCalendar PASSED
+
+ImportPopupTest > editOpensAsDialogSavesOrCancelsAndKeepsPreviewPosition STARTED
+
+ImportPopupTest > editOpensAsDialogSavesOrCancelsAndKeepsPreviewPosition PASSED
+
+ImportPopupTest > repaymentsAlreadyRecordedFromCashAreSkippedInCardReview STARTED
+
+ImportPopupTest > repaymentsAlreadyRecordedFromCashAreSkippedInCardReview PASSED
+
+InlineAccountsUiTest > editingAndPaidHistoryReturnToSameIndividualPlanThenAccounts STARTED
+
+InlineAccountsUiTest > editingAndPaidHistoryReturnToSameIndividualPlanThenAccounts PASSED
+
+InlineAccountsUiTest > providerHeaderExpandsInlineAndOnlyPlanOpensDetails STARTED
+
+InlineAccountsUiTest > providerHeaderExpandsInlineAndOnlyPlanOpensDetails STANDARD_ERROR
+    System.logW: A resource failed to call close. 
+
+InlineAccountsUiTest > providerHeaderExpandsInlineAndOnlyPlanOpensDetails PASSED
+
+InlineAccountsUiTest > providersSectionsAndSubscriptionsRememberIndependentStateAfterRecreation STARTED
+
+InlineAccountsUiTest > providersSectionsAndSubscriptionsRememberIndependentStateAfterRecreation PASSED
+
+InlineAccountsUiTest > subscriptionsExpandInAccountsAndOnlyIndividualEntryOpensEditor STARTED
+
+InlineAccountsUiTest > subscriptionsExpandInAccountsAndOnlyIndividualEntryOpensEditor PASSED
+
+InlineAccountsUiTest > createProviderAndPlanFromAccountsNeverRequiresProviderPage STARTED
+
+InlineAccountsUiTest > createProviderAndPlanFromAccountsNeverRequiresProviderPage PASSED
+
+InlineAccountsUiTest > unassignedPlansAndMixedCurrenciesRemainInlineInSlateControl STARTED
+
+InlineAccountsUiTest > unassignedPlansAndMixedCurrenciesRemainInlineInSlateControl PASSED
+
+ManagersUiTest > affirmAccountHoldsMultiplePlansAndLeavesCashAndLedgerUntouched STARTED
+
+ManagersUiTest > affirmAccountHoldsMultiplePlansAndLeavesCashAndLedgerUntouched PASSED
+
+ManagersUiTest > accountsTabSeparatesBanksFinanceAndSubscriptionsAndReturnsToOrigin STARTED
+
+ManagersUiTest > accountsTabSeparatesBanksFinanceAndSubscriptionsAndReturnsToOrigin PASSED
+
+ManagersUiTest > subscriptionCombinesMonthlyAndAnnualFeeThenPauseRemovesForecastWithoutExpenses STARTED
+
+ManagersUiTest > subscriptionCombinesMonthlyAndAnnualFeeThenPauseRemovesForecastWithoutExpenses PASSED
+
+ManagersUiTest > regularAndAnnualRemindersHaveSeparateIdsAndRespectPause STARTED
+
+ManagersUiTest > regularAndAnnualRemindersHaveSeparateIdsAndRespectPause PASSED
+
+ManagersUiTest > overviewSwitchesIncomeAndExpensesTogetherAcrossDailyWeeklyAndMonthly STARTED
+
+ManagersUiTest > overviewSwitchesIncomeAndExpensesTogetherAcrossDailyWeeklyAndMonthly PASSED
+
+ManagersUiTest > reminderSchedulingSkipsEveryAlreadyAlertedChargeWithoutRepeatingOldDate STARTED
+
+ManagersUiTest > reminderSchedulingSkipsEveryAlreadyAlertedChargeWithoutRepeatingOldDate PASSED
+
+MoneyInputTest > wholeAndPartialDecimalsArePaddedWithoutChangingValue STARTED
+
+MoneyInputTest > wholeAndPartialDecimalsArePaddedWithoutChangingValue PASSED
+
+MoneyInputTest > invalidPrecisionAndPunctuationNeverRoundOrBecomeAnotherAmount STARTED
+
+MoneyInputTest > invalidPrecisionAndPunctuationNeverRoundOrBecomeAnotherAmount PASSED
+
+OpenLedgerUiTest > captureAllMainTabsAndMonthlyIncomePlan STARTED
+
+OpenLedgerUiTest > captureAllMainTabsAndMonthlyIncomePlan STANDARD_ERROR
+    System.logW: A resource failed to call SQLiteConnection.close. 
+    System.logW: A resource failed to call SQLiteConnectionPool.close. 
+
+OpenLedgerUiTest > captureAllMainTabsAndMonthlyIncomePlan PASSED
+
+OpenLedgerUiTest > addPopupContainsAllThreeRequestedRoutes STARTED
+
+OpenLedgerUiTest > addPopupContainsAllThreeRequestedRoutes PASSED
+
+OpenLedgerUiTest > financingReminderUsesNextUnpaidInstallment STARTED
+
+OpenLedgerUiTest > financingReminderUsesNextUnpaidInstallment PASSED
+
+OpenLedgerUiTest > createAssignedFinancingAndMatchImportedPaymentWithoutDuplicateExpense STARTED
+
+OpenLedgerUiTest > createAssignedFinancingAndMatchImportedPaymentWithoutDuplicateExpense PASSED
+
+OrbitTabsUiTest > allTabsAndRedesignedRoutesKeepLedgerAndCustomIcons STARTED
+
+OrbitTabsUiTest > allTabsAndRedesignedRoutesKeepLedgerAndCustomIcons PASSED
+
+OrbitTabsUiTest > emptyScreensStayUsefulAtNarrowWidth STARTED
+
+OrbitTabsUiTest > emptyScreensStayUsefulAtNarrowWidth PASSED
+
+OrbitTabsUiTest > decimalsFormatOnBlurAndDoneWithoutInterruptingEntryOrChangingIntegers STARTED
+
+OrbitTabsUiTest > decimalsFormatOnBlurAndDoneWithoutInterruptingEntryOrChangingIntegers PASSED
+
+PaymentOutlookUiTest > nextMonthShortcutPreservesCurrencyDatesAndReturnsToOverview STARTED
+
+PaymentOutlookUiTest > nextMonthShortcutPreservesCurrencyDatesAndReturnsToOverview PASSED
+
+PaymentOutlookUiTest > overviewIncludesManualScreenshotPendingFutureAndForecastTotalsForSelectedWeek STARTED
+
+PaymentOutlookUiTest > overviewIncludesManualScreenshotPendingFutureAndForecastTotalsForSelectedWeek PASSED
+
+PaymentOutlookUiTest > customRangeInvalidThenValidAndEmptyStateWorksInSlate STARTED
+
+PaymentOutlookUiTest > customRangeInvalidThenValidAndEmptyStateWorksInSlate PASSED
+
+PaymentOutlookUiTest > trackerButtonOpensMonthAndPeriodProviderStatusFiltersAreReadOnly STARTED
+
+PaymentOutlookUiTest > trackerButtonOpensMonthAndPeriodProviderStatusFiltersAreReadOnly PASSED
+
+PaymentOutlookUiTest > paymentHistorySaveAndCloseReturnToFilteredViewWithoutExpenses STARTED
+
+PaymentOutlookUiTest > paymentHistorySaveAndCloseReturnToFilteredViewWithoutExpenses PASSED
+
+PaymentOutlookUiTest > overviewForecastEntryOpensCorrectCalendarMonth STARTED
+
+PaymentOutlookUiTest > overviewForecastEntryOpensCorrectCalendarMonth PASSED
+
+PaymentOutlookUiTest > customOverviewDatesAndCurrencyCarryIntoFinancingView STARTED
+
+PaymentOutlookUiTest > customOverviewDatesAndCurrencyCarryIntoFinancingView PASSED
+
+QuickCategoryTest > quickCategorySurvivesReviewReopeningAndReachesImportWithoutPostingEarly STARTED
+
+QuickCategoryTest > quickCategorySurvivesReviewReopeningAndReachesImportWithoutPostingEarly PASSED
+
+QuickCategoryTest > choosingCategoryKeepsSavedDetailedEditsAndMerchantRuleDefaults STARTED
+
+QuickCategoryTest > choosingCategoryKeepsSavedDetailedEditsAndMerchantRuleDefaults PASSED
+
+QuickCategoryTest > quickPickerIncludesCustomCategoriesAndChangesOnlyOneRowWithoutSelectingDuplicates STARTED
+
+QuickCategoryTest > quickPickerIncludesCustomCategoriesAndChangesOnlyOneRowWithoutSelectingDuplicates PASSED
+
+ScannerUpdateTest > repeatedPendingIsSkippedAndSettledRowIsOfferedForReplacement STARTED
+
+ScannerUpdateTest > repeatedPendingIsSkippedAndSettledRowIsOfferedForReplacement STANDARD_ERROR
+    System.logW: A resource failed to call close. 
+
+ScannerUpdateTest > repeatedPendingIsSkippedAndSettledRowIsOfferedForReplacement PASSED
+
+ScannerUpdateTest > scannerShowsQualifiedAccountAndItsActualParser STARTED
+
+ScannerUpdateTest > scannerShowsQualifiedAccountAndItsActualParser PASSED
+
+ScannerUpdateTest > screenshotDateCanBeEnteredOrExplicitlySetToToday STARTED
+
+ScannerUpdateTest > screenshotDateCanBeEnteredOrExplicitlySetToToday PASSED
+
+ScannerUpdateTest > importedFeesAppearInCategoriesAndReduceAvailableCredit STARTED
+
+ScannerUpdateTest > importedFeesAppearInCategoriesAndReduceAvailableCredit PASSED
+
+ScannerUpdateTest > editingTransferNotePreservesCaptureAndBankMetadata STARTED
+
+ScannerUpdateTest > editingTransferNotePreservesCaptureAndBankMetadata PASSED
+
+SlateThemeUiTest > allOfferedAccentsRoundTripAcrossLightAndDarkThemes STARTED
+
+SlateThemeUiTest > allOfferedAccentsRoundTripAcrossLightAndDarkThemes PASSED
+
+SlateThemeUiTest > changingAccentPersistsAndKeepsExistingBudgetData STARTED
+
+SlateThemeUiTest > changingAccentPersistsAndKeepsExistingBudgetData PASSED
+
+SpendingScannerTest > repaymentOnlyLinksCardWhenExplicitRuleWasSaved STARTED
+
+SpendingScannerTest > repaymentOnlyLinksCardWhenExplicitRuleWasSaved PASSED
+
+SpendingScannerTest > selectedSpendingAccountShowsDedicatedParserAndCreditKeepsItsOwn STARTED
+
+SpendingScannerTest > selectedSpendingAccountShowsDedicatedParserAndCreditKeepsItsOwn PASSED
+
+SpendingScannerTest > reviewImportsOnlyPrimaryAmountsAndDetectsRepeatImport STARTED
+
+SpendingScannerTest > reviewImportsOnlyPrimaryAmountsAndDetectsRepeatImport PASSED
+
+TransactionDeletionTest > singleDeleteReturnsToAccountAtItsPreviousPosition STARTED
+
+TransactionDeletionTest > singleDeleteReturnsToAccountAtItsPreviousPosition PASSED
+
+TransactionDeletionTest > longPressCheckboxesAndBulkDeleteStayScopedToSelectedAccount STARTED
+
+TransactionDeletionTest > longPressCheckboxesAndBulkDeleteStayScopedToSelectedAccount PASSED
+
+TransactionDeletionTest > selectedLinkedTransferDeletionUpdatesBothAccountsOnce STARTED
+
+TransactionDeletionTest > selectedLinkedTransferDeletionUpdatesBothAccountsOnce PASSED
+
+TransactionDeletionTest > filteredSelectAllDeletesOnlyMatchingTransactionsAndKeepsTheFilter STARTED
+
+TransactionDeletionTest > filteredSelectAllDeletesOnlyMatchingTransactionsAndKeepsTheFilter PASSED
+
+UsabilityUiTest > trialRemindersStopWhenPausedOrCancelledAndUseStableDistinctIdentity STARTED
+
+UsabilityUiTest > trialRemindersStopWhenPausedOrCancelledAndUseStableDistinctIdentity PASSED
+
+UsabilityUiTest > calendarOpensFinancingAndReturnsToCalendarWithoutPostingAnExpense STARTED
+
+UsabilityUiTest > calendarOpensFinancingAndReturnsToCalendarWithoutPostingAnExpense PASSED
+
+UsabilityUiTest > bulkCategoriesAffectOnlySelectedUnsplitRowsAndUndoRestoresDraftEdits STARTED
+
+UsabilityUiTest > bulkCategoriesAffectOnlySelectedUnsplitRowsAndUndoRestoresDraftEdits PASSED
+
+UsabilityUiTest > mixedCurrencyBulkCategoryIsDisabled STARTED
+
+UsabilityUiTest > mixedCurrencyBulkCategoryIsDisabled PASSED
+
+UsabilityUiTest > financingBulkCountAndPaidThroughDateCanBeUndoneBeforeSaving STARTED
+
+UsabilityUiTest > financingBulkCountAndPaidThroughDateCanBeUndoneBeforeSaving PASSED
+
+UsabilityUiTest > compactOverviewCanExpandCollapseAndPersistsPreference STARTED
+
+UsabilityUiTest > compactOverviewCanExpandCollapseAndPersistsPreference PASSED
+
+UsabilityUiTest > datePickerCancelKeepsDateAndChoosingDayUsesCalendarDateWithoutTimezoneShift STARTED
+
+UsabilityUiTest > datePickerCancelKeepsDateAndChoosingDayUsesCalendarDateWithoutTimezoneShift PASSED
+
+UsabilityUiTest > subscriptionChangesRecordHistoryAndIndependentTrialReminderWithoutExpenses STARTED
+
+UsabilityUiTest > subscriptionChangesRecordHistoryAndIndependentTrialReminderWithoutExpenses PASSED
+
+BUILD SUCCESSFUL in 3m 19s
+276 actionable tasks: 22 executed, 254 up-to-date

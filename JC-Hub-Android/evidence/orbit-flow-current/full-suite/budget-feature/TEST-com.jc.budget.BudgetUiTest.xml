@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.BudgetUiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:25.376Z" hostname="de687bb7d2fd" time="1.868">
+  <properties/>
+  <testcase name="accountCardsManualEntryAndScannerProfileWork" classname="com.jc.budget.BudgetUiTest" time="1.868"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

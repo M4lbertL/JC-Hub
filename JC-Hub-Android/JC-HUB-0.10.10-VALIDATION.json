@@ -1,0 +1,102 @@
+{
+  "baseline": "JC-Hub-0.10.9-Inline-Source.zip",
+  "source_sha256": "4d0de722b150ffc82e4c82b7466126b3b5c1af0e1fada52074ffcbba066b039b",
+  "test_environment": "Robolectric SDK35, synthetic data, plus JVM tests; no physical device",
+  "build_logs": [
+    "full-build.log",
+    "narrow-render-fix.log",
+    "render-geometry-pass.log",
+    "final-rerun.log"
+  ],
+  "apks": {
+    "JC-Hub-0.10.10.apk": {
+      "package": "com.jc.hub.preview",
+      "version_code": 49,
+      "bytes": 89721732,
+      "sha256": "1977aacacca3bcc55e453f642ffb0f2d6e5a56af96798b8f905ad28987027e8e",
+      "signature_verified": true,
+      "zip_alignment_16KB": true,
+      "no_nested_apks": true
+    },
+    "JCBudget-0.7.30-Plugin.apk": {
+      "package": "com.jc.tools.budget",
+      "version_code": 31,
+      "bytes": 88259414,
+      "sha256": "c7dd3ca528421970a36cf751f48a3cd4b06b07bf55cc3880a6077d9ab03c8d7f",
+      "signature_verified": true,
+      "zip_alignment_16KB": true,
+      "no_nested_apks": true
+    },
+    "JCBudget-0.7.30-Standalone.apk": {
+      "package": "com.jc.tools.budget",
+      "version_code": 31,
+      "bytes": 88259430,
+      "sha256": "7a64453503febf75734c347964629cf0bcedf40f118ceb2aa28343cf35aafec5",
+      "signature_verified": true,
+      "zip_alignment_16KB": true,
+      "no_nested_apks": true
+    },
+    "JCAuthenticator-0.1.0-Plugin.apk": {
+      "package": "com.jc.tools.authenticator",
+      "version_code": 1,
+      "bytes": 37572050,
+      "sha256": "23da40d29ba0aa97e15b075fafa6672b68a7879441eb3fb811c61fb45ebfdb5e",
+      "signature_verified": true,
+      "zip_alignment_16KB": true,
+      "no_nested_apks": true
+    },
+    "JCPDF-0.1.0-Plugin.apk": {
+      "package": "com.jc.tools.pdf",
+      "version_code": 1,
+      "bytes": 50561120,
+      "sha256": "bc32fb0040d39cb8814fc76e1875e17602e414b07f75db773512b28167839454",
+      "signature_verified": true,
+      "zip_alignment_16KB": true,
+      "no_nested_apks": true
+    }
+  },
+  "tests": {
+    "core-data": {
+      "tests": 138,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "budget-feature": {
+      "tests": 107,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 70,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passwords-feature": {
+      "tests": 39,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "tools/authenticator": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "tools/pdf": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "total_tests": 360,
+  "limitations": [
+    "No physical phone, biometric authenticator, live camera or real bank data tests",
+    "PDF advanced text replacement, OCR, cryptographic signing, unsupported PDF features and unsaved-session recovery are not implemented",
+    "Authenticator master password and QR image setup only; encrypted restore is fresh-store only; no independent security audit"
+  ]
+}

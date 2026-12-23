@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.UsabilityUiTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:01.956Z" hostname="85ccf63eca56" time="2.212">
+  <properties/>
+  <testcase name="trialRemindersStopWhenPausedOrCancelledAndUseStableDistinctIdentity" classname="com.jc.budget.UsabilityUiTest" time="0.056"/>
+  <testcase name="calendarOpensFinancingAndReturnsToCalendarWithoutPostingAnExpense" classname="com.jc.budget.UsabilityUiTest" time="0.316"/>
+  <testcase name="bulkCategoriesAffectOnlySelectedUnsplitRowsAndUndoRestoresDraftEdits" classname="com.jc.budget.UsabilityUiTest" time="0.225"/>
+  <testcase name="mixedCurrencyBulkCategoryIsDisabled" classname="com.jc.budget.UsabilityUiTest" time="0.061"/>
+  <testcase name="financingBulkCountAndPaidThroughDateCanBeUndoneBeforeSaving" classname="com.jc.budget.UsabilityUiTest" time="0.337"/>
+  <testcase name="compactOverviewCanExpandCollapseAndPersistsPreference" classname="com.jc.budget.UsabilityUiTest" time="0.301"/>
+  <testcase name="datePickerCancelKeepsDateAndChoosingDayUsesCalendarDateWithoutTimezoneShift" classname="com.jc.budget.UsabilityUiTest" time="0.706"/>
+  <testcase name="subscriptionChangesRecordHistoryAndIndependentTrialReminderWithoutExpenses" classname="com.jc.budget.UsabilityUiTest" time="0.209"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

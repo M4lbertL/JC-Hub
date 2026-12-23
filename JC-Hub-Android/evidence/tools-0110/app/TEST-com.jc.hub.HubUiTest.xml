@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.HubUiTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:45:25.806Z" hostname="e734221c7c82" time="16.823">
+  <properties/>
+  <testcase name="startupSkipAppearsAfterReveal" classname="com.jc.hub.HubUiTest" time="10.248"/>
+  <testcase name="scrollInputsUpdateImmediatelyAndPersist" classname="com.jc.hub.HubUiTest" time="2.198"/>
+  <testcase name="prototypeGamesAreListedAndPlayable" classname="com.jc.hub.HubUiTest" time="0.519"/>
+  <testcase name="notesCanBeCreatedAndFound" classname="com.jc.hub.HubUiTest" time="0.677"/>
+  <testcase name="autoScrollStartsDisconnectedAndHasSetupFallback" classname="com.jc.hub.HubUiTest" time="0.63"/>
+  <testcase name="toolsAreOptionalRatherThanBundledNavigation" classname="com.jc.hub.HubUiTest" time="0.585"/>
+  <testcase name="renderHomeForVisualInspection" classname="com.jc.hub.HubUiTest" time="0.376"/>
+  <testcase name="sizeSliderShowsActualPausedHelperAndResizesIt" classname="com.jc.hub.HubUiTest" time="0.671"/>
+  <testcase name="emptyDashboardKeepsBottomNavigationAccessible" classname="com.jc.hub.HubUiTest" time="0.244"/>
+  <testcase name="customLayoutCanBeSavedAndOldLayoutRestored" classname="com.jc.hub.HubUiTest" time="0.67"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable8272056956765737534/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.pocketpipes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable8272056956765737534/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.rooftoprush.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable8272056956765737534/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.shadowvault.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_prototypeGamesAreListedAndPlayable8272056956765737534/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.flipdistrict.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.tasks.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.autoscroll.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.passwords.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.authenticator.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-HubUiTest_toolsAreOptionalRatherThanBundledNavigation1025962594611109984/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.pdf.apk' Error -2147483643
+]]></system-err>
+</testsuite>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.QuickToolsUiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:53:41.103Z" hostname="de687bb7d2fd" time="12.836">
+  <properties/>
+  <testcase name="compactWidgetsKeepTitlesAndActionsUsable" classname="com.jc.hub.QuickToolsUiTest" time="12.836"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

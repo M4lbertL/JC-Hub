@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.QuickCategoryTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:49.139Z" hostname="de687bb7d2fd" time="0.471">
+  <properties/>
+  <testcase name="quickCategorySurvivesReviewReopeningAndReachesImportWithoutPostingEarly" classname="com.jc.budget.QuickCategoryTest" time="0.22"/>
+  <testcase name="choosingCategoryKeepsSavedDetailedEditsAndMerchantRuleDefaults" classname="com.jc.budget.QuickCategoryTest" time="0.096"/>
+  <testcase name="quickPickerIncludesCustomCategoriesAndChangesOnlyOneRowWithoutSelectingDuplicates" classname="com.jc.budget.QuickCategoryTest" time="0.155"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

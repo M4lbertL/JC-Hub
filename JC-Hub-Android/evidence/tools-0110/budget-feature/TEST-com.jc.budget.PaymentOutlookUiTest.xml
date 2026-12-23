@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.PaymentOutlookUiTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:41:19.234Z" hostname="e734221c7c82" time="2.003">
+  <properties/>
+  <testcase name="nextMonthShortcutPreservesCurrencyDatesAndReturnsToOverview" classname="com.jc.budget.PaymentOutlookUiTest" time="0.18"/>
+  <testcase name="overviewIncludesManualScreenshotPendingFutureAndForecastTotalsForSelectedWeek" classname="com.jc.budget.PaymentOutlookUiTest" time="0.46"/>
+  <testcase name="customRangeInvalidThenValidAndEmptyStateWorksInSlate" classname="com.jc.budget.PaymentOutlookUiTest" time="0.171"/>
+  <testcase name="trackerButtonOpensMonthAndPeriodProviderStatusFiltersAreReadOnly" classname="com.jc.budget.PaymentOutlookUiTest" time="0.408"/>
+  <testcase name="paymentHistorySaveAndCloseReturnToFilteredViewWithoutExpenses" classname="com.jc.budget.PaymentOutlookUiTest" time="0.396"/>
+  <testcase name="overviewForecastEntryOpensCorrectCalendarMonth" classname="com.jc.budget.PaymentOutlookUiTest" time="0.161"/>
+  <testcase name="customOverviewDatesAndCurrencyCarryIntoFinancingView" classname="com.jc.budget.PaymentOutlookUiTest" time="0.227"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+# JC Hub continuation instructions
+This repository is the private, versioned working source for the JC Android tool suite. Read README.md, docs/github/WORKFLOW.md and the current module-specific handoff first.
+- Fetch current remote branch and tags before editing. Inspect scope, package ID, versionCode, versionName, and source identity; never silently replace newer work with a local ZIP. Ask if baselines conflict.
+- Change only requested modules, preserve data schemas, signing certificate, package identifiers, installed apps and unrelated releases. Hub inline writes are append-only; no password rewriting or transaction deletion from Hub.
+- Preserve independent APK versions. Budget plugin/standalone share one package; they are alternatives. Shift Yard 0.12.3 with Cosmic Freight is a recovered APK, not current game source.
+- For Documents begin with START_HERE-JC-DOCUMENTS.md and docs/documents/JC-DOCUMENTS-0.6.0.md. Keep archive security limits, path validation, save-copy semantics and existing features. Use synthetic data. No claims of phone tests unless performed.
+- Before delivery: increment only affected version codes, run module tests, build with original private signing key, verify signatures/package/version, record hashes, update release manifest and handoff. Report build recovery vs normal Gradle and physical vs automated testing.
+- Never commit signing keys, credentials, personal records, vault exports, or actual account screenshots; never publish this private repository without explicit instruction. No force pushes or deletion of branches/tags/releases. Never request passwords or access tokens in chat.
+- Only publish when explicitly asked. Confirm actual remote owner/name and privacy; use authenticated GitHub access. Use normal fast-forward/source commits and versioned Releases assets, not APK blobs in Git. Do not upload stale APKs over newer releases. If permissions or access are unavailable, report exactly what is blocked.
+- After publishing report commit SHA, tag, release URL, APK hashes and any missing module sources. Keep README and docs/github/release-manifest.json up to date; carry on from the remote commit next time.

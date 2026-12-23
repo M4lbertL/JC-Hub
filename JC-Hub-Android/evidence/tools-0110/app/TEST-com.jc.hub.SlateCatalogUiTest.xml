@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.SlateCatalogUiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-22T18:45:57.263Z" hostname="e734221c7c82" time="0.367">
+  <properties/>
+  <testcase name="toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking" classname="com.jc.hub.SlateCatalogUiTest" time="0.367"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.tasks.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.autoscroll.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.pocketpipes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.rooftoprush.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.shadowvault.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-SlateCatalogUiTest_toolAndGameEntriesUseAppArtworkAndKeepNavigationWorking535226925184288381/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.flipdistrict.apk' Error -2147483643
+]]></system-err>
+</testsuite>

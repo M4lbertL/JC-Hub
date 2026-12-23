@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.ReturnToHubTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:50:44.773Z" hostname="de687bb7d2fd" time="0.057">
+  <properties/>
+  <testcase name="sharedReturnRouteRequestsHubHomeAndFinishesPluginScreen" classname="com.jc.hub.ReturnToHubTest" time="0.057"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

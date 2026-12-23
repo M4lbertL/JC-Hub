@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.BudgetLedgerTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-14T07:03:29.085Z" hostname="092dbeef18fb" time="1.664">
+  <properties/>
+  <testcase name="editedOrDeletedImportBlocksUndoAndPendingCannotBeReused" classname="com.jc.hub.data.BudgetLedgerTest" time="0.329"/>
+  <testcase name="invalidValuesAndCrossCurrencyPaymentsAreRejected" classname="com.jc.hub.data.BudgetLedgerTest" time="0.03"/>
+  <testcase name="spatialScreenshotParserNeverImportsRunningOrHeaderBalances" classname="com.jc.hub.data.BudgetLedgerTest" time="0.029"/>
+  <testcase name="importUndoAndLegacyMigrationPersistAcrossReopen" classname="com.jc.hub.data.BudgetLedgerTest" time="0.086"/>
+  <testcase name="backupRoundTripAuthenticatesAndPreservesRepeatedLegitimatePurchases" classname="com.jc.hub.data.BudgetLedgerTest" time="0.987"/>
+  <testcase name="csvHandlesQuotedFieldsZeroDebitsPendingAndDestination" classname="com.jc.hub.data.BudgetLedgerTest" time="0.03"/>
+  <testcase name="currenciesDatesSplitsAndSnapshotStaySeparate" classname="com.jc.hub.data.BudgetLedgerTest" time="0.025"/>
+  <testcase name="parserRejectsAccountMismatchAndAmbiguousCredits" classname="com.jc.hub.data.BudgetLedgerTest" time="0.028"/>
+  <testcase name="zeroHeaderAndStrictDatesAreHandled" classname="com.jc.hub.data.BudgetLedgerTest" time="0.03"/>
+  <testcase name="selectiveRestoreCannotLeaveOrphanedTransactions" classname="com.jc.hub.data.BudgetLedgerTest" time="0.027"/>
+  <testcase name="creditPaymentsAndTransfersDoNotInflateSpending" classname="com.jc.hub.data.BudgetLedgerTest" time="0.059"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,252 @@
+Picked up JAVA_TOOL_OPTIONS: -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=43507 -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=43507 -Djavax.net.ssl.trustStore=/workspace/scratch/6b29d1863551/tooling/cacerts -Djavax.net.ssl.trustStorePassword=REDACTED
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :tools:budget:preBuild UP-TO-DATE
+> Task :tools:budget:preDebugBuild UP-TO-DATE
+> Task :tools:budget:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :core-model:compileJava
+> Task :core-model:processResources NO-SOURCE
+> Task :core-model:classes
+> Task :core-model:jar
+> Task :budget-feature:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :budget-feature:preBuild UP-TO-DATE
+> Task :budget-feature:preDebugBuild UP-TO-DATE
+> Task :budget-feature:generateDebugResValues
+> Task :budget-feature:generateDebugResources
+> Task :budget-feature:packageDebugResources
+> Task :budget-feature:processDebugNavigationResources
+> Task :budget-feature:parseDebugLocalResources
+> Task :budget-feature:generateDebugRFile
+> Task :core-data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-data:preBuild UP-TO-DATE
+> Task :core-data:preDebugBuild UP-TO-DATE
+> Task :core-data:generateDebugResValues
+> Task :core-data:generateDebugResources
+> Task :core-data:packageDebugResources
+> Task :core-data:processDebugNavigationResources
+> Task :core-data:parseDebugLocalResources
+> Task :core-data:generateDebugRFile
+> Task :core-data:compileDebugKotlin
+> Task :core-data:javaPreCompileDebug
+> Task :core-ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-ui:preBuild UP-TO-DATE
+> Task :core-ui:preDebugBuild UP-TO-DATE
+> Task :core-ui:generateDebugResValues
+> Task :core-ui:generateDebugResources
+> Task :core-ui:packageDebugResources
+> Task :core-ui:processDebugNavigationResources
+> Task :core-ui:parseDebugLocalResources
+> Task :core-ui:generateDebugRFile
+
+> Task :core-data:compileDebugKotlin
+w: file:///workspace/scratch/6b29d1863551/project/core-data/src/main/java/com/jc/hub/data/TdDepositParser.kt:47:8 Condition is always 'true'.
+
+> Task :core-ui:compileDebugKotlin
+> Task :core-data:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-data:bundleLibCompileToJarDebug
+> Task :core-ui:javaPreCompileDebug
+> Task :budget-feature:javaPreCompileDebug
+> Task :tools:budget:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :budget-feature:compileDebugLibraryResources
+> Task :core-data:compileDebugLibraryResources
+> Task :core-ui:compileDebugLibraryResources
+> Task :budget-feature:writeDebugAarMetadata
+> Task :core-data:writeDebugAarMetadata
+> Task :core-ui:writeDebugAarMetadata
+> Task :core-ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-ui:bundleLibCompileToJarDebug
+> Task :tools:budget:checkDebugAarMetadata
+> Task :tools:budget:processDebugNavigationResources
+> Task :tools:budget:compileDebugNavigationResources
+> Task :tools:budget:generateDebugResValues
+> Task :tools:budget:mapDebugSourceSetPaths
+> Task :tools:budget:generateDebugResources
+> Task :tools:budget:mergeDebugResources
+> Task :tools:budget:packageDebugResources
+> Task :tools:budget:parseDebugLocalResources
+> Task :tools:budget:createDebugCompatibleScreenManifests
+> Task :budget-feature:extractDeepLinksDebug
+> Task :budget-feature:processDebugManifest
+> Task :core-data:extractDeepLinksDebug
+> Task :core-data:processDebugManifest
+> Task :core-ui:extractDeepLinksDebug
+> Task :core-ui:processDebugManifest
+> Task :tools:budget:extractDeepLinksDebug
+> Task :tools:budget:processDebugMainManifest
+> Task :tools:budget:processDebugManifest
+> Task :tools:budget:processDebugManifestForPackage
+> Task :tools:budget:processDebugResources
+> Task :tools:budget:javaPreCompileDebug
+> Task :budget-feature:mergeDebugShaders
+> Task :budget-feature:compileDebugShaders NO-SOURCE
+> Task :budget-feature:generateDebugAssets UP-TO-DATE
+> Task :budget-feature:mergeDebugAssets
+> Task :core-data:mergeDebugShaders
+> Task :core-data:compileDebugShaders NO-SOURCE
+> Task :core-data:generateDebugAssets UP-TO-DATE
+> Task :core-data:mergeDebugAssets
+> Task :core-ui:mergeDebugShaders
+> Task :core-ui:compileDebugShaders NO-SOURCE
+> Task :core-ui:generateDebugAssets UP-TO-DATE
+> Task :core-ui:mergeDebugAssets
+> Task :tools:budget:mergeDebugShaders
+> Task :tools:budget:compileDebugShaders NO-SOURCE
+> Task :tools:budget:generateDebugAssets UP-TO-DATE
+> Task :tools:budget:mergeDebugAssets
+> Task :tools:budget:compressDebugAssets
+> Task :core-ui:bundleLibRuntimeToJarDebug
+> Task :core-data:bundleLibRuntimeToJarDebug
+> Task :tools:budget:desugarDebugFileDependencies
+> Task :core-data:processDebugJavaRes
+> Task :core-ui:processDebugJavaRes
+> Task :budget-feature:compileDebugKotlin
+> Task :tools:budget:checkDebugDuplicateClasses
+> Task :tools:budget:mergeExtDexDebug
+
+> Task :budget-feature:compileDebugKotlin
+w: file:///workspace/scratch/6b29d1863551/project/budget-feature/src/main/java/com/jc/budget/BudgetActivity.kt:50:117 'fun canAuthenticate(): Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/project/budget-feature/src/main/java/com/jc/budget/BudgetActivity.kt:53:40 'fun setDeviceCredentialAllowed(p0: Boolean): BiometricPrompt.Builder' is deprecated. Deprecated in Java.
+
+> Task :budget-feature:compileDebugJavaWithJavac NO-SOURCE
+> Task :budget-feature:bundleLibCompileToJarDebug
+> Task :tools:budget:compileDebugKotlin NO-SOURCE
+> Task :tools:budget:compileDebugJavaWithJavac NO-SOURCE
+> Task :budget-feature:bundleLibRuntimeToJarDebug
+> Task :tools:budget:dexBuilderDebug
+> Task :budget-feature:processDebugJavaRes
+> Task :tools:budget:processDebugJavaRes NO-SOURCE
+> Task :tools:budget:mergeDebugJavaResource
+> Task :budget-feature:bundleLibRuntimeToDirDebug
+> Task :tools:budget:mergeDebugGlobalSynthetics
+> Task :core-ui:bundleLibRuntimeToDirDebug
+> Task :core-data:bundleLibRuntimeToDirDebug
+> Task :tools:budget:mergeProjectDexDebug
+> Task :budget-feature:mergeDebugJniLibFolders
+> Task :budget-feature:mergeDebugNativeLibs NO-SOURCE
+> Task :budget-feature:copyDebugJniLibsProjectOnly
+> Task :core-data:mergeDebugJniLibFolders
+> Task :core-data:mergeDebugNativeLibs NO-SOURCE
+> Task :core-data:copyDebugJniLibsProjectOnly
+> Task :core-ui:mergeDebugJniLibFolders
+> Task :core-ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core-ui:copyDebugJniLibsProjectOnly
+> Task :tools:budget:mergeDebugJniLibFolders
+> Task :tools:budget:mergeDebugNativeLibs
+
+> Task :tools:budget:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libmlkit_google_ocr_pipeline.so. Run with --info option to learn more.
+
+> Task :tools:budget:validateSigningDebug
+> Task :tools:budget:writeDebugAppMetadata
+> Task :tools:budget:writeDebugSigningConfigVersions
+> Task :tools:budget-standalone:preBuild UP-TO-DATE
+> Task :tools:budget-standalone:preDebugBuild UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :tools:budget-standalone:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :tools:budget-standalone:checkDebugAarMetadata
+> Task :tools:budget:mergeLibDexDebug
+> Task :tools:budget-standalone:processDebugNavigationResources
+> Task :tools:budget-standalone:compileDebugNavigationResources
+> Task :tools:budget-standalone:generateDebugResValues
+> Task :tools:budget-standalone:mapDebugSourceSetPaths
+> Task :tools:budget-standalone:generateDebugResources
+> Task :tools:budget-standalone:mergeDebugResources
+> Task :tools:budget:packageDebug
+> Task :tools:budget:createDebugApkListingFileRedirect
+> Task :tools:budget:assembleDebug
+> Task :tools:budget-standalone:packageDebugResources
+> Task :tools:budget-standalone:createDebugCompatibleScreenManifests
+> Task :tools:budget-standalone:extractDeepLinksDebug
+> Task :tools:budget-standalone:parseDebugLocalResources
+> Task :tools:budget-standalone:processDebugMainManifest
+> Task :tools:budget-standalone:processDebugManifest
+> Task :tools:budget-standalone:javaPreCompileDebug
+> Task :tools:budget-standalone:processDebugManifestForPackage
+> Task :tools:budget-standalone:mergeDebugShaders
+> Task :tools:budget-standalone:compileDebugShaders NO-SOURCE
+> Task :tools:budget-standalone:generateDebugAssets UP-TO-DATE
+> Task :tools:budget-standalone:mergeDebugAssets
+> Task :tools:budget-standalone:compressDebugAssets
+> Task :tools:budget-standalone:desugarDebugFileDependencies
+> Task :tools:budget-standalone:checkDebugDuplicateClasses
+> Task :tools:budget-standalone:processDebugResources
+> Task :tools:budget-standalone:compileDebugKotlin NO-SOURCE
+> Task :tools:budget-standalone:compileDebugJavaWithJavac NO-SOURCE
+> Task :tools:budget-standalone:dexBuilderDebug
+> Task :tools:budget-standalone:mergeDebugGlobalSynthetics
+> Task :tools:budget-standalone:processDebugJavaRes NO-SOURCE
+> Task :tools:budget-standalone:mergeExtDexDebug
+> Task :tools:budget-standalone:mergeDebugJavaResource
+> Task :tools:budget-standalone:mergeLibDexDebug
+> Task :tools:budget-standalone:mergeDebugJniLibFolders
+> Task :tools:budget-standalone:mergeProjectDexDebug
+> Task :tools:budget-standalone:validateSigningDebug
+> Task :tools:budget-standalone:writeDebugAppMetadata
+> Task :tools:budget-standalone:writeDebugSigningConfigVersions
+> Task :tools:budget-standalone:mergeDebugNativeLibs
+> Task :prepareRobolectricSdks
+> Task :core-data:preDebugUnitTestBuild UP-TO-DATE
+
+> Task :tools:budget-standalone:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libmlkit_google_ocr_pipeline.so. Run with --info option to learn more.
+
+> Task :core-data:checkDebugUnitTestAarMetadata
+> Task :core-data:generateDebugUnitTestResValues
+> Task :core-data:mapDebugUnitTestSourceSetPaths
+> Task :core-data:generateDebugUnitTestResources
+> Task :core-data:mergeDebugUnitTestResources
+> Task :core-data:processDebugUnitTestManifest
+> Task :core-data:processDebugUnitTestResources
+> Task :tools:budget-standalone:packageDebug
+> Task :tools:budget-standalone:createDebugApkListingFileRedirect
+> Task :tools:budget-standalone:assembleDebug
+> Task :core-data:javaPreCompileDebugUnitTest
+> Task :core-data:generateDebugUnitTestAssets UP-TO-DATE
+> Task :core-data:mergeDebugUnitTestAssets
+> Task :core-data:packageDebugUnitTestForUnitTest
+> Task :core-data:generateDebugUnitTestConfig
+> Task :budget-feature:preDebugUnitTestBuild UP-TO-DATE
+> Task :budget-feature:checkDebugUnitTestAarMetadata
+> Task :budget-feature:generateDebugUnitTestResValues
+> Task :budget-feature:mapDebugUnitTestSourceSetPaths
+> Task :budget-feature:generateDebugUnitTestResources
+> Task :budget-feature:mergeDebugUnitTestResources
+> Task :budget-feature:processDebugUnitTestManifest
+> Task :budget-feature:processDebugUnitTestResources
+> Task :core-data:compileDebugUnitTestKotlin
+> Task :core-data:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-data:processDebugUnitTestJavaRes
+
+> Task :core-data:testDebugUnitTest
+Picked up JAVA_TOOL_OPTIONS: -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=43507 -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=43507 -Djavax.net.ssl.trustStore=/workspace/scratch/6b29d1863551/tooling/cacerts -Djavax.net.ssl.trustStorePassword=REDACTED
+
+> Task :budget-feature:compileDebugUnitTestKotlin
+> Task :budget-feature:generateDebugUnitTestAssets UP-TO-DATE
+> Task :budget-feature:javaPreCompileDebugUnitTest
+> Task :budget-feature:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :budget-feature:mergeDebugUnitTestAssets
+> Task :budget-feature:packageDebugUnitTestForUnitTest
+> Task :budget-feature:generateDebugUnitTestConfig
+> Task :budget-feature:processDebugUnitTestJavaRes
+
+> Task :budget-feature:testDebugUnitTest
+Picked up JAVA_TOOL_OPTIONS: -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=43507 -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=43507 -Djavax.net.ssl.trustStore=/workspace/scratch/6b29d1863551/tooling/cacerts -Djavax.net.ssl.trustStorePassword=REDACTED
+
+HubQuickToolsUiTest > calendarShortcutOpensTheExistingPaymentCalendar FAILED
+    androidx.compose.ui.test.ComposeTimeoutException at HubQuickToolsUiTest.kt:29
+
+97 tests completed, 1 failed
+
+> Task :budget-feature:testDebugUnitTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':budget-feature:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///workspace/scratch/6b29d1863551/project/budget-feature/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 6m 58s
+161 actionable tasks: 161 executed

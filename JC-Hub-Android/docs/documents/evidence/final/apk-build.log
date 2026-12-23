@@ -1,0 +1,50 @@
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:90:76: warning: 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+  root.setOnApplyWindowInsetsListener{v,insets->v.setPadding(dp(10),insets.systemWindowInsetTop+dp(8),dp(10),insets.systemWindowInsetBottom+dp(8));insets};root.requestApplyInsets()
+                                                                           ^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:90:117: warning: 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+  root.setOnApplyWindowInsetsListener{v,insets->v.setPadding(dp(10),insets.systemWindowInsetTop+dp(8),dp(10),insets.systemWindowInsetBottom+dp(8));insets};root.requestApplyInsets()
+                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:179:75: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "text"->{cs.beginText();cs.setFont(PDType1Font.HELVETICA,textSize);cs.setNonStrokingColor(Color.red(inkColor),Color.green(inkColor),Color.blue(inkColor));cs.newLineAtOffset(x(path.first().first),y(path.first().second));cs.showText(pendingText);cs.endText()}
+                                                                          ^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:180:219: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "highlight"->{val first=path.first();val last=path.last();val state=com.tom_roush.pdfbox.pdmodel.graphics.state.PDExtendedGraphicsState();state.nonStrokingAlphaConstant=0.3f;cs.setGraphicsStateParameters(state);cs.setNonStrokingColor(255,230,0);cs.addRect(minOf(x(first.first),x(last.first)),minOf(y(first.second),y(last.second)),kotlin.math.abs(x(first.first)-x(last.first)),kotlin.math.abs(y(first.second)-y(last.second)));cs.fill()}
+                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:181:16: warning: 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "ink"->{cs.setStrokingColor(Color.red(inkColor),Color.green(inkColor),Color.blue(inkColor));cs.setLineWidth(inkWidth);cs.moveTo(x(path.first().first),y(path.first().second));path.drop(1).forEach{cs.lineTo(x(it.first),y(it.second))};cs.stroke()}
+               ^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:182:78: warning: 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "underline","line","rectangle"->{val a=path.first();val b=path.last();cs.setStrokingColor(Color.red(inkColor),Color.green(inkColor),Color.blue(inkColor));cs.setLineWidth(inkWidth);if(mode=="rectangle"){cs.addRect(minOf(x(a.first),x(b.first)),minOf(y(a.second),y(b.second)),kotlin.math.abs(x(a.first)-x(b.first)),kotlin.math.abs(y(a.second)-y(b.second)))}else{cs.moveTo(x(a.first),y(a.second));cs.lineTo(x(b.first),if(mode=="underline")y(a.second)else y(b.second))};cs.stroke()}
+                                                                             ^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:245:15: warning: this declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+ override fun onBackPressed(){confirmDiscard{super.onBackPressed()}}
+              ^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:245:52: warning: 'fun onBackPressed(): Unit' is deprecated. Deprecated in Java.
+ override fun onBackPressed(){confirmDiscard{super.onBackPressed()}}
+                                                   ^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:63:87: warning: 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+  setContentView(root);root.setOnApplyWindowInsetsListener{v,i->v.setPadding(dp(10),i.systemWindowInsetTop+dp(4),dp(10),i.systemWindowInsetBottom+dp(4));i};root.requestApplyInsets()
+                                                                                      ^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:63:123: warning: 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+  setContentView(root);root.setOnApplyWindowInsetsListener{v,i->v.setPadding(dp(10),i.systemWindowInsetTop+dp(4),dp(10),i.systemWindowInsetBottom+dp(4));i};root.requestApplyInsets()
+                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:223:15: warning: this declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+ override fun onBackPressed(){guard{if(editor!=null||editing||selected!=null||workBack!=null){workBack?.invoke()?:dashboard()}else exitDocument()}}
+              ^^^^^^^^^^^^^
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0
+Signer #1 certificate SHA-1 digest: 79d2a14427800c293df89b6d3274ae3d071fb3d4
+Signer #1 certificate MD5 digest: 2538fe58fb29754720357579b7513de0
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 8cee54cc68dce972a924b40ac7495fd946ddfc5a0ced67d0a6f499f889b7979a
+Signer #1 public key SHA-1 digest: 6b07999cda112ee4836c1ddbddd60c2ad114ee65
+Signer #1 public key MD5 digest: 706a2a3b5d5adee49ed1d16973e7463e

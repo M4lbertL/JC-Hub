@@ -1,0 +1,48 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+ <uses-permission android:name="android.permission.INTERNET" tools:node="remove"/>
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove"/>
+ <queries><package android:name="com.jc.hub.preview"/></queries>
+ <application android:label="JC Documents" android:icon="@drawable/tool_icon" android:theme="@style/JcToolTheme" android:enableOnBackInvokedCallback="false" android:allowBackup="false" android:fullBackupContent="false" android:supportsRtl="true">
+ <activity android:name="com.jc.pdf.PdfActivity" android:exported="true" android:permission="com.jc.hub.preview.permission.OPEN_PLUGIN" android:taskAffinity="" android:excludeFromRecents="true"/>
+ <!-- Public entry is limited to explicitly selected content PDFs. The Hub entry above
+      remains signature-protected and is not a general document handler. -->
+ <activity android:name="com.jc.pdf.ExternalPdfActivity" android:label="JC Documents" android:exported="true">
+  <intent-filter>
+   <action android:name="android.intent.action.VIEW"/>
+   <category android:name="android.intent.category.DEFAULT"/>
+   <data android:scheme="content" android:mimeType="application/pdf"/>
+  </intent-filter>
+ </activity>
+ <provider android:name="com.jc.pdf.documents.CaptureProvider" android:authorities="com.jc.tools.pdf.capture" android:exported="false" android:grantUriPermissions="true"/>
+ <activity android:name="com.jc.pdf.PdfWorkspaceActivity" android:exported="false"/>
+ <activity android:name="com.jc.pdf.documents.DocumentActivity" android:exported="false"/>
+ <activity android:name="com.jc.pdf.documents.ExternalDocumentActivity" android:exported="true">
+  <intent-filter>
+   <action android:name="android.intent.action.VIEW"/>
+   <category android:name="android.intent.category.DEFAULT"/>
+   <data android:scheme="content"/>
+   <data android:mimeType="text/*"/>
+   <data android:mimeType="application/json"/>
+   <data android:mimeType="application/xml"/>
+   <data android:mimeType="application/javascript"/>
+   <data android:mimeType="image/jpeg"/>
+   <data android:mimeType="image/png"/>
+   <data android:mimeType="image/webp"/>
+   <data android:mimeType="image/bmp"/>
+   <data android:mimeType="application/zip"/>
+   <data android:mimeType="application/vnd.rar"/>
+   <data android:mimeType="application/x-rar-compressed"/>
+   <data android:mimeType="application/x-7z-compressed"/>
+   <data android:mimeType="application/x-tar"/>
+   <data android:mimeType="application/gzip"/>
+   <data android:mimeType="application/x-bzip2"/>
+   <data android:mimeType="application/x-xz"/>
+   <data android:mimeType="application/zstd"/>
+   <data android:mimeType="application/x-cpio"/>
+   <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+   <data android:mimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"/>
+   <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation"/>
+  </intent-filter>
+ </activity>
+ </application>
+</manifest>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.BudgetUpdateGateTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:18.049Z" hostname="85ccf63eca56" time="0.681">
+  <properties/>
+  <testcase name="oldStandaloneAndOldPluginBudgetRequestUpdateInsteadOfOpening" classname="com.jc.hub.BudgetUpdateGateTest" time="0.514"/>
+  <testcase name="untrustedBudgetIsNeitherOpenedNorUpdatedAsATrustedPlugin" classname="com.jc.hub.BudgetUpdateGateTest" time="0.076"/>
+  <testcase name="currentBudgetOpensWithTheRequestedWidgetOrScannerRoute" classname="com.jc.hub.BudgetUpdateGateTest" time="0.091"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

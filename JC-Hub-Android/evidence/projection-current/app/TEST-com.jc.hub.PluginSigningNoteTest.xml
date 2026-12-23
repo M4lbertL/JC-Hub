@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.PluginSigningNoteTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:50:01.062Z" hostname="4b4daf2c5af7" time="0.07">
+  <properties/>
+  <testcase name="deletedReferenceStaysDeleted" classname="com.jc.hub.PluginSigningNoteTest" time="0.037"/>
+  <testcase name="addsReferenceWithoutChangingExistingNotesAndKeepsEdits" classname="com.jc.hub.PluginSigningNoteTest" time="0.032"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

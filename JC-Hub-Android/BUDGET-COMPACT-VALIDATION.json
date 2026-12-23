@@ -1,0 +1,82 @@
+{
+  "version": "0.7.28",
+  "version_code": 29,
+  "confirmed_baseline": "JCBudget-0.7.27-Source.zip",
+  "baseline_sha256": "e061b41381c5254514bd84ad5d35935b5fcc35897ba61870d1e0098cafe3e354",
+  "scope": "Budget standalone and plugin only",
+  "tests": {
+    "core-data": {
+      "tests": 136,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "budget-feature": {
+      "tests": 98,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "preserved_modules": {
+    "app": {
+      "source_files": 51,
+      "changed_files": []
+    },
+    "passwords-feature": {
+      "source_files": 17,
+      "changed_files": []
+    },
+    "core-data": {
+      "source_files": 38,
+      "changed_files": []
+    },
+    "core-model": {
+      "source_files": 37,
+      "changed_files": []
+    },
+    "core-ui": {
+      "source_files": 25,
+      "changed_files": []
+    },
+    "tools/passwords": {
+      "source_files": 2,
+      "changed_files": []
+    },
+    "signing": {
+      "source_files": 1,
+      "changed_files": []
+    }
+  },
+  "apks": {
+    "Standalone": {
+      "filename": "JCBudget-0.7.28-Standalone.apk",
+      "size_bytes": 90765265,
+      "sha256": "3a90df9fa367235d89cc58e5f950f102cecbd7275d75ad15503f9cad047960fe",
+      "package": "com.jc.tools.budget",
+      "version_code": 29,
+      "original_certificate": true,
+      "zip_crc": "pass",
+      "16k_alignment": "pass",
+      "nested_apks": 0,
+      "launcher": true
+    },
+    "Plugin": {
+      "filename": "JCBudget-0.7.28-Plugin.apk",
+      "size_bytes": 90765249,
+      "sha256": "5a006598d89ff68f401653dff8ee3c055ae955f68a5ccba1f4cf3d84a60165b9",
+      "package": "com.jc.tools.budget",
+      "version_code": 29,
+      "original_certificate": true,
+      "zip_crc": "pass",
+      "16k_alignment": "pass",
+      "nested_apks": 0,
+      "launcher": false
+    }
+  },
+  "rendering": "Robolectric Android API 35 native graphics; 320, 360, 412dp; synthetic data; 1.3 font scale",
+  "physical_phone_tested": false,
+  "live_hub_integration_tested": false,
+  "screenshots_from_handoff": "Six exact names not found in saved-file searches; user descriptions and actual 0.7.27 source used",
+  "test_history": "Initial suite: 136 data passed, 96/97 UI passed. One calendar-route harness startup race fixed by waiting for initial activity load. Intermediate suite: 97/98 passed; expanded Details incorrectly measured against collapsed height assertion. Test now explicitly collapses first. Final results above."
+}

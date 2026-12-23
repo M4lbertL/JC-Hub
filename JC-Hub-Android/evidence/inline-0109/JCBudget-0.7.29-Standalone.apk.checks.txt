@@ -1,0 +1,273 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: c005caad35587708ab9f4ee0f93d0d30f56044e42c5cb30e1baf5d423b76ccd0
+Signer #1 certificate SHA-1 digest: 79d2a14427800c293df89b6d3274ae3d071fb3d4
+Signer #1 certificate MD5 digest: 2538fe58fb29754720357579b7513de0
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 8cee54cc68dce972a924b40ac7495fd946ddfc5a0ced67d0a6f499f889b7979a
+Signer #1 public key SHA-1 digest: 6b07999cda112ee4836c1ddbddd60c2ad114ee65
+Signer #1 public key MD5 digest: 706a2a3b5d5adee49ed1d16973e7463e
+
+package: name='com.jc.tools.budget' versionCode='30' versionName='0.7.29' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'28'
+targetSdkVersion:'36'
+uses-permission: name='com.jc.hub.preview.permission.PANELS'
+uses-permission: name='android.permission.USE_BIOMETRIC'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.USE_FINGERPRINT'
+uses-permission: name='com.jc.tools.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+application-label:'JC Budget'
+application-label-af:'JC Budget'
+application-label-am:'JC Budget'
+application-label-ar:'JC Budget'
+application-label-as:'JC Budget'
+application-label-az:'JC Budget'
+application-label-be:'JC Budget'
+application-label-bg:'JC Budget'
+application-label-bn:'JC Budget'
+application-label-bs:'JC Budget'
+application-label-ca:'JC Budget'
+application-label-cs:'JC Budget'
+application-label-da:'JC Budget'
+application-label-de:'JC Budget'
+application-label-el:'JC Budget'
+application-label-en-AU:'JC Budget'
+application-label-en-CA:'JC Budget'
+application-label-en-GB:'JC Budget'
+application-label-en-IN:'JC Budget'
+application-label-en-XC:'JC Budget'
+application-label-es:'JC Budget'
+application-label-es-US:'JC Budget'
+application-label-et:'JC Budget'
+application-label-eu:'JC Budget'
+application-label-fa:'JC Budget'
+application-label-fi:'JC Budget'
+application-label-fr:'JC Budget'
+application-label-fr-CA:'JC Budget'
+application-label-gl:'JC Budget'
+application-label-gu:'JC Budget'
+application-label-hi:'JC Budget'
+application-label-hr:'JC Budget'
+application-label-hu:'JC Budget'
+application-label-hy:'JC Budget'
+application-label-in:'JC Budget'
+application-label-is:'JC Budget'
+application-label-it:'JC Budget'
+application-label-iw:'JC Budget'
+application-label-ja:'JC Budget'
+application-label-ka:'JC Budget'
+application-label-kk:'JC Budget'
+application-label-km:'JC Budget'
+application-label-kn:'JC Budget'
+application-label-ko:'JC Budget'
+application-label-ky:'JC Budget'
+application-label-lo:'JC Budget'
+application-label-lt:'JC Budget'
+application-label-lv:'JC Budget'
+application-label-mk:'JC Budget'
+application-label-ml:'JC Budget'
+application-label-mn:'JC Budget'
+application-label-mr:'JC Budget'
+application-label-ms:'JC Budget'
+application-label-my:'JC Budget'
+application-label-nb:'JC Budget'
+application-label-ne:'JC Budget'
+application-label-nl:'JC Budget'
+application-label-or:'JC Budget'
+application-label-pa:'JC Budget'
+application-label-pl:'JC Budget'
+application-label-pt:'JC Budget'
+application-label-pt-BR:'JC Budget'
+application-label-pt-PT:'JC Budget'
+application-label-ro:'JC Budget'
+application-label-ru:'JC Budget'
+application-label-si:'JC Budget'
+application-label-sk:'JC Budget'
+application-label-sl:'JC Budget'
+application-label-sq:'JC Budget'
+application-label-sr:'JC Budget'
+application-label-sr-Latn:'JC Budget'
+application-label-sv:'JC Budget'
+application-label-sw:'JC Budget'
+application-label-ta:'JC Budget'
+application-label-te:'JC Budget'
+application-label-th:'JC Budget'
+application-label-tl:'JC Budget'
+application-label-tr:'JC Budget'
+application-label-uk:'JC Budget'
+application-label-ur:'JC Budget'
+application-label-uz:'JC Budget'
+application-label-vi:'JC Budget'
+application-label-zh-CN:'JC Budget'
+application-label-zh-HK:'JC Budget'
+application-label-zh-TW:'JC Budget'
+application-label-zu:'JC Budget'
+application-icon-160:'res/drawable/app_budget.xml'
+application-icon-240:'res/drawable/app_budget.xml'
+application-icon-320:'res/drawable/app_budget.xml'
+application-icon-480:'res/drawable/app_budget.xml'
+application-icon-640:'res/drawable/app_budget.xml'
+application-icon-65535:'res/drawable/app_budget.xml'
+application: label='JC Budget' icon='res/drawable/app_budget.xml'
+application-debuggable
+launchable-activity: name='com.jc.budget.BudgetActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-activities
+other-receivers
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '160' '240' '320' '480' '640' '65535'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+
+
+N: android=http://schemas.android.com/apk/res/android
+  E: manifest (line=2)
+    A: android:versionCode(0x0101021b)=(type 0x10)0x1e
+    A: android:versionName(0x0101021c)="0.7.29" (Raw: "0.7.29")
+    A: android:compileSdkVersion(0x01010572)=(type 0x10)0x24
+    A: android:compileSdkVersionCodename(0x01010573)="16" (Raw: "16")
+    A: package="com.jc.tools.budget" (Raw: "com.jc.tools.budget")
+    A: platformBuildVersionCode=(type 0x10)0x24
+    A: platformBuildVersionName=(type 0x10)0x10
+    E: uses-sdk (line=7)
+      A: android:minSdkVersion(0x0101020c)=(type 0x10)0x1c
+      A: android:targetSdkVersion(0x01010270)=(type 0x10)0x24
+    E: uses-permission (line=11)
+      A: android:name(0x01010003)="com.jc.hub.preview.permission.PANELS" (Raw: "com.jc.hub.preview.permission.PANELS")
+    E: uses-permission (line=12)
+      A: android:name(0x01010003)="android.permission.USE_BIOMETRIC" (Raw: "android.permission.USE_BIOMETRIC")
+    E: uses-permission (line=13)
+      A: android:name(0x01010003)="android.permission.POST_NOTIFICATIONS" (Raw: "android.permission.POST_NOTIFICATIONS")
+    E: uses-permission (line=14)
+      A: android:name(0x01010003)="android.permission.RECEIVE_BOOT_COMPLETED" (Raw: "android.permission.RECEIVE_BOOT_COMPLETED")
+    E: queries (line=16)
+      E: package (line=17)
+        A: android:name(0x01010003)="com.jc.hub.preview" (Raw: "com.jc.hub.preview")
+      E: provider (line=19)
+        A: android:authorities(0x01010018)="com.jc.hub.preview.panels" (Raw: "com.jc.hub.preview.panels")
+    E: uses-permission (line=22)
+      A: android:name(0x01010003)="android.permission.USE_FINGERPRINT" (Raw: "android.permission.USE_FINGERPRINT")
+    E: permission (line=24)
+      A: android:name(0x01010003)="com.jc.tools.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.jc.tools.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+      A: android:protectionLevel(0x01010009)=(type 0x11)0x2
+    E: uses-permission (line=28)
+      A: android:name(0x01010003)="com.jc.tools.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.jc.tools.budget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+    E: uses-permission (line=30)
+      A: android:name(0x01010003)="android.permission.ACCESS_NETWORK_STATE" (Raw: "android.permission.ACCESS_NETWORK_STATE")
+    E: application (line=32)
+      A: android:theme(0x01010000)=@0x0103022e
+      A: android:label(0x01010001)="JC Budget" (Raw: "JC Budget")
+      A: android:icon(0x01010002)=@0x7f070050
+      A: android:debuggable(0x0101000f)=(type 0x12)0xffffffff
+      A: android:allowBackup(0x01010280)=(type 0x12)0x0
+      A: android:extractNativeLibs(0x010104ea)=(type 0x12)0x0
+      A: android:fullBackupContent(0x010104eb)=(type 0x12)0x0
+      A: android:appComponentFactory(0x0101057a)="androidx.core.app.CoreComponentFactory" (Raw: "androidx.core.app.CoreComponentFactory")
+      A: android:dataExtractionRules(0x0101063e)=@0x7f0f0000
+      E: meta-data (line=42)
+        A: android:name(0x01010003)="com.jc.budget.STANDALONE" (Raw: "com.jc.budget.STANDALONE")
+        A: android:value(0x01010024)=(type 0x12)0xffffffff
+      E: provider (line=46)
+        A: android:name(0x01010003)="com.jc.budget.BudgetProvider" (Raw: "com.jc.budget.BudgetProvider")
+        A: android:permission(0x01010006)="com.jc.hub.preview.permission.PANELS" (Raw: "com.jc.hub.preview.permission.PANELS")
+        A: android:exported(0x01010010)=(type 0x12)0xffffffff
+        A: android:authorities(0x01010018)="com.jc.tools.budget.panels" (Raw: "com.jc.tools.budget.panels")
+      E: receiver (line=52)
+        A: android:name(0x01010003)="com.jc.budget.BudgetReminderReceiver" (Raw: "com.jc.budget.BudgetReminderReceiver")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        E: intent-filter (line=55)
+          E: action (line=56)
+            A: android:name(0x01010003)="android.intent.action.BOOT_COMPLETED" (Raw: "android.intent.action.BOOT_COMPLETED")
+      E: activity (line=60)
+        A: android:theme(0x01010000)=@0x0103022e
+        A: android:name(0x01010003)="com.jc.budget.BudgetActivity" (Raw: "com.jc.budget.BudgetActivity")
+        A: android:exported(0x01010010)=(type 0x12)0xffffffff
+        E: intent-filter (line=64)
+          E: action (line=65)
+            A: android:name(0x01010003)="android.intent.action.MAIN" (Raw: "android.intent.action.MAIN")
+          E: category (line=67)
+            A: android:name(0x01010003)="android.intent.category.LAUNCHER" (Raw: "android.intent.category.LAUNCHER")
+      E: service (line=71)
+        A: android:name(0x01010003)="com.google.mlkit.common.internal.MlKitComponentDiscoveryService" (Raw: "com.google.mlkit.common.internal.MlKitComponentDiscoveryService")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        A: android:directBootAware(0x01010505)=(type 0x12)0xffffffff
+        E: meta-data (line=75)
+          A: android:name(0x01010003)="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" (Raw: "com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar")
+          A: android:value(0x01010024)="com.google.firebase.components.ComponentRegistrar" (Raw: "com.google.firebase.components.ComponentRegistrar")
+        E: meta-data (line=78)
+          A: android:name(0x01010003)="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" (Raw: "com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar")
+          A: android:value(0x01010024)="com.google.firebase.components.ComponentRegistrar" (Raw: "com.google.firebase.components.ComponentRegistrar")
+        E: meta-data (line=81)
+          A: android:name(0x01010003)="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" (Raw: "com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar")
+          A: android:value(0x01010024)="com.google.firebase.components.ComponentRegistrar" (Raw: "com.google.firebase.components.ComponentRegistrar")
+      E: provider (line=86)
+        A: android:name(0x01010003)="com.google.mlkit.common.internal.MlKitInitProvider" (Raw: "com.google.mlkit.common.internal.MlKitInitProvider")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        A: android:authorities(0x01010018)="com.jc.tools.budget.mlkitinitprovider" (Raw: "com.jc.tools.budget.mlkitinitprovider")
+        A: android:initOrder(0x0101001a)=(type 0x10)0x63
+      E: activity (line=92)
+        A: android:theme(0x01010000)=@0x01030010
+        A: android:name(0x01010003)="com.google.android.gms.common.api.GoogleApiActivity" (Raw: "com.google.android.gms.common.api.GoogleApiActivity")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+      E: meta-data (line=97)
+        A: android:name(0x01010003)="com.google.android.gms.version" (Raw: "com.google.android.gms.version")
+        A: android:value(0x01010024)=@0x7f090004
+      E: provider (line=101)
+        A: android:name(0x01010003)="androidx.startup.InitializationProvider" (Raw: "androidx.startup.InitializationProvider")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        A: android:authorities(0x01010018)="com.jc.tools.budget.androidx-startup" (Raw: "com.jc.tools.budget.androidx-startup")
+        E: meta-data (line=105)
+          A: android:name(0x01010003)="androidx.emoji2.text.EmojiCompatInitializer" (Raw: "androidx.emoji2.text.EmojiCompatInitializer")
+          A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+        E: meta-data (line=108)
+          A: android:name(0x01010003)="androidx.lifecycle.ProcessLifecycleInitializer" (Raw: "androidx.lifecycle.ProcessLifecycleInitializer")
+          A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+        E: meta-data (line=111)
+          A: android:name(0x01010003)="androidx.profileinstaller.ProfileInstallerInitializer" (Raw: "androidx.profileinstaller.ProfileInstallerInitializer")
+          A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+      E: service (line=116)
+        A: android:name(0x01010003)="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" (Raw: "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+        E: meta-data (line=119)
+          A: android:name(0x01010003)="backend:com.google.android.datatransport.cct.CctBackendFactory" (Raw: "backend:com.google.android.datatransport.cct.CctBackendFactory")
+          A: android:value(0x01010024)="cct" (Raw: "cct")
+      E: service (line=123)
+        A: android:name(0x01010003)="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" (Raw: "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService")
+        A: android:permission(0x01010006)="android.permission.BIND_JOB_SERVICE" (Raw: "android.permission.BIND_JOB_SERVICE")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+      E: receiver (line=129)
+        A: android:name(0x01010003)="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" (Raw: "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver")
+        A: android:exported(0x01010010)=(type 0x12)0x0
+      E: receiver (line=132)
+        A: android:name(0x01010003)="androidx.profileinstaller.ProfileInstallReceiver" (Raw: "androidx.profileinstaller.ProfileInstallReceiver")
+        A: android:permission(0x01010006)="android.permission.DUMP" (Raw: "android.permission.DUMP")
+        A: android:enabled(0x0101000e)=(type 0x12)0xffffffff
+        A: android:exported(0x01010010)=(type 0x12)0xffffffff
+        A: android:directBootAware(0x01010505)=(type 0x12)0x0
+        E: intent-filter (line=138)
+          E: action (line=139)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.INSTALL_PROFILE" (Raw: "androidx.profileinstaller.action.INSTALL_PROFILE")
+        E: intent-filter (line=141)
+          E: action (line=142)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.SKIP_FILE" (Raw: "androidx.profileinstaller.action.SKIP_FILE")
+        E: intent-filter (line=144)
+          E: action (line=145)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.SAVE_PROFILE" (Raw: "androidx.profileinstaller.action.SAVE_PROFILE")
+        E: intent-filter (line=147)
+          E: action (line=148)
+            A: android:name(0x01010003)="androidx.profileinstaller.action.BENCHMARK_OPERATION" (Raw: "androidx.profileinstaller.action.BENCHMARK_OPERATION")

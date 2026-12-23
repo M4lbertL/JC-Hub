@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.WidgetRoutingTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:42.325Z" hostname="85ccf63eca56" time="0.056">
+  <properties/>
+  <testcase name="managementRoutesNeverBecomeInlineWrites" classname="com.jc.hub.WidgetRoutingTest" time="0.017"/>
+  <testcase name="savedWidgetsKeepChosenAccountAndSizes" classname="com.jc.hub.WidgetRoutingTest" time="0.022"/>
+  <testcase name="selectedAccountSurvivesEncoding" classname="com.jc.hub.WidgetRoutingTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

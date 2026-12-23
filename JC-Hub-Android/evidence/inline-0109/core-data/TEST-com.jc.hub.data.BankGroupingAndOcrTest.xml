@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.BankGroupingAndOcrTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-16T05:50:07.053Z" hostname="85ccf63eca56" time="6.195">
+  <properties/>
+  <testcase name="croppedHeaderLostMinusAndArrowArtifactsStillRecognizeRepayments" classname="com.jc.hub.data.BankGroupingAndOcrTest" time="6.098"/>
+  <testcase name="groupingNormalizesBankNamesButKeepsLedgersCurrenciesAndProfilesSeparate" classname="com.jc.hub.data.BankGroupingAndOcrTest" time="0.034"/>
+  <testcase name="cashScreenDoesNotTreatPaymentAcknowledgementAsIncomeWithoutItsOwnRules" classname="com.jc.hub.data.BankGroupingAndOcrTest" time="0.028"/>
+  <testcase name="tdDepositAutomaticallyClassifiesIncomeExpenseAndBothTransferDirections" classname="com.jc.hub.data.BankGroupingAndOcrTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

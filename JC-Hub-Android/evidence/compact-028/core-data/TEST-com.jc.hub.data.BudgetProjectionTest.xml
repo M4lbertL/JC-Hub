@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.BudgetProjectionTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:38:20.165Z" hostname="bdfb59371a37" time="1.437">
+  <properties/>
+  <testcase name="historicalPaidFlagsReduceForecastWithoutInventingExpense" classname="com.jc.hub.data.BudgetProjectionTest" time="0.037"/>
+  <testcase name="annualAndRegularChargesAreSeparateAndInactiveAndTrialRemindersAreNotExpenses" classname="com.jc.hub.data.BudgetProjectionTest" time="0.027"/>
+  <testcase name="calendarUsesPostedMatchesWithoutCallingPendingPurchasesPaid" classname="com.jc.hub.data.BudgetProjectionTest" time="0.027"/>
+  <testcase name="weeklyAndDailyUseDatedIncomeOnlyAndDoNotGuessMonthlyPayday" classname="com.jc.hub.data.BudgetProjectionTest" time="0.022"/>
+  <testcase name="futureLinkedPaymentMovesItsPortionToKnownTransactionDateAcrossMonths" classname="com.jc.hub.data.BudgetProjectionTest" time="0.05"/>
+  <testcase name="sameAmountUnrelatedPurchaseDoesNotSilentlyCoverSubscription" classname="com.jc.hub.data.BudgetProjectionTest" time="0.044"/>
+  <testcase name="explicitPartialSubscriptionMatchReplacesForecastWithRecordedExpense" classname="com.jc.hub.data.BudgetProjectionTest" time="0.028"/>
+  <testcase name="trackerOnlyActualPaymentAndRemainingDebtAreNotLostOrDoubleCounted" classname="com.jc.hub.data.BudgetProjectionTest" time="0.022"/>
+  <testcase name="actualCountsManualScreenshotCsvAndRefundButNotPendingOrFuture" classname="com.jc.hub.data.BudgetProjectionTest" time="0.026"/>
+  <testcase name="historicalRangeHasNoNewForecastAndMissingIncomeIsNeverInvented" classname="com.jc.hub.data.BudgetProjectionTest" time="0.027"/>
+  <testcase name="deletedOrWrongCurrencyMatchDoesNotHideAnExistingCharge" classname="com.jc.hub.data.BudgetProjectionTest" time="0.033"/>
+  <testcase name="matchingPendingSubscriptionAvoidsDoubleForecastAndAnnualFeeIsStillIncluded" classname="com.jc.hub.data.BudgetProjectionTest" time="0.024"/>
+  <testcase name="currencyFiltersDoNotMixAccountsOrConvertMoney" classname="com.jc.hub.data.BudgetProjectionTest" time="0.024"/>
+  <testcase name="calendarAndProjectedTotalAgreeOnPartialMatchedSubscriptionRemainder" classname="com.jc.hub.data.BudgetProjectionTest" time="0.022"/>
+  <testcase name="futureJanuaryHasLoanSubscriptionsAnnualFeePurchasesAndExpectedIncome" classname="com.jc.hub.data.BudgetProjectionTest" time="0.033"/>
+  <testcase name="potentialOverlapIsOnlySuggestedAndExplicitMatchNeverCreatesAnotherLedgerEntry" classname="com.jc.hub.data.BudgetProjectionTest" time="0.021"/>
+  <testcase name="linkedPostedExpenseAndLoanRemainderAreCountedOnce" classname="com.jc.hub.data.BudgetProjectionTest" time="0.024"/>
+  <testcase name="plannedRefundReducesExpensesInterestIsIncomeAndTransfersAreExcluded" classname="com.jc.hub.data.BudgetProjectionTest" time="0.033"/>
+  <testcase name="fullJsonAndEncryptedBackupsKeepNewMatchesWhileOldJsonDefaultsBlank" classname="com.jc.hub.data.BudgetProjectionTest" time="0.726"/>
+  <testcase name="combinedRegularAndAnnualBankChargeCanReplaceBothForecastComponents" classname="com.jc.hub.data.BudgetProjectionTest" time="0.029"/>
+  <testcase name="incomeTargetsAreTotalNotAdditionalSalaryAndOnlyUsedForWholeMonths" classname="com.jc.hub.data.BudgetProjectionTest" time="0.033"/>
+  <testcase name="futureTrackerPaymentIsForecastOnItsDateAndReplacesSchedulePortion" classname="com.jc.hub.data.BudgetProjectionTest" time="0.029"/>
+  <testcase name="partialCombinedChargeAllocatesRegularFirstAndLeavesExactAnnualRemainder" classname="com.jc.hub.data.BudgetProjectionTest" time="0.03"/>
+  <testcase name="linkedFuturePendingExpenseReplacesSamePartOfScheduleWithoutMarkingPaid" classname="com.jc.hub.data.BudgetProjectionTest" time="0.023"/>
+  <testcase name="postedScreenshotReplacementAndUndoPreservePendingSubscriptionMatch" classname="com.jc.hub.data.BudgetProjectionTest" time="0.037"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

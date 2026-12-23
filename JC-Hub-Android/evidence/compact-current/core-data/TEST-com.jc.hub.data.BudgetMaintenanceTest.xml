@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.data.BudgetMaintenanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-14T07:03:30.759Z" hostname="092dbeef18fb" time="0.178">
+  <properties/>
+  <testcase name="legacyJsonWithoutStatementsLoads" classname="com.jc.hub.data.BudgetMaintenanceTest" time="0.026"/>
+  <testcase name="debitUpdateDoesNotCreateSpendingOrIncome" classname="com.jc.hub.data.BudgetMaintenanceTest" time="0.025"/>
+  <testcase name="duplicatePaymentAndPurchaseAreRejected" classname="com.jc.hub.data.BudgetMaintenanceTest" time="0.043"/>
+  <testcase name="scopedResetRemovesLinkedPaymentsOnce" classname="com.jc.hub.data.BudgetMaintenanceTest" time="0.031"/>
+  <testcase name="statementHistoryAndPaymentTrackingAreSeparateFromLedger" classname="com.jc.hub.data.BudgetMaintenanceTest" time="0.025"/>
+  <testcase name="appearanceAndAccountIconsRoundTripWithoutLedgerChanges" classname="com.jc.hub.data.BudgetMaintenanceTest" time="0.026"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

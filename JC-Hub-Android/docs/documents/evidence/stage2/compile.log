@@ -1,0 +1,30 @@
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:70:76: warning: 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+  root.setOnApplyWindowInsetsListener{v,insets->v.setPadding(dp(10),insets.systemWindowInsetTop+dp(8),dp(10),insets.systemWindowInsetBottom+dp(8));insets};root.requestApplyInsets()
+                                                                           ^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:70:117: warning: 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+  root.setOnApplyWindowInsetsListener{v,insets->v.setPadding(dp(10),insets.systemWindowInsetTop+dp(8),dp(10),insets.systemWindowInsetBottom+dp(8));insets};root.requestApplyInsets()
+                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:155:70: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "text"->{cs.beginText();cs.setFont(PDType1Font.HELVETICA,12f);cs.setNonStrokingColor(15,30,50);cs.newLineAtOffset(x(path.first().first),y(path.first().second));cs.showText(pendingText);cs.endText()}
+                                                                     ^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:156:219: warning: 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "highlight"->{val first=path.first();val last=path.last();val state=com.tom_roush.pdfbox.pdmodel.graphics.state.PDExtendedGraphicsState();state.nonStrokingAlphaConstant=0.3f;cs.setGraphicsStateParameters(state);cs.setNonStrokingColor(255,230,0);cs.addRect(minOf(x(first.first),x(last.first)),minOf(y(first.second),y(last.second)),kotlin.math.abs(x(first.first)-x(last.first)),kotlin.math.abs(y(first.second)-y(last.second)));cs.fill()}
+                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:157:16: warning: 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+    "ink"->{cs.setStrokingColor(15,41,100);cs.setLineWidth(2f);cs.moveTo(x(path.first().first),y(path.first().second));path.drop(1).forEach{cs.lineTo(x(it.first),y(it.second))};cs.stroke()}
+               ^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:220:15: warning: this declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+ override fun onBackPressed(){confirmDiscard{super.onBackPressed()}}
+              ^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:220:52: warning: 'fun onBackPressed(): Unit' is deprecated. Deprecated in Java.
+ override fun onBackPressed(){confirmDiscard{super.onBackPressed()}}
+                                                   ^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:62:87: warning: 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+  setContentView(root);root.setOnApplyWindowInsetsListener{v,i->v.setPadding(dp(10),i.systemWindowInsetTop+dp(4),dp(10),i.systemWindowInsetBottom+dp(4));i};root.requestApplyInsets()
+                                                                                      ^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:62:123: warning: 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+  setContentView(root);root.setOnApplyWindowInsetsListener{v,i->v.setPadding(dp(10),i.systemWindowInsetTop+dp(4),dp(10),i.systemWindowInsetBottom+dp(4));i};root.requestApplyInsets()
+                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^
+doc-work/JC-Hub-0.10.10-PDF-Auth-0.1.1/tools/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:202:15: warning: this declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+ override fun onBackPressed(){guard{if(editor!=null||editing||selected!=null||workBack!=null){workBack?.invoke()?:dashboard()}else exitDocument()}}
+              ^^^^^^^^^^^^^

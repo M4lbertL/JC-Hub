@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.ManagersUiTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:45:53.796Z" hostname="bdfb59371a37" time="3.346">
+  <properties/>
+  <testcase name="affirmAccountHoldsMultiplePlansAndLeavesCashAndLedgerUntouched" classname="com.jc.budget.ManagersUiTest" time="1.193"/>
+  <testcase name="accountsTabSeparatesBanksFinanceAndSubscriptionsAndReturnsToOrigin" classname="com.jc.budget.ManagersUiTest" time="0.603"/>
+  <testcase name="subscriptionCombinesMonthlyAndAnnualFeeThenPauseRemovesForecastWithoutExpenses" classname="com.jc.budget.ManagersUiTest" time="0.873"/>
+  <testcase name="regularAndAnnualRemindersHaveSeparateIdsAndRespectPause" classname="com.jc.budget.ManagersUiTest" time="0.067"/>
+  <testcase name="overviewSwitchesIncomeAndExpensesTogetherAcrossDailyWeeklyAndMonthly" classname="com.jc.budget.ManagersUiTest" time="0.537"/>
+  <testcase name="reminderSchedulingSkipsEveryAlreadyAlertedChargeWithoutRepeatingOldDate" classname="com.jc.budget.ManagersUiTest" time="0.073"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

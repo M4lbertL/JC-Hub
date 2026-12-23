@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.ScannerUpdateTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-14T01:51:49.620Z" hostname="de687bb7d2fd" time="0.465">
+  <properties/>
+  <testcase name="repeatedPendingIsSkippedAndSettledRowIsOfferedForReplacement" classname="com.jc.budget.ScannerUpdateTest" time="0.105"/>
+  <testcase name="scannerShowsQualifiedAccountAndItsActualParser" classname="com.jc.budget.ScannerUpdateTest" time="0.169"/>
+  <testcase name="screenshotDateCanBeEnteredOrExplicitlySetToToday" classname="com.jc.budget.ScannerUpdateTest" time="0.077"/>
+  <testcase name="importedFeesAppearInCategoriesAndReduceAvailableCredit" classname="com.jc.budget.ScannerUpdateTest" time="0.067"/>
+  <testcase name="editingTransferNotePreservesCaptureAndBankMetadata" classname="com.jc.budget.ScannerUpdateTest" time="0.047"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[System.logW: A resource failed to call close. 
+]]></system-err>
+</testsuite>

@@ -1,0 +1,148 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-6.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-5.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-4.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-3.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-2.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-1.xml
+Warning: Failed to download any source lists!
+Warning: IO exception while downloading manifest:
+java.net.UnknownHostException: dl.google.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(BaseSSLSocketImpl.java:181)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:183)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(HttpsURLConnectionImpl.java:141)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openUrl(DownloadCache.java:254)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.downloadAndCache(DownloadCache.java:631)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openCachedUrl(DownloadCache.java:554)
+	at com.android.sdklib.repository.legacy.LegacyDownloader.downloadAndStream(LegacyDownloader.java:82)
+	at com.android.repository.impl.downloader.LocalFileAwareDownloader.downloadAndStream(LocalFileAwareDownloader.java:51)
+	at com.android.repository.impl.manager.RemoteRepoLoaderImpl.lambda$fetchPackages$0(RemoteRepoLoaderImpl.java:149)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Warning: IO exception while downloading manifest:
+java.net.UnknownHostException: dl.google.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(BaseSSLSocketImpl.java:181)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:183)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(HttpsURLConnectionImpl.java:141)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openUrl(DownloadCache.java:254)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.downloadAndCache(DownloadCache.java:631)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openCachedUrl(DownloadCache.java:554)
+	at com.android.sdklib.repository.legacy.LegacyDownloader.downloadAndStream(LegacyDownloader.java:82)
+	at com.android.repository.impl.downloader.LocalFileAwareDownloader.downloadAndStream(LocalFileAwareDownloader.java:51)
+	at com.android.repository.impl.manager.RemoteRepoLoaderImpl.lambda$fetchPackages$0(RemoteRepoLoaderImpl.java:149)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Warning: Still waiting for package manifests to be fetched remotely.
+> Task :pdf:preBuild UP-TO-DATE
+> Task :pdf:preDebugBuild UP-TO-DATE
+> Task :pdf:mergeDebugJniLibFolders
+> Task :pdf:mergeDebugNativeLibs
+> Task :pdf:mergeDebugArtProfile
+> Task :pdf:desugarDebugFileDependencies
+> Task :pdf:buildKotlinToolingMetadata
+> Task :pdf:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :pdf:checkDebugAarMetadata
+> Task :pdf:processDebugNavigationResources
+
+> Task :pdf:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libmlkit_google_ocr_pipeline.so. Run with --info option to learn more.
+
+> Task :pdf:compileDebugNavigationResources
+> Task :pdf:generateDebugResValues
+> Task :pdf:extractDebugNativeSymbolTables
+> Task :pdf:mapDebugSourceSetPaths
+> Task :pdf:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :pdf:generateDebugResources
+> Task :pdf:packageDebugResources
+> Task :pdf:mergeDebugResources
+> Task :pdf:createDebugCompatibleScreenManifests
+> Task :pdf:extractDeepLinksDebug
+> Task :pdf:parseDebugLocalResources
+> Task :pdf:processDebugMainManifest
+> Task :pdf:processDebugManifest
+> Task :pdf:javaPreCompileDebug
+> Task :pdf:mergeDebugStartupProfile
+> Task :pdf:checkDebugDuplicateClasses
+> Task :pdf:mergeDebugShaders
+> Task :pdf:processDebugManifestForPackage
+> Task :pdf:mergeExtDexDebug
+> Task :pdf:compileDebugShaders NO-SOURCE
+> Task :pdf:generateDebugAssets UP-TO-DATE
+> Task :pdf:mergeDebugAssets
+> Task :pdf:compressDebugAssets
+> Task :pdf:extractDebugVersionControlInfo
+> Task :pdf:extractProguardFiles
+> Task :pdf:collectDebugDependencies
+> Task :pdf:sdkDebugDependencyData
+> Task :pdf:validateSigningDebug
+> Task :pdf:writeDebugAppMetadata
+> Task :pdf:writeDebugSigningConfigVersions
+> Task :pdf:processDebugResources
+> Task :pdf:compileDebugKotlin
+> Task :pdf:optimizeDebugResources
+
+> Task :pdf:compileDebugKotlin
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:91:76 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:91:117 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:180:75 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:181:219 'fun setNonStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:182:16 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:183:78 'fun setStrokingColor(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:246:15 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/PdfActivity.kt:246:52 'fun onBackPressed(): Unit' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:71:87 'val systemWindowInsetTop: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:71:123 'val systemWindowInsetBottom: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/documents/DocumentActivity.kt:238:15 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/documents/OcrWorkspace.kt:18:24 'constructor(p0: Context!): ProgressDialog' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/6b29d1863551/tooling/isolated/pdf/src/main/java/com/jc/pdf/documents/OcrWorkspace.kt:18:48 'fun setMessage(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+
+> Task :pdf:compileDebugJavaWithJavac NO-SOURCE
+> Task :pdf:dexBuilderDebug
+> Task :pdf:mergeDebugGlobalSynthetics
+> Task :pdf:generateDebugLintVitalReportModel
+> Task :pdf:mergeDexDebug
+> Task :pdf:lintVitalAnalyzeDebug
+> Task :pdf:processDebugJavaRes
+> Task :pdf:compileDebugArtProfile
+> Task :pdf:mergeDebugJavaResource
+> Task :pdf:lintVitalReportDebug
+> Task :pdf:lintVitalDebug
+> Task :pdf:packageDebug
+> Task :pdf:createDebugApkListingFileRedirect
+> Task :pdf:assembleDebug
+
+BUILD SUCCESSFUL in 4m 59s
+50 actionable tasks: 50 executed

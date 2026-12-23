@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.hub.PluginInstallStateTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-16T06:03:37.945Z" hostname="85ccf63eca56" time="0.3">
+  <properties/>
+  <testcase name="newerInstalledPluginDoesNotDowngradeOrReconvert" classname="com.jc.hub.PluginInstallStateTest" time="0.051"/>
+  <testcase name="allCurrentPluginsRemainPluginsAcrossHubUpdates" classname="com.jc.hub.PluginInstallStateTest" time="0.072"/>
+  <testcase name="actualStandaloneStillOffersConversionRegardlessOfVersion" classname="com.jc.hub.PluginInstallStateTest" time="0.038"/>
+  <testcase name="outdatedPluginNeedsUpdateWithoutConversionLabel" classname="com.jc.hub.PluginInstallStateTest" time="0.039"/>
+  <testcase name="currentSignedStandaloneBudgetOpensWithoutConversion" classname="com.jc.hub.PluginInstallStateTest" time="0.065"/>
+  <testcase name="everyBundledPluginFitsTheActualInstallerSizeLimit" classname="com.jc.hub.PluginInstallStateTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_newerInstalledPluginDoesNotDowngradeOrReconvert15857910468677577016/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.notes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.tasks.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.autoscroll.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.passwords.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.pocketpipes.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.rooftoprush.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.shadowvault.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.flipdistrict.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.swipegarage.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_allCurrentPluginsRemainPluginsAcrossHubUpdates17062384780805366176/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.games.echosteps.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_actualStandaloneStillOffersConversionRegardlessOfVersion4361796706141914670/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_outdatedPluginNeedsUpdateWithoutConversionLabel18422557418424062695/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+Failed to open APK '/workspace/scratch/6b29d1863551/project/.local/ui-test-tmp/robolectric-PluginInstallStateTest_currentSignedStandaloneBudgetOpensWithoutConversion9427566915515353341/com.jc.hub.preview-dataDir/files/managed-apks/com.jc.tools.budget.apk' Error -2147483643
+]]></system-err>
+</testsuite>

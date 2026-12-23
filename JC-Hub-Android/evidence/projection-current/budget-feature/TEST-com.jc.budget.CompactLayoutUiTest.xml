@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jc.budget.CompactLayoutUiTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T08:48:40.438Z" hostname="4b4daf2c5af7" time="11.72">
+  <properties/>
+  <testcase name="compactPeriodControlStillAcceptsNextMonthAndCustomDates" classname="com.jc.budget.CompactLayoutUiTest" time="10.729"/>
+  <testcase name="financingFiltersAreOptionalAndRowsRemainEasyToOpen" classname="com.jc.budget.CompactLayoutUiTest" time="0.597"/>
+  <testcase name="overviewHasOnePeriodSelectorAndDisclosesCategoriesWithoutChangingAmounts" classname="com.jc.budget.CompactLayoutUiTest" time="0.394"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

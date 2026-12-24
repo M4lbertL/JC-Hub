@@ -17,5 +17,12 @@ Study progress belongs to the current browser's origin. Export a progress backup
 ## Tests
 Run `node tests/core.test.cjs` and `node tests/azure.test.mjs`. The Azure test uses mocked provider responses.
 
+For real browser checks, install `npm install --no-save playwright@1.66.1 @axe-core/playwright@4.14.1`, then run `node tests/browser.test.cjs`. The test uses installed Chrome with a temporary profile and local server. Set `BROWSER_CHANNEL=msedge` to use installed Edge. Set `TEST_OUTPUT_DIR` to save screenshots. No personal browser data or hosted site is used. See TEST-REPORT.md for results.
+
+## Appearance
+Settings > Appearance offers Dark (default), Light, and System. System follows device appearance changes. The preference loads before the stylesheet to avoid a light flash and works offline. It is stored under `jc-languages-theme-v1`, separately from `jc-languages-journey-v1`; theme changes, progress imports, and progress resets do not mix these values. A blocked browser storage warning explains when a theme choice cannot survive closing the page.
+
+Completed lessons and scores, review schedules, handwriting repetitions, speaking attempts, XP, active days, romanization preference, and the last lesson ID retain their existing save format. Reload and new-tab restoration are covered by browser tests using synthetic legacy saves. Unfinished quiz answers and unrecorded drawing strokes remain temporary session state. Progress stays specific to the browser origin; the local preview does not read or change GitHub Pages saves.
+
 ## Scope
 Preliminary mobile layout; Korean foundation and tiered speaking practice, not a complete advanced-language course.

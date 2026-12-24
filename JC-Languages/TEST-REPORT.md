@@ -1,5 +1,11 @@
 # Dark appearance and reload persistence test report
 
+## v0.2.2: cached-app upgrades and Korean voice setup
+
+Passed the existing core, mocked Azure, and browser suites again, including 38 WCAG A/AA screen audits with the new voice setup in both themes. Added `tests/upgrade.test.cjs`: loads the actual original v0.2.0 app, then simulates stale unversioned HTTP/edge responses after deployment. Verified two recovery paths (service-worker update and versioned recovery link), the v0.2.2 theme dropdown, offline reload, exact learning-save bytes, and unrelated localStorage/cache preservation. Voice tests cover absent voices, a mocked Korean voice becoming ready through `voiceschanged`, manual recheck, and the missing-audio shortcut to installation help. The Windows settings link and instructions are checked; no OS installer, microphone, or generated audio was run.
+
+Changes: versioned HTML asset references; cache-bypassing service-worker installation and online fetches; scoped offline lookup; update lifecycle handling; visible v0.2.2 label; `voice-setup.js`; missing-audio help routing; setup button styling; README recovery and voice instructions. Local storage keys and save schema remain unchanged. The tests model stale caches; they do not inspect the user's Opera profile or establish which cache layer served their screenshot.
+
 Tested December 23, 2026 against a separate sparse clone of M4lbertL/JC-Hub, base `49ca409f4a38ff271ece841c81f8157deaf2ec94`, on local branch `codex/languages-dark-theme`. Validation and local preview preceded the owner's explicit approval to commit, push, and deploy this release.
 
 ## Changed files (relative to JC-Languages)

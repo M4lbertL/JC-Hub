@@ -35,3 +35,10 @@ input[type="checkbox"],input[type="range"] {accent-color:var(--green)}
 :root[data-theme="light"] #toast {color:#fff}
 button.speech-mic:hover:not(:disabled) {color:var(--on-green)}
 @media(forced-colors:active) {button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {outline-color:Highlight}}
+
+.button-link{display:inline-block;border:1px solid var(--line);border-radius:9px;padding:10px 15px;font-weight:600;background:var(--panel);color:var(--ink)}
+.button-link.primary{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.button-link:hover{background:var(--hover)}.button-link.primary:hover{background:var(--green-hover)}
+.voice-steps{padding-left:24px;line-height:1.7}.voice-steps li{margin:8px 0}
+.settings-block .voice-help{margin-top:14px}.help-link{color:var(--green);text-decoration:underline}
+#voice-setup{scroll-margin-top:85px}

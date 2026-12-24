@@ -1,9 +1,13 @@
 # JC Languages — Journey Studio v0.2.0
 
+**[Open JC Languages →](https://m4lbertl.github.io/JC-Hub/JC-Languages/)**
+
 A desktop-first, static language-learning application. Korean is active; Japanese and Mandarin remain locked. The Korean foundation contains 32 core lessons and 15 speaking lessons (60 scripted prompts), quizzes, handwriting, flashcards, spaced review, dictionary, and locally saved progress.
 
 ## Start
-Run `python -m http.server 8000` from the repository root and open http://localhost:8000. GitHub Pages requires no build step. In Settings > Pages, choose Deploy from a branch, main, / (root), then save. The site is public; do not commit API keys, personal study backups, or private recordings.
+Open the [live web app](https://m4lbertl.github.io/JC-Hub/JC-Languages/) in your browser. No installation is required.
+
+For local development, run `python -m http.server 8000` from the `JC-Languages` folder and open http://localhost:8000. GitHub Pages requires no build step. In Settings > Pages, choose Deploy from a branch, main, / (root), then save. The site is public; do not commit API keys, personal study backups, or private recordings.
 
 ## Release policy
 The main branch is the published release. Prepare and test draft changes outside that branch; commit or push a new release only when the owner explicitly requests the commit. Preview updates privately for approval. Never include personal progress in the repository. Use the same repository for future approved releases.

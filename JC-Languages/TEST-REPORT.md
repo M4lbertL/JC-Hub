@@ -1,5 +1,13 @@
 # Dark appearance and reload persistence test report
 
+## v0.2.3: Settings navigation from a cached page
+
+Reproduced the reported failure with the actual original HTML and current app.js: clicking Settings changes the hash and breadcrumb but leaves Home visible because `window.JCVoices.markup` is missing. The old HTML never requested the new helper scripts. Added `tests/navigation.test.cjs`, which failed with that exact exception before the fix and passes afterward.
+
+The published app.js now includes theme, voice setup, core app code, and update handling, with idempotent helper initialization. It works when an older HTML shell requests app.js alone. Source is maintained in app-core.js and the helper files; scripts/build-app.cjs creates the static entry point and supports --check. The UI version label is synchronized from app code, and published assets/cache/recovery links advance to v0.2.3. No save schema, storage key, or progress-writing logic changed.
+
+Passed: sidebar and avatar Settings clicks with original HTML, repeated switching, direct #settings entry, reload, browser back/forward, theme persistence, exact saved-progress preservation, both upgrade recovery paths, offline reload, existing core and Azure suites, all 38 browser accessibility audits, generated-bundle consistency, JavaScript syntax, and git diff --check. Tests use temporary browser profiles and synthetic saves.
+
 ## v0.2.2: cached-app upgrades and Korean voice setup
 
 Passed the existing core, mocked Azure, and browser suites again, including 38 WCAG A/AA screen audits with the new voice setup in both themes. Added `tests/upgrade.test.cjs`: loads the actual original v0.2.0 app, then simulates stale unversioned HTTP/edge responses after deployment. Verified two recovery paths (service-worker update and versioned recovery link), the v0.2.2 theme dropdown, offline reload, exact learning-save bytes, and unrelated localStorage/cache preservation. Voice tests cover absent voices, a mocked Korean voice becoming ready through `voiceschanged`, manual recheck, and the missing-audio shortcut to installation help. The Windows settings link and instructions are checked; no OS installer, microphone, or generated audio was run.

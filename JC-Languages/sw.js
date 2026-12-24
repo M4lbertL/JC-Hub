@@ -1,5 +1,5 @@
-const VERSION='0.2.2',CACHE='jc-languages-'+VERSION;
-const APP=['./','./index.html',...['styles.css','course.js','app.js','theme.js','voice-setup.js','updates.js','speech-course.js','speaking.js'].map(file=>'./'+file+'?v='+VERSION),'./manifest.webmanifest','./icon.png','./icon512.png'];
+const VERSION='0.2.3',CACHE='jc-languages-'+VERSION;
+const APP=['./','./index.html',...['styles.css','course.js','app.js','theme.js','speech-course.js','speaking.js'].map(file=>'./'+file+'?v='+VERSION),'./manifest.webmanifest','./icon.png','./icon512.png'];
 // Bypass the HTTP cache as well as the previous service-worker cache on install.
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(APP.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('jc-languages-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

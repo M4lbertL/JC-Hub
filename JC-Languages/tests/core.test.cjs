@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..');let values=new Map();const nodes=new Map
 function node(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',textContent:'',focus(){},style:{},classList:{add(){},remove(){},toggle(){}},value:'',click(){}});return nodes.get(id)}
 const sandbox={console,document:{querySelector:node,addEventListener(){},createElement:()=>node('temp')},window:{scrollTo(){},addEventListener(){}},navigator:{},location:{hash:'',protocol:'file:'},localStorage:{getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,v)},setTimeout:()=>0,clearTimeout(){},setInterval:()=>0,clearInterval(){},confirm:()=>true,Blob,URL};
 vm.createContext(sandbox);
-vm.runInContext(['course.js','speech-course.js','speaking.js','app.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n'),sandbox);
+vm.runInContext(['course.js','speech-course.js','speaking.js','app-core.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n'),sandbox);
 const get=code=>vm.runInContext(code,sandbox);
 assert.equal(get('LESSONS.length'),32);assert.equal(get('COURSE.length'),5);assert.ok(get('WORDS.length')>=100);
 assert.equal((node('#main').innerHTML.match(/class="lang" disabled/g)||[]).length,2);

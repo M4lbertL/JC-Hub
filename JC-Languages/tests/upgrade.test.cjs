@@ -56,13 +56,13 @@ const server=http.createServer((req,res)=>{
     await page.reload();
    } else {
     // A unique document URL bypasses the old shell without clearing site data.
-    await page.goto(url+'?v=0.2.2#settings');
+    await page.goto(url+'?v=0.2.3#settings');
    }
    await page.locator('#theme-choice').waitFor();
    assert.equal(await page.inputValue('#theme-choice'),'dark');
    assert.deepEqual(await page.evaluate(()=>state),save);
    assert.equal(await page.evaluate(key=>localStorage.getItem(key),KEY),JSON.stringify(save),'saved progress bytes unchanged');
-   await page.locator('.version').getByText('Journey Studio · v0.2.2').waitFor();
+   await page.locator('.version').getByText('Journey Studio · v0.2.3').waitFor();
    assert.equal(await page.locator('a[href="ms-settings:speech"]').count(),1);
    assert.ok((await page.locator('#voice-status').textContent()).includes('not available'));
    await page.click('[data-speak="안녕하세요"]');
@@ -80,7 +80,7 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.evaluate(async()=>await (await (await caches.open('unrelated-app-cache')).match('unrelated-asset')).text()),'keep me');
    assert.deepEqual(errors,[]);
    await context.close();
-   console.log('PASS: original v0.2.0 stale HTTP/worker cache reproduced; '+recovery+' restores v0.2.2 theme and voice setup; progress bytes and unrelated data retained; offline reload; absent/ready/changed voice detection and setup shortcut.');
+   console.log('PASS: original v0.2.0 stale HTTP/worker cache reproduced; '+recovery+' restores v0.2.3 theme and voice setup; progress bytes and unrelated data retained; offline reload; absent/ready/changed voice detection and setup shortcut.');
   }
  } finally {await browser.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1});

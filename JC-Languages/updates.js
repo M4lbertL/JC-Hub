@@ -1,6 +1,8 @@
 'use strict';
 // Only app files live in Cache Storage. Progress remains in localStorage.
-if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+(() => {
+if (window.JCUpdatesStarted || !('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  window.JCUpdatesStarted = true;
   const alreadyControlled = !!navigator.serviceWorker.controller;
   let reloadStarted = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
@@ -11,4 +13,4 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     }
   });
   navigator.serviceWorker.register('./sw.js', {updateViaCache:'none'}).catch(() => {});
-}
+})();

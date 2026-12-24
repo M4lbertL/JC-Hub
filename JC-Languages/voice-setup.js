@@ -2,6 +2,7 @@
 // Voice packages belong to the operating system. Never claim an installation
 // succeeded until the browser actually exposes a Korean voice.
 (() => {
+  if (window.JCVoices) return;
   const support = 'https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices';
   function refresh() {
     const status = document.querySelector('#voice-status');

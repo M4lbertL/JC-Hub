@@ -1,4 +1,4 @@
-# JC Languages — Journey Studio v0.2.2
+# JC Languages — Journey Studio v0.2.3
 
 **[Open JC Languages →](https://m4lbertl.github.io/JC-Hub/JC-Languages/)**
 
@@ -23,16 +23,20 @@ Study progress belongs to the current browser's origin. Export a progress backup
 ## Tests
 Run `node tests/core.test.cjs` and `node tests/azure.test.mjs`. The Azure test uses mocked provider responses.
 
+The published `app.js` includes its theme, voice setup, and update helpers so it also works with older cached HTML. Edit `app-core.js`, `theme.js`, `voice-setup.js`, or `updates.js`, then run `node scripts/build-app.cjs`. Run `node scripts/build-app.cjs --check` to verify that the published entry point matches its sources. The early theme script in HTML is optional for functionality and avoids a light flash.
+
 For real browser checks, install `npm install --no-save playwright@1.66.1 @axe-core/playwright@4.14.1`, then run `node tests/browser.test.cjs`. The test uses installed Chrome with a temporary profile and local server. Set `BROWSER_CHANNEL=msedge` to use installed Edge. Set `TEST_OUTPUT_DIR` to save screenshots. No personal browser data or hosted site is used. See TEST-REPORT.md for results.
 
 Run `node tests/upgrade.test.cjs` from a Git checkout containing the original release `49ca409`. It uses the original app and a simulated stale HTTP/edge cache to verify both service-worker upgrades and recovery-link upgrades, exact save preservation, offline use, and voice setup status with mocked voices. It never opens Windows Settings or downloads system voices.
+
+Run `node tests/navigation.test.cjs` from the same checkout to test the actual original cached HTML with current scripts: sidebar/avatar Settings clicks, repeated navigation, direct hash entry, back/forward, reload, and unchanged saved progress.
 
 ## Appearance
 Settings > Appearance offers Dark (default), Light, and System. System follows device appearance changes. The preference loads before the stylesheet to avoid a light flash and works offline. It is stored under `jc-languages-theme-v1`, separately from `jc-languages-journey-v1`; theme changes, progress imports, and progress resets do not mix these values. A blocked browser storage warning explains when a theme choice cannot survive closing the page.
 
 Completed lessons and scores, review schedules, handwriting repetitions, speaking attempts, XP, active days, romanization preference, and the last lesson ID retain their existing save format. Reload and new-tab restoration are covered by browser tests using synthetic legacy saves. Unfinished quiz answers and unrecorded drawing strokes remain temporary session state. Progress stays specific to the browser origin; the local preview does not read or change GitHub Pages saves.
 
-If Appearance is missing in an older cached app, [load the latest Settings](https://m4lbertl.github.io/JC-Hub/JC-Languages/?v=0.2.2#settings). This bypasses a stale app shell without changing the origin or clearing saved progress. Release assets use versioned URLs; the service worker fetches fresh files when online, and retains them for offline use. Updates replace downloaded app caches only. Do not clear site data to update the app.
+If Appearance is missing in an older cached app, [load the latest Settings](https://m4lbertl.github.io/JC-Hub/JC-Languages/?v=0.2.3#settings). This bypasses a stale app shell without changing the origin or clearing saved progress. Release assets use versioned URLs; the service worker fetches fresh files when online, and retains them for offline use. Updates replace downloaded app caches only. Do not clear site data to update the app.
 
 ## Scope
 Preliminary mobile layout; Korean foundation and tiered speaking practice, not a complete advanced-language course.

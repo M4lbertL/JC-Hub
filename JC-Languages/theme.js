@@ -1,6 +1,7 @@
 'use strict';
 // Kept separate from the journey save: changing appearance never rewrites progress.
 (() => {
+  if (window.JCTheme) return;
   const key = 'jc-languages-theme-v1';
   const valid = value => ['dark', 'light', 'system'].includes(value);
   const media = window.matchMedia?.('(prefers-color-scheme: dark)');
